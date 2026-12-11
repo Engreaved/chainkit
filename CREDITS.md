@@ -46,6 +46,13 @@ Non-EVM coverage relies on: Koios (Cardano), TzKT (Tezos), BlockCypher (Dogecoin
 (Litecoin), AlgoNode (Algorand), XRPL clusters, Cosmos and Polkadot public RPCs, Aptos and Sui
 public nodes, and TronGrid.
 
+## This project's own licence
+
+MIT (see `LICENSE`). That covers the code in this repository only. It does **not** extend to
+the services the code calls, and it cannot: several of them — Blockscout v11 onward, tonapi
+(no longer used) — carry their own restrictions that apply to *use of the service*, not to
+this repository.
+
 ## Not covered by this file
 
 If you fork or redistribute this, **the terms of the services it calls are your responsibility**.

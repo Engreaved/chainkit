@@ -224,3 +224,12 @@ required). `net.py` encodes both.
 | `explorer.py` | 161-chain Blockscout registry client |
 | `multichain.py` | family detection + non-EVM probes |
 | `EXPLORERS.json` | the verified chain registry |
+
+## Licence
+
+**MIT** — see [LICENSE](LICENSE). Use it, fork it, ship it, sell it.
+
+One caveat that is not the licence's business but yours: this tool **calls** public
+infrastructure and Blockscout instances. MIT covers *this code*. It grants you nothing with
+respect to the services it talks to, and `README.md` plus `CREDITS.md` record what is known
+about each — including the ones marked **not verified**.
