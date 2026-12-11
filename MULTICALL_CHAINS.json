@@ -1,0 +1,5098 @@
+[
+ {
+  "chain_id": 1,
+  "name": "Ethereum Mainnet",
+  "rpc": "https://eth.backrun.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 8,
+  "name": "c8ntinuum",
+  "rpc": "https://rpc.c8ntinuum.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 10,
+  "name": "OP Mainnet",
+  "rpc": "https://mainnet.optimism.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 14,
+  "name": "Flare Mainnet",
+  "rpc": "https://flare.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 19,
+  "name": "Songbird Canary-Network",
+  "rpc": "https://songbird-api.flare.network/ext/C/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 25,
+  "name": "Cronos Mainnet",
+  "rpc": "https://evm.cronos.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 30,
+  "name": "Rootstock Mainnet",
+  "rpc": "https://mycrypto.rsk.co",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 37,
+  "name": "CONX Chain",
+  "rpc": "https://dimension-evm-rpc.xpla.dev",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 40,
+  "name": "Telos EVM Mainnet",
+  "rpc": "https://rpc.telos.net",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 42,
+  "name": "LUKSO Mainnet",
+  "rpc": "https://rpc.mainnet.lukso.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 46,
+  "name": "Darwinia Network",
+  "rpc": "https://rpc.darwinia.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 51,
+  "name": "XDC Apothem Network",
+  "rpc": "https://erpc.apothem.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 56,
+  "name": "BNB Smart Chain Mainnet",
+  "rpc": "https://bsc.backrun.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 57,
+  "name": "Syscoin Mainnet",
+  "rpc": "https://rpc.syscoin.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 58,
+  "name": "Ontology Mainnet",
+  "rpc": "https://dappnode2.ont.io:10339",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 61,
+  "name": "Ethereum Classic",
+  "rpc": "https://etc.etcdesktop.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 66,
+  "name": "OKXChain Mainnet",
+  "rpc": "https://exchainrpc.okex.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 88,
+  "name": "Viction",
+  "rpc": "https://viction.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 96,
+  "name": "KUB Mainnet",
+  "rpc": "https://rpc.bitkubchain.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 100,
+  "name": "Gnosis",
+  "rpc": "https://rpc.gnosischain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 106,
+  "name": "Velas EVM Mainnet",
+  "rpc": "https://evmexplorer.velas.com/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 109,
+  "name": "Shibarium",
+  "rpc": "https://rpc.shibarium.shib.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 122,
+  "name": "Fuse Mainnet",
+  "rpc": "https://rpc.fuse.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 123,
+  "name": "Fuse Sparknet",
+  "rpc": "https://rpc.fusespark.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 130,
+  "name": "Unichain",
+  "rpc": "https://mainnet.unichain.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 137,
+  "name": "Polygon Mainnet",
+  "rpc": "https://xrpc.cl/polygon",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 138,
+  "name": "Defi Oracle Meta Mainnet",
+  "rpc": "https://rpc.public-0138.defi-oracle.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 143,
+  "name": "Monad",
+  "rpc": "https://monad-mainnet.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 146,
+  "name": "Sonic Mainnet",
+  "rpc": "https://rpc.soniclabs.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 151,
+  "name": "Redbelly Network Mainnet",
+  "rpc": "https://governors.mainnet.redbelly.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 169,
+  "name": "Manta Pacific Mainnet",
+  "rpc": "https://pacific-rpc.manta.network/http",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 177,
+  "name": "HSKChain",
+  "rpc": "https://mainnet.hsk.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 182,
+  "name": "IOST Mainnet",
+  "rpc": "https://l2-mainnet.iost.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 196,
+  "name": "X Layer Mainnet",
+  "rpc": "https://xlayerrpc.okx.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 199,
+  "name": "BitTorrent Chain Mainnet",
+  "rpc": "https://bittorrent.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 204,
+  "name": "opBNB Mainnet",
+  "rpc": "https://opbnb-mainnet-rpc.bnbchain.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 223,
+  "name": "B2 Mainnet",
+  "rpc": "https://rpc.bsquared.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 232,
+  "name": "Lens",
+  "rpc": "https://rpc.lens.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 239,
+  "name": "TAC Mainnet",
+  "rpc": "https://tac.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 250,
+  "name": "Fantom Opera",
+  "rpc": "https://rpcapi.fantom.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 252,
+  "name": "Fraxtal",
+  "rpc": "https://rpc.frax.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 254,
+  "name": "Swan Chain Mainnet",
+  "rpc": "https://mainnet-rpc.swanchain.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 288,
+  "name": "Boba Network",
+  "rpc": "https://mainnet.boba.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 314,
+  "name": "Filecoin - Mainnet",
+  "rpc": "https://api.node.glif.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 321,
+  "name": "KCC Mainnet",
+  "rpc": "https://rpc-mainnet.kcc.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 324,
+  "name": "zkSync Mainnet",
+  "rpc": "https://mainnet.era.zksync.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 360,
+  "name": "Shape",
+  "rpc": "https://mainnet.shape.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 369,
+  "name": "PulseChain",
+  "rpc": "https://rpc.pulsechain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 454,
+  "name": "TSX Bastion",
+  "rpc": "https://bastion.tsx.network/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 455,
+  "name": "TSX Horizon",
+  "rpc": "https://horizon.tsx.network/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 463,
+  "name": "Areum Mainnet",
+  "rpc": "https://mainnet-rpc.areum.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 480,
+  "name": "World Chain",
+  "rpc": "https://worldchain-mainnet.g.alchemy.com/public",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 484,
+  "name": "Camp Network Mainnet",
+  "rpc": "https://rpc-mainnet.campnetwork.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 505,
+  "name": "DotOne Smart Chain",
+  "rpc": "https://rpc.dotone.online",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 550,
+  "name": "River",
+  "rpc": "https://mainnet.rpc.river.build",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 570,
+  "name": "Rollux Mainnet",
+  "rpc": "https://rpc.rollux.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 592,
+  "name": "Astar",
+  "rpc": "https://evm.astar.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 648,
+  "name": "Endurance Smart Chain Mainnet",
+  "rpc": "https://rpc-endurance.fusionist.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 677,
+  "name": "BOT Chain Mainnet",
+  "rpc": "https://rpc.botchain.ai",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 698,
+  "name": "Matchain",
+  "rpc": "https://rpc.matchain.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 714,
+  "name": "Eden",
+  "rpc": "https://rpc.eden.gateway.fm",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 747,
+  "name": "Flow EVM Mainnet",
+  "rpc": "https://mainnet.evm.nodes.onflow.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 813,
+  "name": "Qitmeer Network Mainnet",
+  "rpc": "https://qng.rpc.qitmeer.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 888,
+  "name": "Wanchain",
+  "rpc": "https://gwan-ssl.wandevs.org:56891",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 904,
+  "name": "Ault Blockchain Mainnet",
+  "rpc": "https://main-json-rpc.cloud.aultblockchain.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 964,
+  "name": "Subtensor EVM",
+  "rpc": "https://rpc.blockmachine.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 988,
+  "name": "Stable Mainnet",
+  "rpc": "https://stable-mainnet.rpc.sentio.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 999,
+  "name": "HyperEVM",
+  "rpc": "https://hyperevm.rpc.sentio.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1030,
+  "name": "Conflux eSpace",
+  "rpc": "https://evm.confluxrpc.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1088,
+  "name": "Metis Andromeda Mainnet",
+  "rpc": "https://andromeda.metis.io/?owner=1088",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1101,
+  "name": "Polygon zkEVM",
+  "rpc": "https://poly-zkevm.api.pocket.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1111,
+  "name": "WEMIX3.0 Mainnet",
+  "rpc": "https://api.wemix.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1116,
+  "name": "Core Blockchain Mainnet",
+  "rpc": "https://rpc.coredao.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1155,
+  "name": "Intuition Mainnet",
+  "rpc": "https://intuition.calderachain.xyz/http",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1284,
+  "name": "Moonbeam",
+  "rpc": "https://moonbeam.api.onfinality.io/public",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1285,
+  "name": "Moonriver",
+  "rpc": "https://moonriver.api.onfinality.io/public",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1287,
+  "name": "Moonbase Alpha",
+  "rpc": "https://moonbeam-alpha.api.onfinality.io/public",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1329,
+  "name": "Sei Network",
+  "rpc": "https://evm-rpc.sei-apis.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1475,
+  "name": "CRYMAD Chain",
+  "rpc": "https://rpc.cmxofficial.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1514,
+  "name": "Data Network",
+  "rpc": "https://mainnet.datarpc.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1612,
+  "name": "OpenLedger Mainnet",
+  "rpc": "https://rpc.openledger.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1625,
+  "name": "Gravity Alpha Mainnet",
+  "rpc": "https://1625.rpc.thirdweb.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1672,
+  "name": "Pharos Mainnet",
+  "rpc": "https://infra.originstake.com/pharos/evm",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1689,
+  "name": "NERO Mainnet",
+  "rpc": "https://rpc.nerochain.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1727,
+  "name": "Ethpar Mainnet",
+  "rpc": "https://rpc01.ethpar.net",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1729,
+  "name": "Reya Network",
+  "rpc": "https://rpc.reya.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1750,
+  "name": "Metal L2",
+  "rpc": "https://rpc.metall2.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1776,
+  "name": "Injective",
+  "rpc": "https://sentry.evm-rpc.injective.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1783,
+  "name": "KiiChain",
+  "rpc": "https://json-rpc.kiivalidator.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1868,
+  "name": "Soneium",
+  "rpc": "https://rpc.soneium.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1875,
+  "name": "Whitechain",
+  "rpc": "https://rpc.whitechain.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1890,
+  "name": "Lightlink Phoenix Mainnet",
+  "rpc": "https://replicator.phoenix.lightlink.io/rpc/v1",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1916,
+  "name": "Epix",
+  "rpc": "https://evmrpc.epix.zone",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 2020,
+  "name": "Ronin",
+  "rpc": "https://ronin.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 2035,
+  "name": "Phala Network",
+  "rpc": "https://rpc.phala.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 2222,
+  "name": "Kava",
+  "rpc": "https://evm.kava.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 2288,
+  "name": "Moca Chain Mainnet",
+  "rpc": "https://moca.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 2345,
+  "name": "GOAT Network",
+  "rpc": "https://rpc.goat.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 2741,
+  "name": "Abstract",
+  "rpc": "https://api.mainnet.abs.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 2818,
+  "name": "Morph",
+  "rpc": "https://rpc.morphl2.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 2828,
+  "name": "CandyChain",
+  "rpc": "https://publicrpc.candychain.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 3111,
+  "name": "Alpha Chain Mainnet",
+  "rpc": "https://rpc.goalpha.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 3338,
+  "name": "peaq",
+  "rpc": "https://quicknode1.peaq.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 3343,
+  "name": "Edge",
+  "rpc": "https://edge-mainnet.g.alchemy.com/public",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 3377,
+  "name": "Tajirchain",
+  "rpc": "https://rpc.tajirchain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 3501,
+  "name": "JFIN Chain",
+  "rpc": "https://rpc.jfinchain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 3659,
+  "name": "ZETAPHY",
+  "rpc": "https://129-221-199-191.sslip.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 4153,
+  "name": "RISE",
+  "rpc": "https://rpc.risechain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 4162,
+  "name": "SX Network",
+  "rpc": "https://rpc-rollup.sx.technology",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 4326,
+  "name": "MegaETH",
+  "rpc": "https://rpc-megaeth-mainnet.globalstake.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 4370,
+  "name": "ILITY Mainnet",
+  "rpc": "https://rpc.ility.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 4663,
+  "name": "Robinhood Chain",
+  "rpc": "https://rpc.mainnet.chain.robinhood.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 4689,
+  "name": "IoTeX Network Mainnet",
+  "rpc": "https://babel-api.mainnet.iotex.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 5000,
+  "name": "Mantle",
+  "rpc": "https://rpc.mantle.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 5042,
+  "name": "Arc",
+  "rpc": "https://arc-rpc.publicnode.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 5234,
+  "name": "Humanode Mainnet",
+  "rpc": "https://explorer-rpc-http.mainnet.stages.humanode.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 5371,
+  "name": "Settlus",
+  "rpc": "https://settlus-mainnet.g.alchemy.com/public",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 5464,
+  "name": "SagaEVM",
+  "rpc": "https://sagaevm.jsonrpc.sagarpc.io",
+  "code_bytes": 5552,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 5888,
+  "name": "MANTRA Chain",
+  "rpc": "https://evm.mantrachain.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 6122,
+  "name": "Tea Mainnet",
+  "rpc": "https://tea.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 6322,
+  "name": "Aura Mainnet",
+  "rpc": "https://jsonrpc.aura.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 6498,
+  "name": "MIZUHIKI Mainnet",
+  "rpc": "https://rpc.mizuhiki.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 6900,
+  "name": "Nibiru cataclysm-1",
+  "rpc": "https://evm-rpc.nibiru.fi",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 7000,
+  "name": "ZetaChain Mainnet",
+  "rpc": "https://zetachain-evm.blockpi.network/v1/rpc/public",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 7373,
+  "name": "CRYMAD Chain Mainnet L2 Network",
+  "rpc": "https://rpcl2.cmxofficial.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 7560,
+  "name": "Cyber Mainnet",
+  "rpc": "https://cyber.alt.technology",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 7599,
+  "name": "SkyX Network",
+  "rpc": "https://evm-rpc.skytradepro.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 7776,
+  "name": "PandaSea Mainnet",
+  "rpc": "https://rpc-mainnet-pandasea-rl.cogitus.io/ext/bc/2gYSmRb7tjS4wb5FHFx8NBhwQgARWEdr8MGVC7v8UWJJFkEpTj/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 7847,
+  "name": "HyveChain",
+  "rpc": "https://rpc.hyvechain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 7979,
+  "name": "DOS Chain",
+  "rpc": "https://main.doschain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 8217,
+  "name": "Kaia Mainnet",
+  "rpc": "https://public-en.node.kaia.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 8453,
+  "name": "Base",
+  "rpc": "https://xrpc.cl/base",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 8822,
+  "name": "IOTA EVM",
+  "rpc": "https://rpc.ankr.com/iota_evm",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 8899,
+  "name": "JIBCHAIN L1",
+  "rpc": "https://rpc-l1.jibchain.net",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 8911,
+  "name": "Algen",
+  "rpc": "https://rpc.algen.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 8921,
+  "name": "Algen Layer2",
+  "rpc": "https://rpc.alg2.algen.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 9069,
+  "name": "Apex Fusion - Nexus Mainnet",
+  "rpc": "https://rpc.nexus.mainnet.apexfusion.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 9745,
+  "name": "Plasma Mainnet",
+  "rpc": "https://rpc.swiftnodes.io/rpc/plasma",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 10001,
+  "name": "ETHW-mainnet",
+  "rpc": "https://mainnet.ethereumpow.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 10088,
+  "name": "Gate Layer",
+  "rpc": "https://gatelayer-mainnet.gatenode.cc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 11235,
+  "name": "Haqq Network",
+  "rpc": "https://rpc.eth.haqq.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 12216,
+  "name": "L2 Protocol Mainnet",
+  "rpc": "https://rpc.l2protocol.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 13371,
+  "name": "Immutable zkEVM",
+  "rpc": "https://rpc.immutable.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 16661,
+  "name": "0G Mainnet",
+  "rpc": "https://evmrpc.0g.ai",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 16963,
+  "name": "BotCash Sovereign L2",
+  "rpc": "https://rpc.botcash.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 19998,
+  "name": "SuperAIChain Mainnet",
+  "rpc": "https://rpc.superaichain.ai",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 20010,
+  "name": "Mandala Chain",
+  "rpc": "https://rpc1-mainnet.mandalachain.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 21211,
+  "name": "1Money Sidechain Mainnet",
+  "rpc": "https://rpc.sidechain.mainnet.1money.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 22776,
+  "name": "MAP Protocol",
+  "rpc": "https://rpc.maplabs.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 23294,
+  "name": "Oasis Sapphire",
+  "rpc": "https://sapphire.oasis.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 24101,
+  "name": "Incentiv",
+  "rpc": "https://rpc.incentiv.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 25363,
+  "name": "Fluent",
+  "rpc": "https://rpc.fluent.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 29032,
+  "name": "Alpen",
+  "rpc": "https://alpen.mainnet.alpen.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 30303,
+  "name": "Ethiq",
+  "rpc": "https://rpc.ethiq.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 31612,
+  "name": "Mezo",
+  "rpc": "https://mezo.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 32323,
+  "name": "BasedAI",
+  "rpc": "https://mainnet.basedaibridge.com/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 32520,
+  "name": "Bitgert Mainnet",
+  "rpc": "https://rpc-bitgert.icecreamswap.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 32769,
+  "name": "Zilliqa 2",
+  "rpc": "https://api.zilliqa.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 33002,
+  "name": "Zero [EVM Zone]",
+  "rpc": "https://public.evm.zero.layerzero.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 33111,
+  "name": "Curtis",
+  "rpc": "https://rpc.curtis.apechain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 33139,
+  "name": "ApeChain",
+  "rpc": "https://rpc.apechain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 33979,
+  "name": "Funki",
+  "rpc": "https://rpc-mainnet.funkichain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 34443,
+  "name": "Mode",
+  "rpc": "https://mainnet.mode.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 35441,
+  "name": "Q Mainnet",
+  "rpc": "https://rpc.q.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 36888,
+  "name": "AB Core Mainnet",
+  "rpc": "https://rpc.core.ab.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 41923,
+  "name": "EDU Chain",
+  "rpc": "https://rpc.educhain.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 42161,
+  "name": "Arbitrum One",
+  "rpc": "https://rpc.nodeflare.app/arb/public",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 42170,
+  "name": "Arbitrum Nova",
+  "rpc": "https://nova.arbitrum.io/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 42220,
+  "name": "Celo Mainnet",
+  "rpc": "https://forno.celo.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 42262,
+  "name": "Oasis Emerald",
+  "rpc": "https://emerald.oasis.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 42766,
+  "name": "ZKFair Mainnet",
+  "rpc": "https://rpc.zkfair.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 42793,
+  "name": "Etherlink Mainnet",
+  "rpc": "https://node.mainnet.etherlink.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 43111,
+  "name": "Hemi",
+  "rpc": "https://rpc.hemi.network/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 43114,
+  "name": "Avalanche C-Chain",
+  "rpc": "https://api.avax.network/ext/bc/C/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 43419,
+  "name": "GUNZ",
+  "rpc": "https://rpc.gunzchain.io/ext/bc/2M47TxWHGnhNtq6pM5zPXdATBtuqubxn5EPFgFmEawCQr9WFML/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 47763,
+  "name": "Neo X Mainnet",
+  "rpc": "https://mainnet-1.rpc.banelabs.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 48900,
+  "name": "Zircuit Mainnet",
+  "rpc": "https://mainnet.zircuit.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 52014,
+  "name": "Electroneum Mainnet",
+  "rpc": "https://rpc.electroneum.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 55378,
+  "name": "DUST Mainnet",
+  "rpc": "https://rpc.dustproject.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 57073,
+  "name": "Ink",
+  "rpc": "https://rpc.nodeflare.app/ink/public",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 59144,
+  "name": "Linea",
+  "rpc": "https://rpc.linea.build",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 60808,
+  "name": "BOB",
+  "rpc": "https://rpc.gobob.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 65535,
+  "name": "CyberChain Mainnet",
+  "rpc": "https://rpc.cyberchain.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 69000,
+  "name": "Animechain Mainnet",
+  "rpc": "https://public-rpc.anime.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 72957,
+  "name": "Rayls Mainnet",
+  "rpc": "https://mainnet-rpc.rayls.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 73571,
+  "name": "SELEMAN Chain",
+  "rpc": "https://explorer.primevertexlabs.com.mx/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 80069,
+  "name": "Berachain Bepolia",
+  "rpc": "https://bepolia.rpc.berachain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 80094,
+  "name": "Berachain",
+  "rpc": "https://rpc.berachain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 81224,
+  "name": "Codex Mainnet",
+  "rpc": "https://rpc.codex.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 81457,
+  "name": "Blast",
+  "rpc": "https://blast.api.pocket.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 88811,
+  "name": "Unit Zero Mainnet",
+  "rpc": "https://rpc.unit0.dev",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 88888,
+  "name": "Chiliz Chain",
+  "rpc": "https://rpc.swiftnodes.io/rpc/chiliz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 90000,
+  "name": "ValueX Chain",
+  "rpc": "https://node.valuex-foundation.com/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 97477,
+  "name": "Doma",
+  "rpc": "https://doma.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 98866,
+  "name": "Plume Mainnet",
+  "rpc": "https://plume.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 99901,
+  "name": "Elysium",
+  "rpc": "https://rpc.elysium.kinetiq.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 105105,
+  "name": "Xertra Mainnet",
+  "rpc": "https://rpc.xertra.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 124816,
+  "name": "Mitosis",
+  "rpc": "https://rpc.mitosis.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 127001,
+  "name": "Gravity",
+  "rpc": "https://mainnet-rpc.gravity.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 167000,
+  "name": "Taiko",
+  "rpc": "https://rpc.taiko.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 171717,
+  "name": "W Chain Mainnet",
+  "rpc": "https://rpc.w-chain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 190415,
+  "name": "HPP Mainnet",
+  "rpc": "https://mainnet.hpp.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 200901,
+  "name": "Bitlayer Mainnet",
+  "rpc": "https://rpc.bitlayer.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 210425,
+  "name": "PlatON Mainnet",
+  "rpc": "https://openapi2.platon.network/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 286623,
+  "name": "ValueChain",
+  "rpc": "https://mainnet.valuechain.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 326663,
+  "name": "DComm Mainnet",
+  "rpc": "https://rpc-mainnet-dcomm-rl.cogitus.io/ext/bc/2QJ6d1ue6UyXNXrMdGnELFc2AjMdMqs8YbX3sT3k4Nin2RcWSm/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 369369,
+  "name": "Denergy Network",
+  "rpc": "https://rpc.d.energy",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 421018,
+  "name": "Infinite Drive",
+  "rpc": "https://evm-rpc-infinite.mschihuahua.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 534352,
+  "name": "Scroll",
+  "rpc": "https://rpc.scroll.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 612055,
+  "name": "ONE Chain Mainnet",
+  "rpc": "https://mainnet.onechain.nexus:22001",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 613419,
+  "name": "Galactica Mainnet",
+  "rpc": "https://galactica-mainnet.g.alchemy.com/public",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 660279,
+  "name": "Xai Mainnet",
+  "rpc": "https://xai-chain.net/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 685689,
+  "name": "Gensyn Mainnet",
+  "rpc": "https://rpc-gensyn-mainnet.t.conduit.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 710520,
+  "name": "Drama",
+  "rpc": "https://rpc.drama.center",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 737373,
+  "name": "CX Chain Mainnet",
+  "rpc": "https://katana-testnet.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 747474,
+  "name": "katana",
+  "rpc": "https://katana.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 787878,
+  "name": "WANNA Chain",
+  "rpc": "https://rpc.wannachain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 970803,
+  "name": "Primox Chain",
+  "rpc": "https://rpc.primox.online",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1440000,
+  "name": "XRPL EVM",
+  "rpc": "https://xrpl.drpc.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1658000,
+  "name": "Bana Mainnet",
+  "rpc": "https://rpc.banascan.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 2632500,
+  "name": "COTI",
+  "rpc": "https://tokyo.fullnode.mainnet.coti.io/rpc",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 3690369,
+  "name": "Pagachain",
+  "rpc": "https://pagachain.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 4278608,
+  "name": "Arcadia Mainnet",
+  "rpc": "https://arcadia.khalani.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 5734951,
+  "name": "Jovay Mainnet",
+  "rpc": "https://rpc.jovay.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 7777777,
+  "name": "Zora",
+  "rpc": "https://rpc.zora.energy",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 10241024,
+  "name": "AlienX Mainnet",
+  "rpc": "https://rpc.alienxchain.io/http",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 20181205,
+  "name": "quarkblockchain",
+  "rpc": "https://hz.rpc.qkiscan.cn",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 20240603,
+  "name": "DBK Chain",
+  "rpc": "https://rpc.mainnet.dbkchain.io",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 21072026,
+  "name": "Zagros Mainnet",
+  "rpc": "https://rpc.zagros.network",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 79479957,
+  "name": "SX Toronto Network",
+  "rpc": "https://rpc-rollup.toronto.sx.technology",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 84538453,
+  "name": "Base Vibenet",
+  "rpc": "https://rpc.vibes.base.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 994873017,
+  "name": "Lumia Mainnet",
+  "rpc": "https://mainnet-rpc.lumia.org",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1187947933,
+  "name": "SKALE Base",
+  "rpc": "https://skale-base.skalenodes.com/v1/base",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1313161554,
+  "name": "Aurora Mainnet",
+  "rpc": "https://mainnet.aurora.dev",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1350216234,
+  "name": "SKALE Titan Hub",
+  "rpc": "https://1350216234.rpc.thirdweb.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1482601649,
+  "name": "SKALE Nebula Hub",
+  "rpc": "https://1482601649.rpc.thirdweb.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1564830818,
+  "name": "SKALE Calypso Hub",
+  "rpc": "https://1564830818.rpc.thirdweb.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 1666600000,
+  "name": "Harmony Mainnet Shard 0",
+  "rpc": "https://api.harmony.one",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 2046399126,
+  "name": "SKALE Europa Hub",
+  "rpc": "https://2046399126.rpc.thirdweb.com",
+  "code_bytes": 3808,
+  "multicall_verified": true
+ },
+ {
+  "chain_id": 2,
+  "name": "Expanse Network",
+  "rpc": "https://node.eggs.cool",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 11,
+  "name": "Metadium Mainnet",
+  "rpc": "https://api.metadium.com/prod",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 15,
+  "name": "Diode Prenet",
+  "rpc": "https://prenet.diode.io:8443",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 17,
+  "name": "ThaiChain 2.0 ThaiFi",
+  "rpc": "https://17.rpc.thirdweb.com",
+  "code_bytes": 3808,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 20,
+  "name": "Elastos Smart Chain",
+  "rpc": "https://api.elastos.io/esc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 29,
+  "name": "Genesis L1",
+  "rpc": "https://rpc.genesisl1.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 39,
+  "name": "U2U Solaris Mainnet",
+  "rpc": "https://rpc-mainnet.u2u.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 50,
+  "name": "XDC Network",
+  "rpc": "https://rpc1.xinfin.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 60,
+  "name": "GoChain",
+  "rpc": "https://rpc.gochain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 74,
+  "name": "IDChain Mainnet",
+  "rpc": "https://idchain.one/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 75,
+  "name": "Decimal Smart Chain Mainnet",
+  "rpc": "https://node.decimalchain.com/web3",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 81,
+  "name": "Japan Open Chain Mainnet",
+  "rpc": "https://rpc-1.japanopenchain.org:8545",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 86,
+  "name": "GateChain Mainnet",
+  "rpc": "https://evm.gatenode.cc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 94,
+  "name": "SwissDLT",
+  "rpc": "https://rpc-light.swissdlt.tech",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 95,
+  "name": "CamDL Mainnet",
+  "rpc": "https://rpc1.camdl.gov.kh",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 103,
+  "name": "WorldLand Mainnet",
+  "rpc": "https://seoul.worldland.foundation",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 110,
+  "name": "SwissLedger",
+  "rpc": "https://swiss-ledger-rpc.noku.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 112,
+  "name": "Coinbit Mainnet",
+  "rpc": "https://coinbit-rpc-mainnet.chain.sbcrypto.app",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 117,
+  "name": "Uptick Mainnet",
+  "rpc": "https://json-rpc.uptick.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 160,
+  "name": "Armonia Eva Chain Mainnet",
+  "rpc": "https://160.rpc.thirdweb.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 165,
+  "name": "Farm Chain",
+  "rpc": "https://rpc.fmcscan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 168,
+  "name": "AIOZ Network",
+  "rpc": "https://eth-dataseed.aioz.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 173,
+  "name": "ENI Mainnet",
+  "rpc": "https://rpc.eniac.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 179,
+  "name": "Abey Mainnet",
+  "rpc": "https://rpc.abeychain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 180,
+  "name": "AME Chain Mainnet",
+  "rpc": "https://node1.amechain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 181,
+  "name": "Waterfall Network",
+  "rpc": "https://rpc.waterfall.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 207,
+  "name": "VinuChain",
+  "rpc": "https://rpc.vinuchain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 209,
+  "name": "Ri-Nn Chain",
+  "rpc": "https://rpc.ri-nn.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 210,
+  "name": "Bitnet",
+  "rpc": "https://rpc.bitnetmoney.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 213,
+  "name": "B2 Hub Mainnet",
+  "rpc": "https://hub-rpc.bsquared.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 215,
+  "name": "IDN Mainnet",
+  "rpc": "https://dataseed1.idn-rpc.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 222,
+  "name": "OPN Chain Mainnet",
+  "rpc": "https://mainnet-rpc.iopn.tech",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 227,
+  "name": "Prom",
+  "rpc": "https://prom-rpc.eu-north-2.gateway.fm",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 238,
+  "name": "Blast Mainnet",
+  "rpc": "https://zkevmrpc.blastchain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 246,
+  "name": "Energy Web Chain",
+  "rpc": "https://rpc.energyweb.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 247,
+  "name": "ChooChain",
+  "rpc": "https://rpc.choochain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 248,
+  "name": "Oasys Mainnet",
+  "rpc": "https://rpc.mainnet.oasys.games",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 263,
+  "name": "ENI Network",
+  "rpc": "https://rpc.eni.top",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 274,
+  "name": "LaChain",
+  "rpc": "https://rpc1.mainnet.lachain.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 287,
+  "name": "NetX Mainnet",
+  "rpc": "https://rpc.netxscan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 291,
+  "name": "Orderly Mainnet",
+  "rpc": "https://rpc.orderly.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 295,
+  "name": "Hedera Mainnet",
+  "rpc": "https://295.rpc.thirdweb.com",
+  "code_bytes": 3808,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 297,
+  "name": "Hedera Previewnet",
+  "rpc": "https://previewnet.hashio.io/api",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 315,
+  "name": "WorldEcoMoney",
+  "rpc": "https://rpc.wemblockchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 327,
+  "name": "Goliath",
+  "rpc": "https://rpc.goliath.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 329,
+  "name": "VirBiCoin",
+  "rpc": "https://rpc.virbicoin.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 361,
+  "name": "Theta Mainnet",
+  "rpc": "https://eth-rpc-api.thetatoken.org/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 362,
+  "name": "Dancore",
+  "rpc": "https://rpc.dancorescan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 388,
+  "name": "Cronos zkEVM Mainnet",
+  "rpc": "https://mainnet.zkevm.cronos.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 432,
+  "name": "NutriEmp Chain",
+  "rpc": "https://rpc.nutriemp-chain.link",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 434,
+  "name": "Boyaa",
+  "rpc": "https://rpc.boyaa.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 456,
+  "name": "ARZIO Chain",
+  "rpc": "https://chain-rpc.arzio.co",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 466,
+  "name": "AppChain",
+  "rpc": "https://rpc.appchain.xyz/http",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 481,
+  "name": "SciMatic",
+  "rpc": "https://rpc.scimatic.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 488,
+  "name": "BlackFort Exchange Network",
+  "rpc": "https://rpc.blackfort.network/mainnet/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 509,
+  "name": "BTB Chain Mainnet",
+  "rpc": "https://btb-dataseed.btbchain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 516,
+  "name": "Gear Zero Network Mainnet",
+  "rpc": "https://gzn.linksme.info",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 520,
+  "name": "XT Smart Chain Mainnet",
+  "rpc": "https://datarpc1.xsc.pub",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 589,
+  "name": "LadyChain",
+  "rpc": "https://ladyrpc.us/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 612,
+  "name": "EIOB Mainnet",
+  "rpc": "https://rpc.eiob.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 614,
+  "name": "Graphlinq Blockchain Mainnet",
+  "rpc": "https://glq-dataseed.graphlinq.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 680,
+  "name": "JasmyChain",
+  "rpc": "https://rpc.jasmyscan.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 686,
+  "name": "Karura Network",
+  "rpc": "https://eth-rpc-karura.aca-api.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 723,
+  "name": "Bitasset Chain Mainnet",
+  "rpc": "https://rpc.bitassetchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 724,
+  "name": "LXON Mainnet",
+  "rpc": "https://rpc.lxon.in",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 739,
+  "name": "Pione BOS Chain Mainnet",
+  "rpc": "https://rpc.pionescan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 743,
+  "name": "Tranched Mainnet",
+  "rpc": "https://tranched-mainnet.calderachain.xyz/http",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 766,
+  "name": "QL1",
+  "rpc": "https://evm-rpc-ql1.foxxone.one",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 784,
+  "name": "Ritual Network",
+  "rpc": "https://rpc.ritualfoundation.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 787,
+  "name": "Acala Network",
+  "rpc": "https://eth-rpc-acala.aca-api.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 824,
+  "name": "Daily Network Mainnet",
+  "rpc": "https://rpc.mainnet.dailycrypto.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 836,
+  "name": "BinaryHoldings Mainnet",
+  "rpc": "https://rpc-binaryholdings.cogitus.io/ext/bc/J3MYb3rDARLmB7FrRybinyjKqVTqmerbCr9bAXDatrSaHiLxQ/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 869,
+  "name": "WorldMobileChain-Mainnet",
+  "rpc": "https://worldmobilechain-mainnet.g.alchemy.com/public",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 870,
+  "name": "Autonomys Mainnet",
+  "rpc": "https://auto-evm.mainnet.autonomys.xyz/ws",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 890,
+  "name": "Marschain",
+  "rpc": "https://rpcs.marschain.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 892,
+  "name": "Advance Blockchain Mainnet",
+  "rpc": "https://rpc1.advanceblockchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 944,
+  "name": "ZIGChain",
+  "rpc": "https://public-zigchain-evm-rpc.numia.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 963,
+  "name": "BTC20 Smart Chain",
+  "rpc": "https://rpc.bitcoincode.technology",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 970,
+  "name": "Oort Mainnet",
+  "rpc": "https://mainnet-rpc.oortech.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 985,
+  "name": "Memo Smart Chain Mainnet",
+  "rpc": "https://chain.metamemo.one:8501",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1006,
+  "name": "LemonChain",
+  "rpc": "https://rpc.lemonchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1010,
+  "name": "Evrice Network",
+  "rpc": "https://meta.evrice.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1012,
+  "name": "Newton",
+  "rpc": "https://global.rpc.mainnet.newtonproject.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1015,
+  "name": "Phase Mainnet",
+  "rpc": "https://rpc-main.phase.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1019,
+  "name": "MAI Chain Mainnet",
+  "rpc": "https://mainnet-node-0.maichain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1020,
+  "name": "Nura Chain",
+  "rpc": "https://rpc.nurachain.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1050,
+  "name": "DIA Lasernet Mainnet",
+  "rpc": "https://rpc.diadata.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1062,
+  "name": "Bighive Mainnet",
+  "rpc": "https://rpc.bighive-beets.com/osc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1071,
+  "name": "OpenGPU Mainnet",
+  "rpc": "https://mainnet-rpc.ogpuscan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1082,
+  "name": "Anannta",
+  "rpc": "https://rpc-anant.ananntascan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1089,
+  "name": "Humans.ai Mainnet",
+  "rpc": "https://humans-mainnet-evm.itrocket.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1100,
+  "name": "Dymension",
+  "rpc": "https://jsonrpc.dymension.nodestake.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1110,
+  "name": "GRX Mainnet",
+  "rpc": "https://rpc.grxchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1143,
+  "name": "ION Network",
+  "rpc": "https://ion.qaflanti.ir/api/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1191,
+  "name": "JOA Chain",
+  "rpc": "https://rpc.joachain.live",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1213,
+  "name": "Popcateum Mainnet",
+  "rpc": "https://dataseed.popcateum.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1231,
+  "name": "Ultron Mainnet",
+  "rpc": "https://ultron-rpc.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1236,
+  "name": "BrainArk",
+  "rpc": "https://rpc.brainark.online",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1246,
+  "name": "OM Platform Mainnet",
+  "rpc": "https://rpc.omplatform.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1247,
+  "name": "Miracle Chain Mainnet",
+  "rpc": "https://rpc.miraclechain.com/http",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1306,
+  "name": "STO Chain",
+  "rpc": "https://evm-stoc-mainnet.stochainscan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1319,
+  "name": "AIA Mainnet",
+  "rpc": "https://aia-dataseed2.aiachain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1330,
+  "name": "ONNChain",
+  "rpc": "https://mainnet.onnscan.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1342,
+  "name": "BIE",
+  "rpc": "https://rpc.bie.ai",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1370,
+  "name": "Ramestta Mainnet",
+  "rpc": "https://blockchain.ramestta.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1394,
+  "name": "Midpoint Cross",
+  "rpc": "https://mainnet.midpointcross.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1404,
+  "name": "BlockDAG Network",
+  "rpc": "https://rpc.bdagexplorer.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1408,
+  "name": "VFlow",
+  "rpc": "https://vflow-rpc.zkverify.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1410,
+  "name": "Liberty Reserve Chain",
+  "rpc": "https://rpc.lrxmining.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1425,
+  "name": "ONINO Mainnet",
+  "rpc": "https://rpc.onino.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1480,
+  "name": "Vana",
+  "rpc": "https://rpc.vana.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1492,
+  "name": "ROON Mainnet",
+  "rpc": "https://rpc.roonchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1520,
+  "name": "Dolphinet Mainnet",
+  "rpc": "https://rpc.dolphinode.world",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1555,
+  "name": "Datacore Smart Chain",
+  "rpc": "https://rpc01.dscscan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1576,
+  "name": "Mawari Mainnet",
+  "rpc": "https://rpc.mawari.net/http",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1597,
+  "name": "Reactive Mainnet",
+  "rpc": "https://mainnet-rpc.rnk.dev",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1611,
+  "name": "NVNM Mainnet EVM",
+  "rpc": "https://evm.nvnmchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1628,
+  "name": "T-Rex",
+  "rpc": "https://rpc.trex.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1643,
+  "name": "XGR Mainnet",
+  "rpc": "https://rpc.xgr.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1662,
+  "name": "Liquichain",
+  "rpc": "https://mainnet.liquichain.io/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1707,
+  "name": "TBSI Mainnet",
+  "rpc": "https://1707.rpc.thirdweb.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1718,
+  "name": "Palette Chain Mainnet",
+  "rpc": "https://palette-rpc.com:22000",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1829,
+  "name": "PlayBlock",
+  "rpc": "https://rpc.playblock.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1848,
+  "name": "Swisstronik Mainnet",
+  "rpc": "https://json-rpc.mainnet.swisstronik.com/unencrypted",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1907,
+  "name": "Bitcichain Mainnet",
+  "rpc": "https://rpc.bitci.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1919,
+  "name": "Turkchain",
+  "rpc": "https://rpc.turkscan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1932,
+  "name": "EGoldChain Mainnet",
+  "rpc": "https://rpc.goldscan.gold",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1943,
+  "name": "Vitreus Mainnet",
+  "rpc": "https://rpc-mainnet.vtrs.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1961,
+  "name": "Selendra Network Mainnet",
+  "rpc": "https://rpc.selendra.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1982,
+  "name": "INNBC Chain",
+  "rpc": "https://innbcchain.io/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1983,
+  "name": "Krown Mainnet",
+  "rpc": "https://mainnet.krown.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1990,
+  "name": "QIEMainnet",
+  "rpc": "https://rpc1mainnet.qie.digital",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1991,
+  "name": "DNetwork",
+  "rpc": "https://rpc.dnetwork.ai",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2013,
+  "name": "Panarchy",
+  "rpc": "https://polytopia.org:8545",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2031,
+  "name": "Centrifuge",
+  "rpc": "https://fullnode.centrifuge.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2034,
+  "name": "FST Smart Chain",
+  "rpc": "https://mainnet.fenixst.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2043,
+  "name": "NeuroWeb",
+  "rpc": "https://astrosat.origintrail.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2105,
+  "name": "IBVM Mainnet",
+  "rpc": "https://rpc-mainnet.ibvm.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2110,
+  "name": "Parallax",
+  "rpc": "https://rpc.parallaxprotocol.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2184,
+  "name": "Morph Tachyon",
+  "rpc": "https://api.popdex.xyz/api/v1/web3/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2255,
+  "name": "ClubMOS",
+  "rpc": "https://rpc.mosscan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2306,
+  "name": "Ebro Network",
+  "rpc": "https://greendinoswap.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2310,
+  "name": "CratD2C",
+  "rpc": "https://node1.cratd2csmartchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2325,
+  "name": "MCN Blockchain",
+  "rpc": "https://rpc.mcnblockchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2330,
+  "name": "Altcoinchain",
+  "rpc": "https://alt-rpc.minethepla.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2340,
+  "name": "Atleta Olympia",
+  "rpc": "https://testnet-rpc.atleta.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2366,
+  "name": "KiteAI",
+  "rpc": "https://rpc.gokite.ai",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2372,
+  "name": "BESC HYPERCHAIN",
+  "rpc": "https://rpc.beschyperchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2440,
+  "name": "Atleta Network",
+  "rpc": "https://rpc.atleta.mainnet.dteam.tech",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2477,
+  "name": "6Degree of Outreach",
+  "rpc": "https://rpc.6dochain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2559,
+  "name": "Kortho Mainnet",
+  "rpc": "https://www.kortho-chain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2583,
+  "name": "BlueChain",
+  "rpc": "https://rpc.chain.blue.org.mx",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2605,
+  "name": "Pho Blockchain Mainnet",
+  "rpc": "https://mainnet.phochain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2606,
+  "name": "PoCRNet",
+  "rpc": "https://rpc2.pocrnet.ca-dag.work",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2643,
+  "name": "Notes Network Mainnet",
+  "rpc": "https://rpc-mainnet.noschain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2679,
+  "name": "Eoraptor",
+  "rpc": "https://rpc.eoraptor.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2691,
+  "name": "Splendor Mainnet",
+  "rpc": "https://mainnet-rpc.splendor.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2786,
+  "name": "Apertum",
+  "rpc": "https://rpc.apertum.io/ext/bc/YDJ1r9RMkewATmA7B35q1bdV18aywzmdiXwd9zGBq3uQjsCnn/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2800,
+  "name": "AERE Network",
+  "rpc": "https://rpc.aere.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3011,
+  "name": "PLAYA3ULL GAMES",
+  "rpc": "https://api.mainnet.playa3ull.games",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3018,
+  "name": "AICChain Mainnet",
+  "rpc": "https://rpc.aicchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3030,
+  "name": "BC Hyper Chain Mainnet",
+  "rpc": "https://datahub-asia01.bchscan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3068,
+  "name": "Bifrost Mainnet",
+  "rpc": "https://public-01.mainnet.bifrostnetwork.com/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3210,
+  "name": "AVI OS",
+  "rpc": "https://rpc-os.avicoin.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3223,
+  "name": "XO Market",
+  "rpc": "https://rpc-mainnet-2.xo.market",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3269,
+  "name": "Dubxcoin network",
+  "rpc": "https://rpcmain.arabianchain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3282,
+  "name": "Irys Mainnet Beta",
+  "rpc": "https://mainnet-beta-rpc.irys.xyz/v1/execution-rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3301,
+  "name": "Realio",
+  "rpc": "https://json-rpc.realio.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3318,
+  "name": "VORA Chain",
+  "rpc": "https://vorascan.io/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3344,
+  "name": "Pentagon Chain",
+  "rpc": "https://rpc.pentagon.games",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3355,
+  "name": "AETRON Mainnet",
+  "rpc": "https://entrypoint-mainnet.aetron.ai",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3366,
+  "name": "Meroneum",
+  "rpc": "https://mainnet-node1.meronscan.ai",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3424,
+  "name": "EVOLVE Mainnet",
+  "rpc": "https://rpc.evoexplorer.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3502,
+  "name": "JFINPOS",
+  "rpc": "https://rpc.jfinpos.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3535,
+  "name": "Amero X Network",
+  "rpc": "https://amxrpc.link/public/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3567,
+  "name": "Trustgreen Chain",
+  "rpc": "https://rpc.trustgreenscan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3600,
+  "name": "AiFinance Smart Chain",
+  "rpc": "https://rpc.aifisc.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3666,
+  "name": "Jouleverse",
+  "rpc": "https://rpc.jnsdao.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3864,
+  "name": "Haust Network",
+  "rpc": "https://3864.rpc.thirdweb.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3989,
+  "name": "Pione Trace Mainnet",
+  "rpc": "https://rpc.pionetrace.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4000,
+  "name": "Ozone Chain Mainnet",
+  "rpc": "https://node1.ozonechain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4048,
+  "name": "GANchain L1",
+  "rpc": "https://rpc.gpu.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4111,
+  "name": "E Canna Mainnet",
+  "rpc": "https://rpc.ecnascan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4114,
+  "name": "Citrea Mainnet",
+  "rpc": "https://rpc.mainnet.citrea.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4200,
+  "name": "Merlin Mainnet",
+  "rpc": "https://rpc.merlinchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4207,
+  "name": "Layer Edge Mainnet",
+  "rpc": "https://rpc.layeredge.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4217,
+  "name": "Tempo Mainnet",
+  "rpc": "https://rpc.mainnet.tempo.xyz",
+  "code_bytes": 3808,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4289,
+  "name": "TPIX Chain",
+  "rpc": "https://rpc.tpix.online",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4337,
+  "name": "Beam",
+  "rpc": "https://build.onbeam.com/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4352,
+  "name": "MemeCore",
+  "rpc": "https://rpc.memecore.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4488,
+  "name": "Hydra Chain",
+  "rpc": "https://rpc-mainnet.hydrachain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4509,
+  "name": "Studio Chain",
+  "rpc": "https://studiochain-cf4a1621.calderachain.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4599,
+  "name": "GTBS Chain",
+  "rpc": "https://mainnet-rpc.gtbsblockchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4613,
+  "name": "VERY Mainnet",
+  "rpc": "https://rpc.verylabs.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4646,
+  "name": "MST Mainnet",
+  "rpc": "https://mariorpc.mstblockchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4683,
+  "name": "Intertrain Mainnet",
+  "rpc": "https://rpc.intertrain.online/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4848,
+  "name": "BlockSurety",
+  "rpc": "https://rpc.blocksurety.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 4936,
+  "name": "Prodao Mainnet",
+  "rpc": "https://rpc.prodao.club",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5031,
+  "name": "Somnia Mainnet",
+  "rpc": "https://somnia-rpc.publicnode.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5069,
+  "name": "Danny",
+  "rpc": "https://rpc.dannyscan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5080,
+  "name": "Pione Zero",
+  "rpc": "https://rpc.zeroscan.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5108,
+  "name": "AnyChain",
+  "rpc": "https://mainnet.anychainscan.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5232,
+  "name": "LiterMark Chain",
+  "rpc": "https://litermark.org/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5291,
+  "name": "SRC Chain",
+  "rpc": "https://mainnet.srcecosystem.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5333,
+  "name": "Netsbo",
+  "rpc": "https://rpc1.netsbo.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5424,
+  "name": "edeXa Mainnet",
+  "rpc": "https://rpc.edexa.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5511,
+  "name": "PointPay Mainnet",
+  "rpc": "https://rpc-mainnet.pointpay.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5550,
+  "name": "Orden Global",
+  "rpc": "https://ordenglobal-rpc.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5566,
+  "name": "TAAQO Mainnet",
+  "rpc": "https://rpc.taaqo.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5570,
+  "name": "Treasurenet Aurora",
+  "rpc": "https://rpc.treasurenet.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5589,
+  "name": "Jamton",
+  "rpc": "https://rpc.jamton.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5680,
+  "name": "SCDO Shard0",
+  "rpc": "https://scdo.com.au/rpc/0",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5800,
+  "name": "TBURN Mainnet",
+  "rpc": "https://rpc.tburn.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5858,
+  "name": "Chang Chain Foundation Mainnet",
+  "rpc": "https://rpc.cthscan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5869,
+  "name": "Wegochain Rubidium Mainnet",
+  "rpc": "https://proxy.wegochain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6001,
+  "name": "BounceBit Mainnet",
+  "rpc": "https://fullnode-mainnet.bouncebitapi.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6119,
+  "name": "UPTN",
+  "rpc": "https://node-api.uptn.io/v1/ext/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6165,
+  "name": "Blockmaze Mainnet",
+  "rpc": "https://rpc.blockmaze.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6278,
+  "name": "Rails",
+  "rpc": "https://mainnet.steamexchange.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6292,
+  "name": "MAYA CHAIN",
+  "rpc": "https://rpc.mayachain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6301,
+  "name": "dual network",
+  "rpc": "https://rpc.dual.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6359,
+  "name": "LoraChain Mainnet",
+  "rpc": "https://rpc.lorachain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6714,
+  "name": "ANUBIS Mainnet",
+  "rpc": "https://rpc.anubispace.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6736,
+  "name": "Vexanium Mainnet",
+  "rpc": "https://api.windcrypto.com/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6789,
+  "name": "Gold Smart Chain Mainnet",
+  "rpc": "https://rpc-mainnet.goldsmartchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6880,
+  "name": "MTT Network",
+  "rpc": "https://evm-rpc.mtt.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6999,
+  "name": "PolySmartChain",
+  "rpc": "https://seed0.polysmartchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7011,
+  "name": "LinkLooot Mainnet",
+  "rpc": "https://rpc.linklooot.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7200,
+  "name": "exSat Mainnet",
+  "rpc": "https://evm.exsat.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7233,
+  "name": "InitVerse Mainnet",
+  "rpc": "https://rpc-mainnet.inichain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7337,
+  "name": "Pruv Mainnet",
+  "rpc": "https://rpc.pruv.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7341,
+  "name": "Shyft Mainnet",
+  "rpc": "https://rpc.shyft.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7531,
+  "name": "Rome Rubicon Mainnet",
+  "rpc": "https://rubicon.mainnet.romeprotocol.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7676,
+  "name": "Racaille Smart Chain",
+  "rpc": "https://rpc.racaille.dev",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7777,
+  "name": "TTL Coin",
+  "rpc": "https://rpc.ttl1.top",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7789,
+  "name": "WCAHT",
+  "rpc": "https://denvion.com/eth",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7862,
+  "name": "MaalChain V2",
+  "rpc": "https://node1-mainnet-new.maalscan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7872,
+  "name": "NVNM Chain Mainnet",
+  "rpc": "https://rpc.nvnm.mainnet.nvnmchain.io",
+  "code_bytes": 3808,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7932,
+  "name": "Univex Network",
+  "rpc": "https://rpc.univexnetwork.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8004,
+  "name": "ProbeChain Mainnet",
+  "rpc": "https://proscan.pro/chain/rydberg-rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8088,
+  "name": "Helix Chain",
+  "rpc": "https://rpc.thehelixchain.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8118,
+  "name": "Shardeum",
+  "rpc": "https://api.shardeum.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8668,
+  "name": "Hela Official Runtime Mainnet",
+  "rpc": "https://mainnet-rpc.helachain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8721,
+  "name": "EB-Chain",
+  "rpc": "https://rpc.ebcscan.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8726,
+  "name": "Storagechain Mainnet",
+  "rpc": "https://mainnet-validator.storagechain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8732,
+  "name": "Bullions Smart Chain",
+  "rpc": "https://rpc.bullionsx.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8800,
+  "name": "Azore Mainnet",
+  "rpc": "https://rpc-mainnet.azore.technology",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8825,
+  "name": "QVTX",
+  "rpc": "https://rpc.qvtxaeon.io/_rpc/8825",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8846,
+  "name": "Garuda Chain Mainnet",
+  "rpc": "https://rpc.garudachain.id",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8880,
+  "name": "Unique",
+  "rpc": "https://rpc.unique.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8889,
+  "name": "Vyvo Smart Chain",
+  "rpc": "https://vsc-dataseed.vyvo.org:8889",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8989,
+  "name": "Giant Mammoth Mainnet",
+  "rpc": "https://rpc-asia.gmmtchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 8995,
+  "name": "bloxberg",
+  "rpc": "https://core.bloxberg.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9002,
+  "name": "Kortana",
+  "rpc": "https://zeus-rpc.mainnet.kortana.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9005,
+  "name": "Lithosphere Mainnet",
+  "rpc": "https://rpc-mainnet.litho.ai",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9008,
+  "name": "Shido Network",
+  "rpc": "https://shido-mainnet-archive-lb-nw5es9.zeeve.net/USjg7xqUmCZ4wCsqEOOE/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9009,
+  "name": "YoChain",
+  "rpc": "https://rpc.yochain.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9200,
+  "name": "LightchainAI Mainnet",
+  "rpc": "https://rpc.mainnet.lightchain.ai",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9601,
+  "name": "KUB Layer 2 Mainnet",
+  "rpc": "https://kublayer2.kubchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9801,
+  "name": "QoreChain",
+  "rpc": "https://evm.qore.host",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9898,
+  "name": "Larissa Chain",
+  "rpc": "https://rpc.larissa.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9922,
+  "name": "JingleX L2",
+  "rpc": "https://rpc.jinglex.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9933,
+  "name": "ByteChain Mainnet",
+  "rpc": "https://rpc.bexc.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9996,
+  "name": "Mind Smart Chain Mainnet",
+  "rpc": "https://rpc-msc.mindchain.info",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 10000,
+  "name": "Smart Bitcoin Cash",
+  "rpc": "https://smartbch.greyh.at",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 10002,
+  "name": "DaimoX One",
+  "rpc": "https://api.daimox.network/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 10121,
+  "name": "Ozone Mainnet",
+  "rpc": "https://chain.ozonescan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 10507,
+  "name": "Numbers Mainnet",
+  "rpc": "https://mainnetrpc.num.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 10791,
+  "name": "TrustBitcoin Mainnet",
+  "rpc": "https://rpc.trustbitcoin.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 11169,
+  "name": "Gleec Mainnet",
+  "rpc": "https://evm-rpc.gleec.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 11501,
+  "name": "GEB Mainnet",
+  "rpc": "https://rpc-mainnet-1.geb.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 11504,
+  "name": "GEB Signet",
+  "rpc": "https://signet.geb.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 11891,
+  "name": "Polygon Supernet Arianee",
+  "rpc": "https://rpc.polygonsupernet.public.arianee.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 11941,
+  "name": "NAKAM Chain",
+  "rpc": "https://rpc.nakamcoin.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 13441,
+  "name": "Bridgeless Mainnet",
+  "rpc": "https://eth-rpc.node0.mainnet.bridgeless.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 14204,
+  "name": "BTZ Chain",
+  "rpc": "https://rpc.btzchain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 15259,
+  "name": "Poodl Mainnet",
+  "rpc": "https://rpc.poodl.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 15551,
+  "name": "LoopNetwork Mainnet",
+  "rpc": "https://api.mainnetloop.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 15675,
+  "name": "HOLODAO Mainnet",
+  "rpc": "https://rpc.holodao.ai",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 16166,
+  "name": "Cypherium Mainnet",
+  "rpc": "https://pubnodes.cypherium.io/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 17217,
+  "name": "KONET Mainnet",
+  "rpc": "https://api.kon-wallet.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 17771,
+  "name": "DMD Diamond",
+  "rpc": "https://rpc.bit.diamonds",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 19518,
+  "name": "Smart Technology Chain",
+  "rpc": "https://rpc.stcexplorer.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 19911,
+  "name": "Entropy Chain",
+  "rpc": "https://rpc-mainnet.entropychain.live",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 19991,
+  "name": "Ultra EVM Network",
+  "rpc": "https://evm.ultra.eosusa.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 20232,
+  "name": "QVTX Aeon",
+  "rpc": "https://rpc.quantvestrix.io/_rpc/20232",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 20250,
+  "name": "CHEESE Blockchain",
+  "rpc": "https://cheeseblockchain.com/api/rpc",
+  "code_bytes": 32,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 20260,
+  "name": "SGA Chain",
+  "rpc": "https://rpc.sgamainnet.ai",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 20678,
+  "name": "Final Chain",
+  "rpc": "https://chain.final-de.fi",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 20993,
+  "name": "Fluent Developer Preview",
+  "rpc": "https://rpc.dev.gblend.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 21000,
+  "name": "Action Mainnet",
+  "rpc": "https://rpc.actionblockchain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 21133,
+  "name": "All About Health",
+  "rpc": "https://rpc.aah.name",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 21210,
+  "name": "1Money Network Mainnet",
+  "rpc": "https://rpc.mainnet.1money.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 21223,
+  "name": "DCpay Mainnet",
+  "rpc": "https://rpc.dcpay.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 21816,
+  "name": "omChain Mainnet",
+  "rpc": "https://seed.omchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 21912,
+  "name": "BSL Mainnet",
+  "rpc": "http://rpc-mainnet.nftruth.io:8545",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 21970,
+  "name": "APChain",
+  "rpc": "https://rpc.apchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 22888,
+  "name": "Access Network",
+  "rpc": "https://accesschain.org/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 24734,
+  "name": "MintMe.com Coin",
+  "rpc": "https://node1.mintme.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 25888,
+  "name": "Hammer Chain Mainnet",
+  "rpc": "https://www.hammerchain.io/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 26262,
+  "name": "Coinbosa Chain",
+  "rpc": "https://explorer.coinbosa.com/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 26483,
+  "name": "DucatusX",
+  "rpc": "https://ducx-mainnet-node1.rocknblock.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 26800,
+  "name": "ANT CHAIN",
+  "rpc": "https://rpc.antchain.tech",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 31338,
+  "name": "BitVault BVM20",
+  "rpc": "https://rpc.bitvault.club",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 32026,
+  "name": "Numen Mainnet",
+  "rpc": "https://rpc.numen-network.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 33003,
+  "name": "Zero [ATLAS]",
+  "rpc": "https://api.atlas.layerzero.network/zone-rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 33303,
+  "name": "QOM",
+  "rpc": "https://rpc.qomx.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 34504,
+  "name": "ZEUS Mainnet",
+  "rpc": "https://mainnet-rpc.zeuschainscan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 35147,
+  "name": "CoinAfrica",
+  "rpc": "https://rpc.coinafrica.tech",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 36000,
+  "name": "Voidchain Mainnet",
+  "rpc": "https://wallet.voidchain.net/api",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 36900,
+  "name": "ADI Chain",
+  "rpc": "https://adi.drpc.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 38833,
+  "name": "Igra Mainnet",
+  "rpc": "https://rpc.igralabs.com:8545",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 39500,
+  "name": "Cincoin Mainnet",
+  "rpc": "https://rpc.cincoin.asia",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 39797,
+  "name": "Energi Mainnet",
+  "rpc": "https://nodeapi.energi.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 39815,
+  "name": "OHO Mainnet",
+  "rpc": "https://mainnet.oho.ai",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 41444,
+  "name": "Nesa",
+  "rpc": "https://erpc.nesa.ai",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 42420,
+  "name": "Asset Chain Mainnet",
+  "rpc": "https://mainnet-rpc.assetchain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 44001,
+  "name": "QDay Mainnet",
+  "rpc": "https://rpc.qday.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 47805,
+  "name": "REI Network",
+  "rpc": "https://rpc.rei.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 50000,
+  "name": "Citronus",
+  "rpc": "https://rpc.citronus.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 50024,
+  "name": "BitBadges",
+  "rpc": "https://evm-rpc.bitbadges.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 52401,
+  "name": "Quinvium",
+  "rpc": "https://rpc.quinvium.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 56789,
+  "name": "VELO Labs Mainnet",
+  "rpc": "https://nova.velo.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 60603,
+  "name": "POTOS Mainnet",
+  "rpc": "https://rpc.potos.hk",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 61564,
+  "name": "Gelatine Network",
+  "rpc": "https://rpc.pine.ink",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 61803,
+  "name": "Etica Mainnet",
+  "rpc": "https://eticamainnet.eticascan.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 62124,
+  "name": "FractalAI",
+  "rpc": "https://api.fractalai.net.co",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 62606,
+  "name": "Apollo Mainnet",
+  "rpc": "https://mainnet-rpc.apolloscan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 62621,
+  "name": "MultiVAC Mainnet",
+  "rpc": "https://rpc.mtv.ac",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 63000,
+  "name": "eSync Network Mainnet",
+  "rpc": "https://rpc.ecredits.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 64137,
+  "name": "Galdrion Mainnet",
+  "rpc": "https://rpc-mainnet.galdrionscan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 65450,
+  "name": "Scolcoin Mainnet",
+  "rpc": "https://mainnet-rpc.scolcoin.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 68414,
+  "name": "Henesys",
+  "rpc": "https://henesys-rpc.msu.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 69420,
+  "name": "CHEESE Blockchain",
+  "rpc": "https://cheesescan.com/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 70001,
+  "name": "Thinkium Mainnet Chain 1",
+  "rpc": "https://proxy1.thinkiumrpc.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 70002,
+  "name": "Thinkium Mainnet Chain 2",
+  "rpc": "https://proxy2.thinkiumrpc.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 70007,
+  "name": "Seven Chain",
+  "rpc": "https://theseven.meme/api/seven-chain/jsonrpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 70103,
+  "name": "Thinkium Mainnet Chain 103",
+  "rpc": "https://proxy103.thinkiumrpc.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 71111,
+  "name": "GuapcoinX",
+  "rpc": "https://rpc-mainnet.guapcoinx.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 72020,
+  "name": "EAV7",
+  "rpc": "https://rpc.eavscan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 73115,
+  "name": "ICB Network",
+  "rpc": "https://rpc1-mainnet.icbnetwork.info",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 73790,
+  "name": "NV-CHAIN",
+  "rpc": "https://rpc.neurovatic.ai/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 75512,
+  "name": "GEEK Verse Mainnet",
+  "rpc": "https://rpc.geekout-pte.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 77001,
+  "name": "BORAchain mainnet",
+  "rpc": "https://public-node.api.boraportal.com/bora/mainnet",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 77778,
+  "name": "StreetDog Chain",
+  "rpc": "https://rpc.chain.streetdog.me",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 78281,
+  "name": "Dragonfly Mainnet (Hexapod)",
+  "rpc": "https://dragonfly-rpc.phoenix-systems.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 78753,
+  "name": "Stapleport",
+  "rpc": "https://rpc.stapleport.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 80096,
+  "name": "Hizoco mainnet",
+  "rpc": "https://hizoco.net/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 80451,
+  "name": "Geo Genesis",
+  "rpc": "https://rpc-geo-genesis-h0q2s21xx8.t.conduit.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 81630,
+  "name": "SteemVM",
+  "rpc": "https://evm.steemvmscan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 83592,
+  "name": "Katron AI Mainnet",
+  "rpc": "https://blockchain-rpc1.katronai.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 88008,
+  "name": "OmniCoin",
+  "rpc": "https://rpc.omnicoin.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 88088,
+  "name": "PLUS Mainnet",
+  "rpc": "https://plusmain.net/api/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 88788,
+  "name": "PropTech Mainnet",
+  "rpc": "https://mainnet.ptekcoin.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 88868,
+  "name": "QTSCHAIN Mainnet",
+  "rpc": "https://rpc-1.qts-chain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 90025,
+  "name": "AIPaw Mainnet",
+  "rpc": "https://rpc.aipaw.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 96369,
+  "name": "Lux Mainnet",
+  "rpc": "https://api.lux.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 96370,
+  "name": "Lumoz Chain Mainnet",
+  "rpc": "https://rpc.lumoz.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 97453,
+  "name": "Sidra Chain",
+  "rpc": "https://node.sidrachain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 97741,
+  "name": "PEPE Unchained",
+  "rpc": "https://rpc-pepu-v2-mainnet-0.t.conduit.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 99110,
+  "name": "Dorsen Chain",
+  "rpc": "https://mainnet-rpc.dorsenscan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 99566,
+  "name": "Tractsafe Mainnet",
+  "rpc": "https://xapi.tractsafe.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 100001,
+  "name": "QuarkChain Mainnet Shard 0",
+  "rpc": "http://eth-jrpc.mainnet.quarkchain.io:39000",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 100002,
+  "name": "QuarkChain Mainnet Shard 1",
+  "rpc": "http://eth-jrpc.mainnet.quarkchain.io:39001",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 100003,
+  "name": "QuarkChain Mainnet Shard 2",
+  "rpc": "http://eth-jrpc.mainnet.quarkchain.io:39002",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 100004,
+  "name": "QuarkChain Mainnet Shard 3",
+  "rpc": "http://eth-jrpc.mainnet.quarkchain.io:39003",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 100005,
+  "name": "QuarkChain Mainnet Shard 4",
+  "rpc": "http://eth-jrpc.mainnet.quarkchain.io:39004",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 100006,
+  "name": "QuarkChain Mainnet Shard 5",
+  "rpc": "http://eth-jrpc.mainnet.quarkchain.io:39005",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 100007,
+  "name": "QuarkChain Mainnet Shard 6",
+  "rpc": "http://eth-jrpc.mainnet.quarkchain.io:39006",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 100008,
+  "name": "QuarkChain Mainnet Shard 7",
+  "rpc": "http://eth-jrpc.mainnet.quarkchain.io:39007",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 100009,
+  "name": "VeChain",
+  "rpc": "https://rpc-mainnet.vechain.energy",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 101010,
+  "name": "Global Trust Network",
+  "rpc": "https://gtn.stabilityprotocol.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 101101,
+  "name": "Vordium",
+  "rpc": "https://rpc.vordium.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 102030,
+  "name": "Creditcoin",
+  "rpc": "https://creditcoin.drpc.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 110110,
+  "name": "Mars Credit",
+  "rpc": "https://rpc.marscredit.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 122605,
+  "name": "SWSS Chain",
+  "rpc": "https://swssrpc.swss.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 140586,
+  "name": "BEXChain",
+  "rpc": "https://rpc.bexchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 168169,
+  "name": "MUD Chain",
+  "rpc": "https://rpc.mud.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 179170,
+  "name": "Transparency Solution",
+  "rpc": "https://rpc-api.transparency.solutions",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 179205,
+  "name": "Dinari Financial Network Paper",
+  "rpc": "https://subnets.avax.network/dfnpaper/testnet/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 190278,
+  "name": "GomChain Mainnet",
+  "rpc": "https://rpc.gomchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 200200,
+  "name": "Zoo Mainnet",
+  "rpc": "https://api.zoo.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 201022,
+  "name": "FONChain Mainnet",
+  "rpc": "https://fsc-dataseed1.fonscan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 202110,
+  "name": "Dinari Financial Network",
+  "rpc": "https://subnets.avax.network/dinari/mainnet/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 202308,
+  "name": "StarChain",
+  "rpc": "https://rpc.starryscan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 202555,
+  "name": "Kasplex zkEVM Mainnet",
+  "rpc": "https://evmrpc.kasplex.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 202610,
+  "name": "MIAMA Chain",
+  "rpc": "https://miama.vidainnovasystem.top/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 212013,
+  "name": "Heima",
+  "rpc": "https://rpc.heima-parachain.heima.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 220312,
+  "name": "KultChain",
+  "rpc": "https://rpc.kultchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 221978,
+  "name": "MANORA",
+  "rpc": "https://rpc.manoracoin.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 222222,
+  "name": "Hydration",
+  "rpc": "https://hydration-rpc.n.dwellir.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 224433,
+  "name": "CONET Cancun",
+  "rpc": "https://224433.rpc.thirdweb.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 232425,
+  "name": "Aries Chain Mainnet",
+  "rpc": "https://rpc.arieschain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 240241,
+  "name": "Studio Blockchain Mainnet",
+  "rpc": "https://mainnet.studio-blockchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 240884,
+  "name": "HIPERCAPITAL FINANCE Chain",
+  "rpc": "https://rpc.hipercapitalfinance.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 250210,
+  "name": "PlasticHero",
+  "rpc": "https://rpc.plasticherokorea.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 250611,
+  "name": "StreamChain",
+  "rpc": "https://rpc.strmchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 258432,
+  "name": "Althea L1 Mainnet",
+  "rpc": "https://rpc.althea.zone",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 271828,
+  "name": "Datachain Rope",
+  "rpc": "https://erpc.datachain.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 274663,
+  "name": "BrainChain",
+  "rpc": "https://rpc.usebrainchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 290290,
+  "name": "PMT Mainnet",
+  "rpc": "https://node1.pmtchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 290783,
+  "name": "BetaXChain Mainnet",
+  "rpc": "https://rpc.betaxchain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 303030,
+  "name": "AXION Mainnet",
+  "rpc": "https://rpc.axiondefi.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 309075,
+  "name": "One World Chain Mainnet",
+  "rpc": "https://mainnet-rpc.oneworldchain.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 314169,
+  "name": "VCR Chain",
+  "rpc": "https://rpc.vcrchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 327126,
+  "name": "WABA Chain Mainnet",
+  "rpc": "https://rpc.wabaworld.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 330844,
+  "name": "TTcoin Smart Chain Mainnet",
+  "rpc": "https://mainnet-rpc.tscscan.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 355110,
+  "name": "Bitfinity Network Mainnet",
+  "rpc": "https://mainnet.bitfinity.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 360890,
+  "name": "LAVITA Mainnet",
+  "rpc": "https://tsub360890-eth-rpc.thetatoken.org/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 381931,
+  "name": "Metal C-Chain",
+  "rpc": "https://api.metalblockchain.org/ext/bc/C/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 381932,
+  "name": "Metal Tahoe C-Chain",
+  "rpc": "https://tahoe.metalblockchain.org/ext/bc/C/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 420000,
+  "name": "Infinaeon",
+  "rpc": "https://420000.rpc.thirdweb.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 428428,
+  "name": "Incentium",
+  "rpc": "https://evm.incentium.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 432204,
+  "name": "Dexalot Subnet",
+  "rpc": "https://subnets.avax.network/dexalot/mainnet/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 440017,
+  "name": "Graphite Mainnet",
+  "rpc": "https://anon-entrypoint-1.atgraphite.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 482120,
+  "name": "Bitcoin Swap",
+  "rpc": "https://rpc.btcw.tech",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 620156,
+  "name": "PeerCash",
+  "rpc": "https://rpc.peercash.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 641230,
+  "name": "Bear Network Chain Mainnet",
+  "rpc": "https://brnkc-mainnet.bearnetwork.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 698369,
+  "name": "Primea Network Mainnet",
+  "rpc": "http://rpc.primeanetwork.com/rpc-http",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 704851,
+  "name": "Mars Chain",
+  "rpc": "https://rpc.mars-scan.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 761412,
+  "name": "Miexs Smartchain",
+  "rpc": "https://mainnet-rpc.miexs.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 777178,
+  "name": "MakaChain Mainnet",
+  "rpc": "https://api.makachain.io/ext/bc/2TfGh1pyDoumsDgTxDmWoseRD7GGRwrpX19HLsQdeCRqwK9BqZ/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 800001,
+  "name": "OctaSpace",
+  "rpc": "https://rpc.octa.space",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 810180,
+  "name": "zkLink Nova Mainnet",
+  "rpc": "https://rpc.zklink.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 837291,
+  "name": "BiniChain",
+  "rpc": "https://rpc.binibit.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 838838,
+  "name": "HyperCluster",
+  "rpc": "https://rpc.hypercluster.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 882026,
+  "name": "Warga Network L1",
+  "rpc": "https://umkmrumahan.com/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 955305,
+  "name": "Eluvio Content Fabric",
+  "rpc": "https://host-76-74-28-232.contentfabric.io/eth",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 963369,
+  "name": "AVI Coin",
+  "rpc": "https://rpc.avicoin.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 999999,
+  "name": "AmChain",
+  "rpc": "https://node1.amchain.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1000001,
+  "name": "WebChain ETK",
+  "rpc": "https://rpc.webchain.e-talk.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1313114,
+  "name": "Etho Protocol",
+  "rpc": "https://rpc.ethoprotocol.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2121217,
+  "name": "GGCHAIN Mainnet",
+  "rpc": "https://rpc.gghyper.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2222222,
+  "name": "Coinweb BNB shard",
+  "rpc": "https://api-cloud.coinweb.io/eth-rpc-service/bnb",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2611555,
+  "name": "DPU Chain",
+  "rpc": "https://sc-rpc.dpu.ac.th",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5261646,
+  "name": "Pinch",
+  "rpc": "https://pinch.network/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 5552020,
+  "name": "Windpay Mainnet",
+  "rpc": "https://rpc.windpay.org/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 6666665,
+  "name": "Safe(AnWang) Mainnet",
+  "rpc": "https://safe4.anwang.com/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7000700,
+  "name": "JMDT Mainnet",
+  "rpc": "https://rpc.jmdt.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7771777,
+  "name": "VALYGO Smartchain",
+  "rpc": "https://rpc-gw-1.vyoscan.com/ext/bc/2t51dXsuxUvd9teY9TKEJmgxmxMk3CRF88UYTA4HQgjeYZqzSX/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 7773777,
+  "name": "VALYGO NFT",
+  "rpc": "https://rpc-gw-2.vyoscan.com/ext/bc/2RyzsmGypNQZPby1miwMMV8spTvhgd9qd2peNRzU1mErUQqSSw/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 9322252,
+  "name": "XCAP",
+  "rpc": "https://xcap-mainnet.relay.xcap.network/znzvh2ueyvm2yts5fv5gnul395jbkfb2/rpc1",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 12082025,
+  "name": "ONFA Chain Mainnet",
+  "rpc": "https://rpc.onfachain.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 12142816,
+  "name": "Winmar Chain",
+  "rpc": "https://rpc.winmarchain.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 13600000,
+  "name": "Humanity",
+  "rpc": "https://humanity-main.g.alchemy.com/public",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 13863860,
+  "name": "Symbiosis",
+  "rpc": "https://symbiosis.calderachain.xyz/http",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 15112026,
+  "name": "Bleno Network",
+  "rpc": "https://bleno.com.br/hub/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 18896214,
+  "name": "Crynux on Base",
+  "rpc": "https://json-rpc.base.crynux.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 18896215,
+  "name": "Crynux on RH",
+  "rpc": "https://json-rpc.rh.crynux.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 19880818,
+  "name": "DeepBrainChain Mainnet",
+  "rpc": "https://rpc.dbcwallet.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 20250217,
+  "name": "Xphere Mainnet",
+  "rpc": "https://rpc.ankr.com/xphere_mainnet",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 20250825,
+  "name": "Vcitychain Mainnet",
+  "rpc": "https://mainnet-rpc.vcity.app",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 20260131,
+  "name": "Meta Assets Chain",
+  "rpc": "https://rpc.ma-chain.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 20261001,
+  "name": "Cookchain Mainnet",
+  "rpc": "https://rpc.cookscan.net/evm",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 22052002,
+  "name": "Excelon Mainnet",
+  "rpc": "https://edgewallet1.xlon.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 27272727,
+  "name": "Pecu Novus Mainnet",
+  "rpc": "https://mainnet.pecunovus.net",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 38391207,
+  "name": "GLOBALCHAIN",
+  "rpc": "https://rpc.brantley-global.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 42424242,
+  "name": "GenLayer Mainnet",
+  "rpc": "https://rpc.chain.genlayer.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 46630022,
+  "name": "SPCX Chain Mainnet",
+  "rpc": "https://rpc.spcxchain.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 47382916,
+  "name": "Unipoly Chain Mainnet",
+  "rpc": "https://rpc.unpchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 55452773,
+  "name": "ElyonChain",
+  "rpc": "https://mainnet.elyon.network/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 61717561,
+  "name": "Aquachain",
+  "rpc": "https://c.onical.org",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 65000000,
+  "name": "Autonity Mainnet",
+  "rpc": "https://autonity.rpc.web3cdn.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 65536001,
+  "name": "Sovra",
+  "rpc": "https://rpc.sovra.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 76857769,
+  "name": "Lumera",
+  "rpc": "https://evm-rpc.lumera.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 101001000,
+  "name": "Prismo Glassnet",
+  "rpc": "https://rpc.glassnet.prismo.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 311752642,
+  "name": "OneLedger Mainnet",
+  "rpc": "https://mainnet-rpc.oneledger.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 420420418,
+  "name": "Kusama",
+  "rpc": "https://eth-rpc-kusama.polkadot.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 420420419,
+  "name": "Polkadot",
+  "rpc": "https://eth-rpc.polkadot.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 420420421,
+  "name": "Westend Asset Hub",
+  "rpc": "https://westend-asset-hub-eth-rpc.polkadot.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 728126428,
+  "name": "Tron Mainnet",
+  "rpc": "https://tron.api.pocket.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 973164827,
+  "name": "MobileNode Chain",
+  "rpc": "https://rpc.mobilenode.ru",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1213549903,
+  "name": "Mirasmanda",
+  "rpc": "https://rpc.evm.mirasmanda.uz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1215655279,
+  "name": "Mirasmanda UAT",
+  "rpc": "https://rpc-uat.evm.mirasmanda.uz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1313161567,
+  "name": "Turbo",
+  "rpc": "https://rpc-0x4e45415f.aurora-cloud.dev",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1313161573,
+  "name": "Tuxappcoin",
+  "rpc": "https://rpc-0x4e454165.aurora-cloud.dev",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1313161911,
+  "name": "Crynux on Near",
+  "rpc": "https://json-rpc.near.crynux.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1313161916,
+  "name": "Omega Mainnet",
+  "rpc": "https://0x4e4542bc.rpc.aurora-cloud.dev",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1380996178,
+  "name": "RaptorChain",
+  "rpc": "https://rpc.raptorchain.io/web3",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1415006552,
+  "name": "TWIX Mainnet",
+  "rpc": "https://evm.twixchain.com",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 1666600001,
+  "name": "Harmony Mainnet Shard 1",
+  "rpc": "https://s1.api.harmony.one",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2494104990,
+  "name": "Tron Shasta",
+  "rpc": "https://api.shasta.trongrid.io/jsonrpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3078101055,
+  "name": "GUT Network",
+  "rpc": "https://rpc.gut.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 3448148188,
+  "name": "Tron Nile",
+  "rpc": "https://nile.trongrid.io/jsonrpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 197710212030,
+  "name": "Ntity Mainnet",
+  "rpc": "https://rpc.ntity.io",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 383414847825,
+  "name": "Zeniq",
+  "rpc": "https://api.zeniq.network",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 123354377739506,
+  "name": "Strato",
+  "rpc": "https://noderpc.strato.nexus/rpc",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 428962654539583,
+  "name": "Yominet",
+  "rpc": "https://jsonrpc-yominet-1.anvil.asia-southeast.initia.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ },
+ {
+  "chain_id": 2716446429837001,
+  "name": "DuckFourFourChain",
+  "rpc": "https://main-duckchain.zeninhost.xyz",
+  "code_bytes": 0,
+  "multicall_verified": false
+ }
+]

@@ -1,0 +1,2882 @@
+[
+  {
+    "chain_id": 94,
+    "name": "SwissDLT",
+    "url": "https://rpc-light.swissdlt.tech",
+    "status": "alive",
+    "reason": "chainId 94 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 109,
+    "name": "Shibarium",
+    "url": "https://rpc.shibarium.shib.io",
+    "status": "alive",
+    "reason": "chainId 109 ok, balance 0x2655d338a0e6cf21e266",
+    "retried": false
+  },
+  {
+    "chain_id": 110,
+    "name": "SwissLedger",
+    "url": "https://swiss-ledger-rpc.noku.io",
+    "status": "alive",
+    "reason": "chainId 110 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 123,
+    "name": "Fuse Sparknet",
+    "url": "https://rpc.fusespark.io",
+    "status": "alive",
+    "reason": "chainId 123 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 165,
+    "name": "Farm Chain",
+    "url": "https://rpc.fmcscan.com",
+    "status": "alive",
+    "reason": "chainId 165 ok, balance 0x56bc75e2d63100000",
+    "retried": false
+  },
+  {
+    "chain_id": 182,
+    "name": "IOST Mainnet",
+    "url": "https://l2-mainnet.iost.io",
+    "status": "alive",
+    "reason": "chainId 182 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 207,
+    "name": "VinuChain",
+    "url": "https://rpc.vinuchain.org",
+    "status": "alive",
+    "reason": "chainId 207 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 209,
+    "name": "Ri-Nn Chain",
+    "url": "https://rpc.ri-nn.io",
+    "status": "alive",
+    "reason": "chainId 209 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 227,
+    "name": "Prom",
+    "url": "https://prom-rpc.eu-north-2.gateway.fm",
+    "status": "alive",
+    "reason": "chainId 227 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 238,
+    "name": "Blast Mainnet",
+    "url": "https://zkevmrpc.blastchain.org",
+    "status": "alive",
+    "reason": "chainId 238 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 247,
+    "name": "ChooChain",
+    "url": "https://rpc.choochain.io",
+    "status": "alive",
+    "reason": "chainId 247 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 263,
+    "name": "ENI Network",
+    "url": "https://rpc.eni.top",
+    "status": "alive",
+    "reason": "chainId 263 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 287,
+    "name": "NetX Mainnet",
+    "url": "https://rpc.netxscan.io",
+    "status": "alive",
+    "reason": "chainId 287 ok, balance 0x1545f6b921e413e00",
+    "retried": false
+  },
+  {
+    "chain_id": 315,
+    "name": "WorldEcoMoney",
+    "url": "https://rpc.wemblockchain.com",
+    "status": "alive",
+    "reason": "chainId 315 ok, balance 0x1c4e89c664c92f2c21db61d6ff0aa0456180000",
+    "retried": false
+  },
+  {
+    "chain_id": 325,
+    "name": "GRVT Exchange",
+    "url": "https://rpc.grvt.io",
+    "status": "alive",
+    "reason": "chainId 325 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 329,
+    "name": "VirBiCoin",
+    "url": "https://rpc.virbicoin.com",
+    "status": "alive",
+    "reason": "chainId 329 ok, balance 0x470de4df820000",
+    "retried": false
+  },
+  {
+    "chain_id": 362,
+    "name": "Dancore",
+    "url": "https://rpc.dancorescan.com",
+    "status": "alive",
+    "reason": "chainId 362 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 434,
+    "name": "Boyaa",
+    "url": "https://rpc.boyaa.network",
+    "status": "alive",
+    "reason": "chainId 434 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 454,
+    "name": "TSX Bastion",
+    "url": "https://bastion.tsx.network/rpc",
+    "status": "alive",
+    "reason": "chainId 454 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 455,
+    "name": "TSX Horizon",
+    "url": "https://horizon.tsx.network/rpc",
+    "status": "alive",
+    "reason": "chainId 455 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 481,
+    "name": "SciMatic",
+    "url": "https://rpc.scimatic.net",
+    "status": "alive",
+    "reason": "chainId 481 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 484,
+    "name": "Camp Network Mainnet",
+    "url": "https://rpc-mainnet.campnetwork.xyz",
+    "status": "alive",
+    "reason": "chainId 484 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 488,
+    "name": "BlackFort Exchange Network",
+    "url": "https://rpc.blackfort.network/mainnet/rpc",
+    "status": "alive",
+    "reason": "chainId 488 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 505,
+    "name": "DotOne Smart Chain",
+    "url": "https://rpc.dotone.online",
+    "status": "alive",
+    "reason": "chainId 505 ok, balance 0x116ddfb667baf732",
+    "retried": false
+  },
+  {
+    "chain_id": 509,
+    "name": "BTB Chain Mainnet",
+    "url": "https://btb-dataseed.btbchain.org",
+    "status": "alive",
+    "reason": "chainId 509 ok, balance 0x127bd860b852a3e48d4dc0",
+    "retried": false
+  },
+  {
+    "chain_id": 589,
+    "name": "LadyChain",
+    "url": "https://ladyrpc.us/rpc",
+    "status": "alive",
+    "reason": "chainId 589 ok, balance 0xd02ab486cedc0000",
+    "retried": false
+  },
+  {
+    "chain_id": 677,
+    "name": "BOT Chain Mainnet",
+    "url": "https://rpc.botchain.ai",
+    "status": "alive",
+    "reason": "chainId 677 ok, balance 0x4b0941755f4001",
+    "retried": false
+  },
+  {
+    "chain_id": 680,
+    "name": "JasmyChain",
+    "url": "https://rpc.jasmyscan.net",
+    "status": "alive",
+    "reason": "chainId 680 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 714,
+    "name": "Eden",
+    "url": "https://rpc.eden.gateway.fm",
+    "status": "alive",
+    "reason": "chainId 714 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 723,
+    "name": "Bitasset Chain Mainnet",
+    "url": "https://rpc.bitassetchain.io",
+    "status": "alive",
+    "reason": "chainId 723 ok, balance 0x2646fecd4722521583",
+    "retried": false
+  },
+  {
+    "chain_id": 724,
+    "name": "LXON Mainnet",
+    "url": "https://rpc.lxon.in",
+    "status": "alive",
+    "reason": "chainId 724 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 739,
+    "name": "Pione BOS Chain Mainnet",
+    "url": "https://rpc.pionescan.com",
+    "status": "alive",
+    "reason": "chainId 739 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 743,
+    "name": "Tranched Mainnet",
+    "url": "https://tranched-mainnet.calderachain.xyz/http",
+    "status": "alive",
+    "reason": "chainId 743 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 762,
+    "name": "QRDX Mainnet",
+    "url": "https://rpc.qrdx.org",
+    "status": "wrong_chain",
+    "reason": "eth_chainId returned 7620 (0x1dc4), expected 762",
+    "retried": false
+  },
+  {
+    "chain_id": 784,
+    "name": "Ritual Network",
+    "url": "https://rpc.ritualfoundation.org",
+    "status": "alive",
+    "reason": "chainId 784 ok, balance 0x1015ea62f8",
+    "retried": false
+  },
+  {
+    "chain_id": 836,
+    "name": "BinaryHoldings Mainnet",
+    "url": "https://rpc-binaryholdings.cogitus.io/ext/bc/J3MYb3rDARLmB7FrRybinyjKqVTqmerbCr9bAXDatrSaHiLxQ/rpc",
+    "status": "alive",
+    "reason": "chainId 836 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 869,
+    "name": "WorldMobileChain-Mainnet",
+    "url": "https://worldmobilechain-mainnet.g.alchemy.com/public",
+    "status": "alive",
+    "reason": "chainId 869 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 870,
+    "name": "Autonomys Mainnet",
+    "url": "https://auto-evm.mainnet.autonomys.xyz/ws",
+    "status": "alive",
+    "reason": "chainId 870 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 890,
+    "name": "Marschain",
+    "url": "https://rpcs.marschain.net",
+    "status": "alive",
+    "reason": "chainId 890 ok, balance 0x204e710536b81e68a",
+    "retried": false
+  },
+  {
+    "chain_id": 892,
+    "name": "Advance Blockchain Mainnet",
+    "url": "https://rpc1.advanceblockchain.io",
+    "status": "alive",
+    "reason": "chainId 892 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 904,
+    "name": "Ault Blockchain Mainnet",
+    "url": "https://main-json-rpc.cloud.aultblockchain.xyz",
+    "status": "alive",
+    "reason": "chainId 904 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 938,
+    "name": "Haust Mainnet",
+    "url": "https://haust-network-rpc.eu-north-2.gateway.fm",
+    "status": "wrong_chain",
+    "reason": "eth_chainId returned 3864 (0xf18), expected 938",
+    "retried": false
+  },
+  {
+    "chain_id": 944,
+    "name": "ZIGChain",
+    "url": "https://public-zigchain-evm-rpc.numia.xyz",
+    "status": "alive",
+    "reason": "chainId 944 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1006,
+    "name": "LemonChain",
+    "url": "https://rpc.lemonchain.io",
+    "status": "alive",
+    "reason": "chainId 1006 ok, balance 0x4112a2d6bbf0ce84a",
+    "retried": false
+  },
+  {
+    "chain_id": 1015,
+    "name": "Phase Mainnet",
+    "url": "https://rpc-main.phase.xyz",
+    "status": "alive",
+    "reason": "chainId 1015 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1020,
+    "name": "Nura Chain",
+    "url": "https://rpc.nurachain.net",
+    "status": "alive",
+    "reason": "chainId 1020 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1050,
+    "name": "DIA Lasernet Mainnet",
+    "url": "https://rpc.diadata.org",
+    "status": "alive",
+    "reason": "chainId 1050 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1062,
+    "name": "Bighive Mainnet",
+    "url": "https://rpc.bighive-beets.com/osc",
+    "status": "alive",
+    "reason": "chainId 1062 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 1071,
+    "name": "OpenGPU Mainnet",
+    "url": "https://mainnet-rpc.ogpuscan.io",
+    "status": "alive",
+    "reason": "chainId 1071 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1082,
+    "name": "Anannta",
+    "url": "https://rpc-anant.ananntascan.io",
+    "status": "alive",
+    "reason": "chainId 1082 ok, balance 0x18aa0c50a41b5dc07f60",
+    "retried": true
+  },
+  {
+    "chain_id": 1110,
+    "name": "GRX Mainnet",
+    "url": "https://rpc.grxchain.io",
+    "status": "alive",
+    "reason": "chainId 1110 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1143,
+    "name": "ION Network",
+    "url": "https://ion.qaflanti.ir/api/rpc",
+    "status": "alive",
+    "reason": "chainId 1143 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1191,
+    "name": "JOA Chain",
+    "url": "https://rpc.joachain.live",
+    "status": "alive",
+    "reason": "chainId 1191 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1231,
+    "name": "Ultron Mainnet",
+    "url": "https://ultron-rpc.net",
+    "status": "alive",
+    "reason": "chainId 1231 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1236,
+    "name": "BrainArk",
+    "url": "https://rpc.brainark.online",
+    "status": "alive",
+    "reason": "chainId 1236 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 1246,
+    "name": "OM Platform Mainnet",
+    "url": "https://rpc.omplatform.com",
+    "status": "alive",
+    "reason": "chainId 1246 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 1247,
+    "name": "Miracle Chain Mainnet",
+    "url": "https://rpc.miraclechain.com/http",
+    "status": "alive",
+    "reason": "chainId 1247 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 1306,
+    "name": "STO Chain",
+    "url": "https://evm-stoc-mainnet.stochainscan.io",
+    "status": "alive",
+    "reason": "chainId 1306 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 1330,
+    "name": "ONNChain",
+    "url": "https://mainnet.onnscan.org",
+    "status": "alive",
+    "reason": "chainId 1330 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 1339,
+    "name": "Elysium Mainnet",
+    "url": "https://elysium.drpc.org",
+    "status": "wrong_chain",
+    "reason": "eth_chainId returned 99901 (0x1863d), expected 1339",
+    "retried": false
+  },
+  {
+    "chain_id": 1342,
+    "name": "BIE",
+    "url": "https://rpc.bie.ai",
+    "status": "alive",
+    "reason": "chainId 1342 ok, balance 0x0 [corrected: first probe failed 'dns: URLError Errno 8 nodename nor servname' — macOS mDNSResponder blip under ~350 lookups; 3 later probes alive and dig rpc.bie.ai = NOERROR via 1.1.1.1]",
+    "retried": true
+  },
+  {
+    "chain_id": 1394,
+    "name": "Midpoint Cross",
+    "url": "https://mainnet.midpointcross.com",
+    "status": "alive",
+    "reason": "chainId 1394 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1404,
+    "name": "BlockDAG Network",
+    "url": "https://rpc.bdagexplorer.com",
+    "status": "alive",
+    "reason": "chainId 1404 ok, balance 0x42686f4649ddd8ae5b3e295",
+    "retried": true
+  },
+  {
+    "chain_id": 1408,
+    "name": "VFlow",
+    "url": "https://vflow-rpc.zkverify.io",
+    "status": "alive",
+    "reason": "chainId 1408 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1410,
+    "name": "Liberty Reserve Chain",
+    "url": "https://rpc.lrxmining.com",
+    "status": "alive",
+    "reason": "chainId 1410 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1425,
+    "name": "ONINO Mainnet",
+    "url": "https://rpc.onino.io",
+    "status": "alive",
+    "reason": "chainId 1425 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1475,
+    "name": "CRYMAD Chain",
+    "url": "https://rpc.cmxofficial.com",
+    "status": "alive",
+    "reason": "chainId 1475 ok, balance 0x133e4205baedfaab4",
+    "retried": false
+  },
+  {
+    "chain_id": 1480,
+    "name": "Vana",
+    "url": "https://rpc.vana.org",
+    "status": "alive",
+    "reason": "chainId 1480 ok, balance 0xb2d05e00",
+    "retried": false
+  },
+  {
+    "chain_id": 1492,
+    "name": "ROON Mainnet",
+    "url": "https://rpc.roonchain.com",
+    "status": "alive",
+    "reason": "chainId 1492 ok, balance 0x227e02b687a28c997bb70e",
+    "retried": false
+  },
+  {
+    "chain_id": 1520,
+    "name": "Dolphinet Mainnet",
+    "url": "https://rpc.dolphinode.world",
+    "status": "alive",
+    "reason": "chainId 1520 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1555,
+    "name": "Datacore Smart Chain",
+    "url": "https://rpc01.dscscan.io",
+    "status": "alive",
+    "reason": "chainId 1555 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1576,
+    "name": "Mawari Mainnet",
+    "url": "https://rpc.mawari.net/http",
+    "status": "alive",
+    "reason": "chainId 1576 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1611,
+    "name": "NVNM Mainnet EVM",
+    "url": "https://evm.nvnmchain.io",
+    "status": "alive",
+    "reason": "chainId 1611 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1612,
+    "name": "OpenLedger Mainnet",
+    "url": "https://rpc.openledger.xyz",
+    "status": "alive",
+    "reason": "chainId 1612 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1662,
+    "name": "Liquichain",
+    "url": "https://mainnet.liquichain.io/rpc",
+    "status": "alive",
+    "reason": "chainId 1662 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1689,
+    "name": "NERO Mainnet",
+    "url": "https://rpc.nerochain.io",
+    "status": "alive",
+    "reason": "chainId 1689 ok, balance 0xde0433229811000",
+    "retried": false
+  },
+  {
+    "chain_id": 1707,
+    "name": "TBSI Mainnet",
+    "url": "https://1707.rpc.thirdweb.com",
+    "status": "alive",
+    "reason": "chainId 1707 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1727,
+    "name": "Ethpar Mainnet",
+    "url": "https://rpc01.ethpar.net",
+    "status": "alive",
+    "reason": "chainId 1727 ok, balance 0x2ac65375d8da2922fa9",
+    "retried": false
+  },
+  {
+    "chain_id": 1783,
+    "name": "KiiChain",
+    "url": "https://json-rpc.kiivalidator.com",
+    "status": "alive",
+    "reason": "chainId 1783 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1916,
+    "name": "Epix",
+    "url": "https://evmrpc.epix.zone",
+    "status": "alive",
+    "reason": "chainId 1916 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1919,
+    "name": "Turkchain",
+    "url": "https://rpc.turkscan.com",
+    "status": "alive",
+    "reason": "chainId 1919 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1932,
+    "name": "EGoldChain Mainnet",
+    "url": "https://rpc.goldscan.gold",
+    "status": "alive",
+    "reason": "chainId 1932 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1943,
+    "name": "Vitreus Mainnet",
+    "url": "https://rpc-mainnet.vtrs.io",
+    "status": "alive",
+    "reason": "chainId 1943 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1961,
+    "name": "Selendra Network Mainnet",
+    "url": "https://rpc.selendra.org",
+    "status": "alive",
+    "reason": "chainId 1961 ok, balance 0x2386f251f39b00",
+    "retried": false
+  },
+  {
+    "chain_id": 1982,
+    "name": "INNBC Chain",
+    "url": "https://innbcchain.io/rpc",
+    "status": "alive",
+    "reason": "chainId 1982 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1991,
+    "name": "DNetwork",
+    "url": "https://rpc.dnetwork.ai",
+    "status": "alive",
+    "reason": "chainId 1991 ok, balance 0x139ac9e1404b33cee",
+    "retried": false
+  },
+  {
+    "chain_id": 2034,
+    "name": "FST Smart Chain",
+    "url": "https://mainnet.fenixst.io",
+    "status": "alive",
+    "reason": "chainId 2034 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2105,
+    "name": "IBVM Mainnet",
+    "url": "https://rpc-mainnet.ibvm.io",
+    "status": "alive",
+    "reason": "chainId 2105 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2110,
+    "name": "Parallax",
+    "url": "https://rpc.parallaxprotocol.org",
+    "status": "alive",
+    "reason": "chainId 2110 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2184,
+    "name": "Morph Tachyon",
+    "url": "https://api.popdex.xyz/api/v1/web3/rpc",
+    "status": "alive",
+    "reason": "chainId 2184 ok, balance 0xde0b6b3a7640000",
+    "retried": false
+  },
+  {
+    "chain_id": 2255,
+    "name": "ClubMOS",
+    "url": "https://rpc.mosscan.com",
+    "status": "alive",
+    "reason": "chainId 2255 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2325,
+    "name": "MCN Blockchain",
+    "url": "https://rpc.mcnblockchain.com",
+    "status": "alive",
+    "reason": "chainId 2325 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2340,
+    "name": "Atleta Olympia",
+    "url": "https://testnet-rpc.atleta.network",
+    "status": "alive",
+    "reason": "chainId 2340 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2372,
+    "name": "BESC HYPERCHAIN",
+    "url": "https://rpc.beschyperchain.com",
+    "status": "alive",
+    "reason": "chainId 2372 ok, balance 0x36d677e5ae8490022d1",
+    "retried": false
+  },
+  {
+    "chain_id": 2559,
+    "name": "Kortho Mainnet",
+    "url": "https://www.kortho-chain.com",
+    "status": "alive",
+    "reason": "chainId 2559 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2583,
+    "name": "BlueChain",
+    "url": "https://rpc.chain.blue.org.mx",
+    "status": "alive",
+    "reason": "chainId 2583 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2605,
+    "name": "Pho Blockchain Mainnet",
+    "url": "https://mainnet.phochain.org",
+    "status": "alive",
+    "reason": "chainId 2605 ok, balance 0xd529ae9e860000",
+    "retried": false
+  },
+  {
+    "chain_id": 2606,
+    "name": "PoCRNet",
+    "url": "https://rpc2.pocrnet.ca-dag.work",
+    "status": "alive",
+    "reason": "chainId 2606 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2643,
+    "name": "Notes Network Mainnet",
+    "url": "https://rpc-mainnet.noschain.org",
+    "status": "alive",
+    "reason": "chainId 2643 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2691,
+    "name": "Splendor Mainnet",
+    "url": "https://mainnet-rpc.splendor.org",
+    "status": "alive",
+    "reason": "chainId 2691 ok, balance 0x34d294e05288b17900",
+    "retried": false
+  },
+  {
+    "chain_id": 2786,
+    "name": "Apertum",
+    "url": "https://rpc.apertum.io/ext/bc/YDJ1r9RMkewATmA7B35q1bdV18aywzmdiXwd9zGBq3uQjsCnn/rpc",
+    "status": "alive",
+    "reason": "chainId 2786 ok, balance 0x4181da182daede29132a9",
+    "retried": false
+  },
+  {
+    "chain_id": 2800,
+    "name": "AERE Network",
+    "url": "https://rpc.aere.network",
+    "status": "alive",
+    "reason": "chainId 2800 ok, balance 0x1c6bf52634000",
+    "retried": false
+  },
+  {
+    "chain_id": 2828,
+    "name": "CandyChain",
+    "url": "https://publicrpc.candychain.io",
+    "status": "alive",
+    "reason": "chainId 2828 ok, balance 0x579b700c1be828000",
+    "retried": false
+  },
+  {
+    "chain_id": 3018,
+    "name": "AICChain Mainnet",
+    "url": "https://rpc.aicchain.io",
+    "status": "alive",
+    "reason": "chainId 3018 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3111,
+    "name": "Alpha Chain Mainnet",
+    "url": "https://rpc.goalpha.org",
+    "status": "alive",
+    "reason": "chainId 3111 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3210,
+    "name": "AVI OS",
+    "url": "https://rpc-os.avicoin.org",
+    "status": "alive",
+    "reason": "chainId 3210 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3223,
+    "name": "XO Market",
+    "url": "https://rpc-mainnet-2.xo.market",
+    "status": "alive",
+    "reason": "chainId 3223 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3318,
+    "name": "VORA Chain",
+    "url": "https://vorascan.io/rpc",
+    "status": "alive",
+    "reason": "chainId 3318 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3343,
+    "name": "Edge",
+    "url": "https://edge-mainnet.g.alchemy.com/public",
+    "status": "alive",
+    "reason": "chainId 3343 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3344,
+    "name": "Pentagon Chain",
+    "url": "https://rpc.pentagon.games",
+    "status": "alive",
+    "reason": "chainId 3344 ok, balance 0x4f39bb5a7dc000",
+    "retried": false
+  },
+  {
+    "chain_id": 3355,
+    "name": "AETRON Mainnet",
+    "url": "https://entrypoint-mainnet.aetron.ai",
+    "status": "alive",
+    "reason": "chainId 3355 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3366,
+    "name": "Meroneum",
+    "url": "https://mainnet-node1.meronscan.ai",
+    "status": "alive",
+    "reason": "chainId 3366 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3377,
+    "name": "Tajirchain",
+    "url": "https://rpc.tajirchain.com",
+    "status": "alive",
+    "reason": "chainId 3377 ok, balance 0x4a89f54ef0121c00000",
+    "retried": false
+  },
+  {
+    "chain_id": 3424,
+    "name": "EVOLVE Mainnet",
+    "url": "https://rpc.evoexplorer.com",
+    "status": "alive",
+    "reason": "chainId 3424 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3502,
+    "name": "JFINPOS",
+    "url": "https://rpc.jfinpos.com",
+    "status": "alive",
+    "reason": "chainId 3502 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3535,
+    "name": "Amero X Network",
+    "url": "https://amxrpc.link/public/rpc",
+    "status": "alive",
+    "reason": "chainId 3535 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3567,
+    "name": "Trustgreen Chain",
+    "url": "https://rpc.trustgreenscan.com",
+    "status": "alive",
+    "reason": "chainId 3567 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3659,
+    "name": "ZETAPHY",
+    "url": "https://129-221-199-191.sslip.io",
+    "status": "alive",
+    "reason": "chainId 3659 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3989,
+    "name": "Pione Trace Mainnet",
+    "url": "https://rpc.pionetrace.com",
+    "status": "alive",
+    "reason": "chainId 3989 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 4111,
+    "name": "E Canna Mainnet",
+    "url": "https://rpc.ecnascan.com",
+    "status": "alive",
+    "reason": "chainId 4111 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 4114,
+    "name": "Citrea Mainnet",
+    "url": "https://rpc.mainnet.citrea.xyz",
+    "status": "alive",
+    "reason": "chainId 4114 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 4153,
+    "name": "RISE",
+    "url": "https://rpc.risechain.com",
+    "status": "alive",
+    "reason": "chainId 4153 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 4162,
+    "name": "SX Network",
+    "url": "https://rpc-rollup.sx.technology",
+    "status": "alive",
+    "reason": "chainId 4162 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 4289,
+    "name": "TPIX Chain",
+    "url": "https://rpc.tpix.online",
+    "status": "alive",
+    "reason": "chainId 4289 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 4352,
+    "name": "MemeCore",
+    "url": "https://rpc.memecore.net",
+    "status": "alive",
+    "reason": "chainId 4352 ok, balance 0x0 [corrected: first probe failed 'dns: URLError Errno 8 nodename nor servname' — macOS mDNSResponder blip under ~350 lookups; 3 later probes alive and dig rpc.memecore.net = NOERROR via 1.1.1.1]",
+    "retried": true
+  },
+  {
+    "chain_id": 4370,
+    "name": "ILITY Mainnet",
+    "url": "https://rpc.ility.xyz",
+    "status": "alive",
+    "reason": "chainId 4370 ok, balance 0x1037317aaaf6b880000",
+    "retried": true
+  },
+  {
+    "chain_id": 4488,
+    "name": "Hydra Chain",
+    "url": "https://rpc-mainnet.hydrachain.org",
+    "status": "alive",
+    "reason": "chainId 4488 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 4599,
+    "name": "GTBS Chain",
+    "url": "https://mainnet-rpc.gtbsblockchain.com",
+    "status": "alive",
+    "reason": "chainId 4599 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 4646,
+    "name": "MST Mainnet",
+    "url": "https://mariorpc.mstblockchain.com",
+    "status": "alive",
+    "reason": "chainId 4646 ok, balance 0x1ae813b2ea9f78bb10",
+    "retried": true
+  },
+  {
+    "chain_id": 4683,
+    "name": "Intertrain Mainnet",
+    "url": "https://rpc.intertrain.online/rpc",
+    "status": "alive",
+    "reason": "chainId 4683 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 4848,
+    "name": "BlockSurety",
+    "url": "https://rpc.blocksurety.net",
+    "status": "alive",
+    "reason": "chainId 4848 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 4936,
+    "name": "Prodao Mainnet",
+    "url": "https://rpc.prodao.club",
+    "status": "alive",
+    "reason": "chainId 4936 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 5069,
+    "name": "Danny",
+    "url": "https://rpc.dannyscan.com",
+    "status": "alive",
+    "reason": "chainId 5069 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 5080,
+    "name": "Pione Zero",
+    "url": "https://rpc.zeroscan.org",
+    "status": "alive",
+    "reason": "chainId 5080 ok, balance 0x12fec6b3af18543bb",
+    "retried": false
+  },
+  {
+    "chain_id": 5090,
+    "name": "Pione Chain Mainnet",
+    "url": "https://rpc.pionescan.com",
+    "status": "wrong_chain",
+    "reason": "eth_chainId returned 739 (0x2e3), expected 5090",
+    "retried": false
+  },
+  {
+    "chain_id": 5108,
+    "name": "AnyChain",
+    "url": "https://mainnet.anychainscan.org",
+    "status": "alive",
+    "reason": "chainId 5108 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 5232,
+    "name": "LiterMark Chain",
+    "url": "https://litermark.org/rpc",
+    "status": "alive",
+    "reason": "chainId 5232 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 5291,
+    "name": "SRC Chain",
+    "url": "https://mainnet.srcecosystem.com",
+    "status": "alive",
+    "reason": "chainId 5291 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 5371,
+    "name": "Settlus",
+    "url": "https://settlus-mainnet.g.alchemy.com/public",
+    "status": "alive",
+    "reason": "chainId 5371 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 5511,
+    "name": "PointPay Mainnet",
+    "url": "https://rpc-mainnet.pointpay.io",
+    "status": "alive",
+    "reason": "chainId 5511 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 5570,
+    "name": "Treasurenet Aurora",
+    "url": "https://rpc.treasurenet.io",
+    "status": "alive",
+    "reason": "chainId 5570 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 5577,
+    "name": "MSC Blockchain",
+    "url": "https://rpc.taaqo.com",
+    "status": "wrong_chain",
+    "reason": "eth_chainId returned 5566 (0x15be), expected 5577",
+    "retried": false
+  },
+  {
+    "chain_id": 5589,
+    "name": "Jamton",
+    "url": "https://rpc.jamton.network",
+    "status": "alive",
+    "reason": "chainId 5589 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 5680,
+    "name": "SCDO Shard0",
+    "url": "https://scdo.com.au/rpc/0",
+    "status": "alive",
+    "reason": "chainId 5680 ok, balance 0x6a94d74f430000",
+    "retried": false
+  },
+  {
+    "chain_id": 5858,
+    "name": "Chang Chain Foundation Mainnet",
+    "url": "https://rpc.cthscan.com",
+    "status": "alive",
+    "reason": "chainId 5858 ok, balance 0x4085247902371ab9075740",
+    "retried": false
+  },
+  {
+    "chain_id": 5888,
+    "name": "MANTRA Chain",
+    "url": "https://evm.mantrachain.io",
+    "status": "alive",
+    "reason": "chainId 5888 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 6001,
+    "name": "BounceBit Mainnet",
+    "url": "https://fullnode-mainnet.bouncebitapi.com",
+    "status": "alive",
+    "reason": "chainId 6001 ok, balance 0xd6c92d09f5a1755800",
+    "retried": false
+  },
+  {
+    "chain_id": 6165,
+    "name": "Blockmaze Mainnet",
+    "url": "https://rpc.blockmaze.org",
+    "status": "alive",
+    "reason": "chainId 6165 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 6278,
+    "name": "Rails",
+    "url": "https://mainnet.steamexchange.io",
+    "status": "alive",
+    "reason": "chainId 6278 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 6292,
+    "name": "MAYA CHAIN",
+    "url": "https://rpc.mayachain.io",
+    "status": "alive",
+    "reason": "chainId 6292 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 6301,
+    "name": "dual network",
+    "url": "https://rpc.dual.network",
+    "status": "alive",
+    "reason": "chainId 6301 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 6359,
+    "name": "LoraChain Mainnet",
+    "url": "https://rpc.lorachain.org",
+    "status": "alive",
+    "reason": "chainId 6359 ok, balance 0x3242a57f5d0df9e5d00000",
+    "retried": false
+  },
+  {
+    "chain_id": 6498,
+    "name": "MIZUHIKI Mainnet",
+    "url": "https://rpc.mizuhiki.io",
+    "status": "alive",
+    "reason": "chainId 6498 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 6714,
+    "name": "ANUBIS Mainnet",
+    "url": "https://rpc.anubispace.org",
+    "status": "alive",
+    "reason": "chainId 6714 ok, balance 0x494654067e10000",
+    "retried": false
+  },
+  {
+    "chain_id": 6880,
+    "name": "MTT Network",
+    "url": "https://evm-rpc.mtt.network",
+    "status": "alive",
+    "reason": "chainId 6880 ok, balance 0x3",
+    "retried": false
+  },
+  {
+    "chain_id": 6900,
+    "name": "Nibiru cataclysm-1",
+    "url": "https://evm-rpc.nibiru.fi",
+    "status": "alive",
+    "reason": "chainId 6900 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7011,
+    "name": "LinkLooot Mainnet",
+    "url": "https://rpc.linklooot.com",
+    "status": "alive",
+    "reason": "chainId 7011 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7200,
+    "name": "exSat Mainnet",
+    "url": "https://evm.exsat.network",
+    "status": "alive",
+    "reason": "chainId 7200 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7233,
+    "name": "InitVerse Mainnet",
+    "url": "https://rpc-mainnet.inichain.com",
+    "status": "alive",
+    "reason": "chainId 7233 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7337,
+    "name": "Pruv Mainnet",
+    "url": "https://rpc.pruv.network",
+    "status": "alive",
+    "reason": "chainId 7337 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7373,
+    "name": "CRYMAD Chain Mainnet L2 Network",
+    "url": "https://rpcl2.cmxofficial.com",
+    "status": "alive",
+    "reason": "chainId 7373 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7531,
+    "name": "Rome Rubicon Mainnet",
+    "url": "https://rubicon.mainnet.romeprotocol.xyz",
+    "status": "alive",
+    "reason": "chainId 7531 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7599,
+    "name": "SkyX Network",
+    "url": "https://evm-rpc.skytradepro.com",
+    "status": "alive",
+    "reason": "chainId 7599 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7676,
+    "name": "Racaille Smart Chain",
+    "url": "https://rpc.racaille.dev",
+    "status": "alive",
+    "reason": "chainId 7676 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7776,
+    "name": "PandaSea Mainnet",
+    "url": "https://rpc-mainnet-pandasea-rl.cogitus.io/ext/bc/2gYSmRb7tjS4wb5FHFx8NBhwQgARWEdr8MGVC7v8UWJJFkEpTj/rpc",
+    "status": "alive",
+    "reason": "chainId 7776 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7777,
+    "name": "TTL Coin",
+    "url": "https://rpc.ttl1.top",
+    "status": "alive",
+    "reason": "chainId 7777 ok, balance 0x30d86c7bdaf04805",
+    "retried": false
+  },
+  {
+    "chain_id": 7789,
+    "name": "WCAHT",
+    "url": "https://denvion.com/eth",
+    "status": "alive",
+    "reason": "chainId 7789 ok, balance 0x0579a814e10a740000",
+    "retried": false
+  },
+  {
+    "chain_id": 7847,
+    "name": "HyveChain",
+    "url": "https://rpc.hyvechain.com",
+    "status": "alive",
+    "reason": "chainId 7847 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7872,
+    "name": "NVNM Chain Mainnet",
+    "url": "https://rpc.nvnm.mainnet.nvnmchain.io",
+    "status": "alive",
+    "reason": "chainId 7872 ok, balance 0x9612084f0316e0ebd5182f398e5195a51b5ca47667d4c9b26c9b26c9b26c9b2",
+    "retried": false
+  },
+  {
+    "chain_id": 7932,
+    "name": "Univex Network",
+    "url": "https://rpc.univexnetwork.org",
+    "status": "alive",
+    "reason": "chainId 7932 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 8004,
+    "name": "ProbeChain Mainnet",
+    "url": "https://proscan.pro/chain/rydberg-rpc",
+    "status": "alive",
+    "reason": "chainId 8004 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 8088,
+    "name": "Helix Chain",
+    "url": "https://rpc.thehelixchain.xyz",
+    "status": "alive",
+    "reason": "chainId 8088 ok, balance 0x8ac7230489e80000",
+    "retried": false
+  },
+  {
+    "chain_id": 8118,
+    "name": "Shardeum",
+    "url": "https://api.shardeum.org",
+    "status": "alive",
+    "reason": "chainId 8118 ok, balance 0x8318b46dbd2cdeec50",
+    "retried": false
+  },
+  {
+    "chain_id": 8472,
+    "name": "MyRx Network",
+    "url": "https://rpc.myrxwallet.io",
+    "status": "wrong_chain",
+    "reason": "eth_chainId returned 203204205 (0xc1ca66d), expected 8472",
+    "retried": false
+  },
+  {
+    "chain_id": 8721,
+    "name": "EB-Chain",
+    "url": "https://rpc.ebcscan.net",
+    "status": "alive",
+    "reason": "chainId 8721 ok, balance 0xa284821ed4be4002",
+    "retried": false
+  },
+  {
+    "chain_id": 8800,
+    "name": "Azore Mainnet",
+    "url": "https://rpc-mainnet.azore.technology",
+    "status": "alive",
+    "reason": "chainId 8800 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 9002,
+    "name": "Kortana",
+    "url": "https://zeus-rpc.mainnet.kortana.xyz",
+    "status": "alive",
+    "reason": "chainId 9002 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 9005,
+    "name": "Lithosphere Mainnet",
+    "url": "https://rpc-mainnet.litho.ai",
+    "status": "alive",
+    "reason": "chainId 9005 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 9009,
+    "name": "YoChain",
+    "url": "https://rpc.yochain.network",
+    "status": "alive",
+    "reason": "chainId 9009 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 9069,
+    "name": "Apex Fusion - Nexus Mainnet",
+    "url": "https://rpc.nexus.mainnet.apexfusion.org",
+    "status": "alive",
+    "reason": "chainId 9069 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 9200,
+    "name": "LightchainAI Mainnet",
+    "url": "https://rpc.mainnet.lightchain.ai",
+    "status": "alive",
+    "reason": "chainId 9200 ok, balance 0x13b3b25afd633ff64568000",
+    "retried": false
+  },
+  {
+    "chain_id": 9601,
+    "name": "KUB Layer 2 Mainnet",
+    "url": "https://kublayer2.kubchain.io",
+    "status": "alive",
+    "reason": "chainId 9601 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 9801,
+    "name": "QoreChain",
+    "url": "https://evm.qore.host",
+    "status": "alive",
+    "reason": "chainId 9801 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 9922,
+    "name": "JingleX L2",
+    "url": "https://rpc.jinglex.net",
+    "status": "alive",
+    "reason": "chainId 9922 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 10001,
+    "name": "ETHW-mainnet",
+    "url": "https://mainnet.ethereumpow.org",
+    "status": "alive",
+    "reason": "chainId 10001 ok, balance 0x2d7312607e3162bd35c",
+    "retried": false
+  },
+  {
+    "chain_id": 10002,
+    "name": "DaimoX One",
+    "url": "https://api.daimox.network/rpc",
+    "status": "alive",
+    "reason": "chainId 10002 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 10088,
+    "name": "Gate Layer",
+    "url": "https://gatelayer-mainnet.gatenode.cc",
+    "status": "alive",
+    "reason": "chainId 10088 ok, balance 0x8984cd82624400",
+    "retried": false
+  },
+  {
+    "chain_id": 10791,
+    "name": "TrustBitcoin Mainnet",
+    "url": "https://rpc.trustbitcoin.io",
+    "status": "alive",
+    "reason": "chainId 10791 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 11169,
+    "name": "Gleec Mainnet",
+    "url": "https://evm-rpc.gleec.com",
+    "status": "alive",
+    "reason": "chainId 11169 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 11504,
+    "name": "GEB Signet",
+    "url": "https://signet.geb.network",
+    "status": "alive",
+    "reason": "chainId 11504 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 11941,
+    "name": "NAKAM Chain",
+    "url": "https://rpc.nakamcoin.com",
+    "status": "alive",
+    "reason": "chainId 11941 ok, balance 0x1",
+    "retried": false
+  },
+  {
+    "chain_id": 12216,
+    "name": "L2 Protocol Mainnet",
+    "url": "https://rpc.l2protocol.com",
+    "status": "alive",
+    "reason": "chainId 12216 ok, balance 0x515f452dd6d80",
+    "retried": false
+  },
+  {
+    "chain_id": 13441,
+    "name": "Bridgeless Mainnet",
+    "url": "https://eth-rpc.node0.mainnet.bridgeless.com",
+    "status": "alive",
+    "reason": "chainId 13441 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 14204,
+    "name": "BTZ Chain",
+    "url": "https://rpc.btzchain.org",
+    "status": "alive",
+    "reason": "chainId 14204 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 15551,
+    "name": "LoopNetwork Mainnet",
+    "url": "https://api.mainnetloop.com",
+    "status": "alive",
+    "reason": "chainId 15551 ok, balance 0x9743e838b225c7242",
+    "retried": true
+  },
+  {
+    "chain_id": 15675,
+    "name": "HOLODAO Mainnet",
+    "url": "https://rpc.holodao.ai",
+    "status": "alive",
+    "reason": "chainId 15675 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 16166,
+    "name": "Cypherium Mainnet",
+    "url": "https://pubnodes.cypherium.io/rpc",
+    "status": "alive",
+    "reason": "chainId 16166 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 16963,
+    "name": "BotCash Sovereign L2",
+    "url": "https://rpc.botcash.io",
+    "status": "alive",
+    "reason": "chainId 16963 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 17771,
+    "name": "DMD Diamond",
+    "url": "https://rpc.bit.diamonds",
+    "status": "alive",
+    "reason": "chainId 17771 ok, balance 0xb036efecdc000",
+    "retried": false
+  },
+  {
+    "chain_id": 19518,
+    "name": "Smart Technology Chain",
+    "url": "https://rpc.stcexplorer.io",
+    "status": "alive",
+    "reason": "chainId 19518 ok, balance 0x5c83478764baf5ebc9",
+    "retried": false
+  },
+  {
+    "chain_id": 19911,
+    "name": "Entropy Chain",
+    "url": "https://rpc-mainnet.entropychain.live",
+    "status": "alive",
+    "reason": "chainId 19911 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 19998,
+    "name": "SuperAIChain Mainnet",
+    "url": "https://rpc.superaichain.ai",
+    "status": "alive",
+    "reason": "chainId 19998 ok, balance 0x241c9c56fbaf68906",
+    "retried": false
+  },
+  {
+    "chain_id": 20010,
+    "name": "Mandala Chain",
+    "url": "https://rpc1-mainnet.mandalachain.io",
+    "status": "alive",
+    "reason": "chainId 20010 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 20250,
+    "name": "CHEESE Blockchain",
+    "url": "https://cheeseblockchain.com/api/rpc",
+    "status": "alive",
+    "reason": "chainId 20250 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 20260,
+    "name": "SGA Chain",
+    "url": "https://rpc.sgamainnet.ai",
+    "status": "alive",
+    "reason": "chainId 20260 ok, balance 0x0 [corrected: first probe failed 'dns: URLError Errno 8 nodename nor servname' — macOS mDNSResponder blip under ~350 lookups; 3 later probes alive and dig rpc.sgamainnet.ai = NOERROR via 1.1.1.1]",
+    "retried": true
+  },
+  {
+    "chain_id": 20678,
+    "name": "Final Chain",
+    "url": "https://chain.final-de.fi",
+    "status": "alive",
+    "reason": "chainId 20678 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 20993,
+    "name": "Fluent Developer Preview",
+    "url": "https://rpc.dev.gblend.xyz",
+    "status": "alive",
+    "reason": "chainId 20993 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 21000,
+    "name": "Action Mainnet",
+    "url": "https://rpc.actionblockchain.org",
+    "status": "alive",
+    "reason": "chainId 21000 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 21133,
+    "name": "All About Health",
+    "url": "https://rpc.aah.name",
+    "status": "alive",
+    "reason": "chainId 21133 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 21970,
+    "name": "APChain",
+    "url": "https://rpc.apchain.io",
+    "status": "alive",
+    "reason": "chainId 21970 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 26262,
+    "name": "Coinbosa Chain",
+    "url": "https://explorer.coinbosa.com/rpc",
+    "status": "alive",
+    "reason": "chainId 26262 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 26800,
+    "name": "ANT CHAIN",
+    "url": "https://rpc.antchain.tech",
+    "status": "alive",
+    "reason": "chainId 26800 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 29032,
+    "name": "Alpen",
+    "url": "https://alpen.mainnet.alpen.org",
+    "status": "alive",
+    "reason": "chainId 29032 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 30303,
+    "name": "Ethiq",
+    "url": "https://rpc.ethiq.network",
+    "status": "alive",
+    "reason": "chainId 30303 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 31338,
+    "name": "BitVault BVM20",
+    "url": "https://rpc.bitvault.club",
+    "status": "alive",
+    "reason": "chainId 31338 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 32026,
+    "name": "Numen Mainnet",
+    "url": "https://rpc.numen-network.org",
+    "status": "alive",
+    "reason": "chainId 32026 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 32323,
+    "name": "BasedAI",
+    "url": "https://mainnet.basedaibridge.com/rpc",
+    "status": "alive",
+    "reason": "chainId 32323 ok, balance 0x4fcc1a88fb385ad7800",
+    "retried": false
+  },
+  {
+    "chain_id": 32520,
+    "name": "Bitgert Mainnet",
+    "url": "https://rpc-bitgert.icecreamswap.com",
+    "status": "alive",
+    "reason": "chainId 32520 ok, balance 0x1ca73e59ea0d74d44b98c672f1f4",
+    "retried": false
+  },
+  {
+    "chain_id": 33002,
+    "name": "Zero [EVM Zone]",
+    "url": "https://public.evm.zero.layerzero.network",
+    "status": "alive",
+    "reason": "chainId 33002 ok, balance 0x5af3107a4000",
+    "retried": false
+  },
+  {
+    "chain_id": 33003,
+    "name": "Zero [ATLAS]",
+    "url": "https://api.atlas.layerzero.network/zone-rpc",
+    "status": "alive",
+    "reason": "chainId 33003 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 33303,
+    "name": "QOM",
+    "url": "https://rpc.qomx.io",
+    "status": "alive",
+    "reason": "chainId 33303 ok, balance 0x38d7ea4c68000",
+    "retried": false
+  },
+  {
+    "chain_id": 35147,
+    "name": "CoinAfrica",
+    "url": "https://rpc.coinafrica.tech",
+    "status": "alive",
+    "reason": "chainId 35147 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 36000,
+    "name": "Voidchain Mainnet",
+    "url": "https://wallet.voidchain.net/api",
+    "status": "alive",
+    "reason": "chainId 36000 ok, balance 0x0de0b6b3a7640000",
+    "retried": false
+  },
+  {
+    "chain_id": 38833,
+    "name": "Igra Mainnet",
+    "url": "https://rpc.igralabs.com:8545",
+    "status": "alive",
+    "reason": "chainId 38833 ok, balance 0xe8d4a5100c",
+    "retried": false
+  },
+  {
+    "chain_id": 39500,
+    "name": "Cincoin Mainnet",
+    "url": "https://rpc.cincoin.asia",
+    "status": "alive",
+    "reason": "chainId 39500 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 41444,
+    "name": "Nesa",
+    "url": "https://erpc.nesa.ai",
+    "status": "alive",
+    "reason": "chainId 41444 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 41923,
+    "name": "EDU Chain",
+    "url": "https://rpc.educhain.xyz",
+    "status": "alive",
+    "reason": "chainId 41923 ok, balance 0x926dbbcf1000",
+    "retried": false
+  },
+  {
+    "chain_id": 43419,
+    "name": "GUNZ",
+    "url": "https://rpc.gunzchain.io/ext/bc/2M47TxWHGnhNtq6pM5zPXdATBtuqubxn5EPFgFmEawCQr9WFML/rpc",
+    "status": "alive",
+    "reason": "chainId 43419 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 44001,
+    "name": "QDay Mainnet",
+    "url": "https://rpc.qday.io",
+    "status": "alive",
+    "reason": "chainId 44001 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 50000,
+    "name": "Citronus",
+    "url": "https://rpc.citronus.com",
+    "status": "alive",
+    "reason": "chainId 50000 ok, balance 0x5b0794cf3793f0000",
+    "retried": false
+  },
+  {
+    "chain_id": 50024,
+    "name": "BitBadges",
+    "url": "https://evm-rpc.bitbadges.io",
+    "status": "alive",
+    "reason": "chainId 50024 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 52401,
+    "name": "Quinvium",
+    "url": "https://rpc.quinvium.com",
+    "status": "alive",
+    "reason": "chainId 52401 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 55378,
+    "name": "DUST Mainnet",
+    "url": "https://rpc.dustproject.org",
+    "status": "alive",
+    "reason": "chainId 55378 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 60603,
+    "name": "POTOS Mainnet",
+    "url": "https://rpc.potos.hk",
+    "status": "alive",
+    "reason": "chainId 60603 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 61564,
+    "name": "Gelatine Network",
+    "url": "https://rpc.pine.ink",
+    "status": "alive",
+    "reason": "chainId 61564 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 62124,
+    "name": "FractalAI",
+    "url": "https://api.fractalai.net.co",
+    "status": "alive",
+    "reason": "chainId 62124 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 62606,
+    "name": "Apollo Mainnet",
+    "url": "https://mainnet-rpc.apolloscan.io",
+    "status": "alive",
+    "reason": "chainId 62606 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 64137,
+    "name": "Galdrion Mainnet",
+    "url": "https://rpc-mainnet.galdrionscan.com",
+    "status": "alive",
+    "reason": "chainId 64137 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 65535,
+    "name": "CyberChain Mainnet",
+    "url": "https://rpc.cyberchain.xyz",
+    "status": "alive",
+    "reason": "chainId 65535 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 68414,
+    "name": "Henesys",
+    "url": "https://henesys-rpc.msu.io",
+    "status": "alive",
+    "reason": "chainId 68414 ok, balance 0x5fe5a98bb3ed216a19d9cb",
+    "retried": false
+  },
+  {
+    "chain_id": 69000,
+    "name": "Animechain Mainnet",
+    "url": "https://public-rpc.anime.xyz",
+    "status": "alive",
+    "reason": "chainId 69000 ok, balance 0xde0b6b3a7640000",
+    "retried": false
+  },
+  {
+    "chain_id": 70007,
+    "name": "Seven Chain",
+    "url": "https://theseven.meme/api/seven-chain/jsonrpc",
+    "status": "alive",
+    "reason": "chainId 70007 ok, balance 0x0000000000000000000000000000000000000000000000000000000000000000",
+    "retried": false
+  },
+  {
+    "chain_id": 72020,
+    "name": "EAV7",
+    "url": "https://rpc.eavscan.com",
+    "status": "alive",
+    "reason": "chainId 72020 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 72957,
+    "name": "Rayls Mainnet",
+    "url": "https://mainnet-rpc.rayls.com",
+    "status": "alive",
+    "reason": "chainId 72957 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 73571,
+    "name": "SELEMAN Chain",
+    "url": "https://explorer.primevertexlabs.com.mx/rpc",
+    "status": "alive",
+    "reason": "chainId 73571 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 78753,
+    "name": "Stapleport",
+    "url": "https://rpc.stapleport.com",
+    "status": "alive",
+    "reason": "chainId 78753 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 80451,
+    "name": "Geo Genesis",
+    "url": "https://rpc-geo-genesis-h0q2s21xx8.t.conduit.xyz",
+    "status": "alive",
+    "reason": "chainId 80451 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 80888,
+    "name": "Onyx",
+    "url": "https://rpc.onyx.org",
+    "status": "wrong_chain",
+    "reason": "eth_chainId returned 327 (0x147), expected 80888",
+    "retried": false
+  },
+  {
+    "chain_id": 81630,
+    "name": "SteemVM",
+    "url": "https://evm.steemvmscan.com",
+    "status": "alive",
+    "reason": "chainId 81630 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 83592,
+    "name": "Katron AI Mainnet",
+    "url": "https://blockchain-rpc1.katronai.com",
+    "status": "alive",
+    "reason": "chainId 83592 ok, balance 0xde0b6b3a7640000",
+    "retried": false
+  },
+  {
+    "chain_id": 88008,
+    "name": "OmniCoin",
+    "url": "https://rpc.omnicoin.net",
+    "status": "alive",
+    "reason": "chainId 88008 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 88788,
+    "name": "PropTech Mainnet",
+    "url": "https://mainnet.ptekcoin.com",
+    "status": "alive",
+    "reason": "chainId 88788 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 88811,
+    "name": "Unit Zero Mainnet",
+    "url": "https://rpc.unit0.dev",
+    "status": "alive",
+    "reason": "chainId 88811 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 90000,
+    "name": "ValueX Chain",
+    "url": "https://node.valuex-foundation.com/rpc",
+    "status": "alive",
+    "reason": "chainId 90000 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 90025,
+    "name": "AIPaw Mainnet",
+    "url": "https://rpc.aipaw.xyz",
+    "status": "alive",
+    "reason": "chainId 90025 ok, balance 0x5d0a8f4811457d4ee7610",
+    "retried": false
+  },
+  {
+    "chain_id": 96369,
+    "name": "Lux Mainnet",
+    "url": "https://api.lux.network",
+    "status": "alive",
+    "reason": "chainId 96369 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 97453,
+    "name": "Sidra Chain",
+    "url": "https://node.sidrachain.com",
+    "status": "alive",
+    "reason": "chainId 97453 ok, balance 0xde0b6b3a7640000",
+    "retried": false
+  },
+  {
+    "chain_id": 99110,
+    "name": "Dorsen Chain",
+    "url": "https://mainnet-rpc.dorsenscan.io",
+    "status": "alive",
+    "reason": "chainId 99110 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 99566,
+    "name": "Tractsafe Mainnet",
+    "url": "https://xapi.tractsafe.com",
+    "status": "alive",
+    "reason": "chainId 99566 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 99901,
+    "name": "Elysium",
+    "url": "https://rpc.elysium.kinetiq.xyz",
+    "status": "alive",
+    "reason": "chainId 99901 ok, balance 0x6fdf8b45779a732",
+    "retried": false
+  },
+  {
+    "chain_id": 100000,
+    "name": "QuarkChain Mainnet Root",
+    "url": "http://jrpc.mainnet.quarkchain.io:38391",
+    "status": "dead",
+    "reason": "eth_chainId http: HTTP 404 {\"jsonrpc\": \"2.0\", \"error\": {\"code\": -32601, \"message\": \"Method not found\"}, \"id\": 1}",
+    "retried": false
+  },
+  {
+    "chain_id": 100009,
+    "name": "VeChain",
+    "url": "https://rpc-mainnet.vechain.energy",
+    "status": "alive",
+    "reason": "chainId 100009 ok, balance 0x1bc141aedec7732cb2f",
+    "retried": false
+  },
+  {
+    "chain_id": 101101,
+    "name": "Vordium",
+    "url": "https://rpc.vordium.com",
+    "status": "alive",
+    "reason": "chainId 101101 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 122605,
+    "name": "SWSS Chain",
+    "url": "https://swssrpc.swss.io",
+    "status": "alive",
+    "reason": "chainId 122605 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 124816,
+    "name": "Mitosis",
+    "url": "https://rpc.mitosis.org",
+    "status": "alive",
+    "reason": "chainId 124816 ok, balance 0x2561d011e7a165d9",
+    "retried": false
+  },
+  {
+    "chain_id": 127001,
+    "name": "Gravity",
+    "url": "https://mainnet-rpc.gravity.xyz",
+    "status": "alive",
+    "reason": "chainId 127001 ok, balance 0x23a017a5f98ec0e54030f",
+    "retried": false
+  },
+  {
+    "chain_id": 140586,
+    "name": "BEXChain",
+    "url": "https://rpc.bexchain.com",
+    "status": "alive",
+    "reason": "chainId 140586 ok, balance 0x3a7debb795000",
+    "retried": false
+  },
+  {
+    "chain_id": 168169,
+    "name": "MUD Chain",
+    "url": "https://rpc.mud.network",
+    "status": "alive",
+    "reason": "chainId 168169 ok, balance 0x4b0527c6413e0cc",
+    "retried": false
+  },
+  {
+    "chain_id": 171717,
+    "name": "W Chain Mainnet",
+    "url": "https://rpc.w-chain.com",
+    "status": "alive",
+    "reason": "chainId 171717 ok, balance 0x204fce5f1c306d9b8640000",
+    "retried": false
+  },
+  {
+    "chain_id": 179170,
+    "name": "Transparency Solution",
+    "url": "https://rpc-api.transparency.solutions",
+    "status": "alive",
+    "reason": "chainId 179170 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 179205,
+    "name": "Dinari Financial Network Paper",
+    "url": "https://subnets.avax.network/dfnpaper/testnet/rpc",
+    "status": "alive",
+    "reason": "chainId 179205 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 190278,
+    "name": "GomChain Mainnet",
+    "url": "https://rpc.gomchain.com",
+    "status": "alive",
+    "reason": "chainId 190278 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 200200,
+    "name": "Zoo Mainnet",
+    "url": "https://api.zoo.network",
+    "status": "alive",
+    "reason": "chainId 200200 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 202110,
+    "name": "Dinari Financial Network",
+    "url": "https://subnets.avax.network/dinari/mainnet/rpc",
+    "status": "alive",
+    "reason": "chainId 202110 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 202308,
+    "name": "StarChain",
+    "url": "https://rpc.starryscan.com",
+    "status": "alive",
+    "reason": "chainId 202308 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 202555,
+    "name": "Kasplex zkEVM Mainnet",
+    "url": "https://evmrpc.kasplex.org",
+    "status": "alive",
+    "reason": "chainId 202555 ok, balance 0x51c6232d50fb000",
+    "retried": false
+  },
+  {
+    "chain_id": 202610,
+    "name": "MIAMA Chain",
+    "url": "https://miama.vidainnovasystem.top/rpc",
+    "status": "alive",
+    "reason": "chainId 202610 ok, balance 0x16fc2e998d3da0000",
+    "retried": false
+  },
+  {
+    "chain_id": 212013,
+    "name": "Heima",
+    "url": "https://rpc.heima-parachain.heima.network",
+    "status": "alive",
+    "reason": "chainId 212013 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 220312,
+    "name": "KultChain",
+    "url": "https://rpc.kultchain.com",
+    "status": "alive",
+    "reason": "chainId 220312 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 221978,
+    "name": "MANORA",
+    "url": "https://rpc.manoracoin.com",
+    "status": "alive",
+    "reason": "chainId 221978 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 224400,
+    "name": "CONET Mainnet",
+    "url": "https://mainnet-rpc.conet.network",
+    "status": "wrong_chain",
+    "reason": "eth_chainId returned 224422 (0x36ca6), expected 224400",
+    "retried": false
+  },
+  {
+    "chain_id": 232425,
+    "name": "Aries Chain Mainnet",
+    "url": "https://rpc.arieschain.org",
+    "status": "alive",
+    "reason": "chainId 232425 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 240884,
+    "name": "HIPERCAPITAL FINANCE Chain",
+    "url": "https://rpc.hipercapitalfinance.com",
+    "status": "alive",
+    "reason": "chainId 240884 ok, balance 0x38d7ea4c68003",
+    "retried": false
+  },
+  {
+    "chain_id": 250210,
+    "name": "PlasticHero",
+    "url": "https://rpc.plasticherokorea.com",
+    "status": "alive",
+    "reason": "chainId 250210 ok, balance 0x0 [corrected: first probe failed 'dns: URLError Errno 8 nodename nor servname' — macOS mDNSResponder blip under ~350 lookups; 3 later probes alive and dig rpc.plasticherokorea.com = NOERROR via 1.1.1.1]",
+    "retried": true
+  },
+  {
+    "chain_id": 250611,
+    "name": "StreamChain",
+    "url": "https://rpc.strmchain.com",
+    "status": "alive",
+    "reason": "chainId 250611 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 258432,
+    "name": "Althea L1 Mainnet",
+    "url": "https://rpc.althea.zone",
+    "status": "alive",
+    "reason": "chainId 258432 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 274663,
+    "name": "BrainChain",
+    "url": "https://rpc.usebrainchain.com",
+    "status": "alive",
+    "reason": "chainId 274663 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 286623,
+    "name": "ValueChain",
+    "url": "https://mainnet.valuechain.xyz",
+    "status": "alive",
+    "reason": "chainId 286623 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 290783,
+    "name": "BetaXChain Mainnet",
+    "url": "https://rpc.betaxchain.org",
+    "status": "alive",
+    "reason": "chainId 290783 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 303030,
+    "name": "AXION Mainnet",
+    "url": "https://rpc.axiondefi.com",
+    "status": "alive",
+    "reason": "chainId 303030 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 314169,
+    "name": "VCR Chain",
+    "url": "https://rpc.vcrchain.com",
+    "status": "alive",
+    "reason": "chainId 314169 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 326663,
+    "name": "DComm Mainnet",
+    "url": "https://rpc-mainnet-dcomm-rl.cogitus.io/ext/bc/2QJ6d1ue6UyXNXrMdGnELFc2AjMdMqs8YbX3sT3k4Nin2RcWSm/rpc",
+    "status": "alive",
+    "reason": "chainId 326663 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 327126,
+    "name": "WABA Chain Mainnet",
+    "url": "https://rpc.wabaworld.com",
+    "status": "alive",
+    "reason": "chainId 327126 ok, balance 0x3d55c2e5a302f3504",
+    "retried": true
+  },
+  {
+    "chain_id": 428428,
+    "name": "Incentium",
+    "url": "https://evm.incentium.org",
+    "status": "alive",
+    "reason": "chainId 428428 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 440017,
+    "name": "Graphite Mainnet",
+    "url": "https://anon-entrypoint-1.atgraphite.com",
+    "status": "alive",
+    "reason": "chainId 440017 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 482120,
+    "name": "Bitcoin Swap",
+    "url": "https://rpc.btcw.tech",
+    "status": "alive",
+    "reason": "chainId 482120 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 612055,
+    "name": "ONE Chain Mainnet",
+    "url": "https://mainnet.onechain.nexus:22001",
+    "status": "alive",
+    "reason": "chainId 612055 ok, balance 0xc3a7da7462f75d2274600",
+    "retried": false
+  },
+  {
+    "chain_id": 613419,
+    "name": "Galactica Mainnet",
+    "url": "https://galactica-mainnet.g.alchemy.com/public",
+    "status": "alive",
+    "reason": "chainId 613419 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 620156,
+    "name": "PeerCash",
+    "url": "https://rpc.peercash.io",
+    "status": "alive",
+    "reason": "chainId 620156 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 685689,
+    "name": "Gensyn Mainnet",
+    "url": "https://rpc-gensyn-mainnet.t.conduit.xyz",
+    "status": "alive",
+    "reason": "chainId 685689 ok, balance 0xe8d4a51000",
+    "retried": false
+  },
+  {
+    "chain_id": 704851,
+    "name": "Mars Chain",
+    "url": "https://rpc.mars-scan.io",
+    "status": "alive",
+    "reason": "chainId 704851 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 710520,
+    "name": "Drama",
+    "url": "https://rpc.drama.center",
+    "status": "alive",
+    "reason": "chainId 710520 ok, balance 0x38d7ea4c68000",
+    "retried": false
+  },
+  {
+    "chain_id": 728990,
+    "name": "Zebvix Mainnet",
+    "url": "https://rpc.zebvixchain.com",
+    "status": "wrong_chain",
+    "reason": "eth_chainId returned 1502 (0x5de), expected 728990",
+    "retried": false
+  },
+  {
+    "chain_id": 737373,
+    "name": "CX Chain Mainnet",
+    "url": "https://katana-testnet.drpc.org",
+    "status": "alive",
+    "reason": "chainId 737373 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 777178,
+    "name": "MakaChain Mainnet",
+    "url": "https://api.makachain.io/ext/bc/2TfGh1pyDoumsDgTxDmWoseRD7GGRwrpX19HLsQdeCRqwK9BqZ/rpc",
+    "status": "alive",
+    "reason": "chainId 777178 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 787878,
+    "name": "WANNA Chain",
+    "url": "https://rpc.wannachain.com",
+    "status": "alive",
+    "reason": "chainId 787878 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 800001,
+    "name": "OctaSpace",
+    "url": "https://rpc.octa.space",
+    "status": "alive",
+    "reason": "chainId 800001 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 837291,
+    "name": "BiniChain",
+    "url": "https://rpc.binibit.com",
+    "status": "alive",
+    "reason": "chainId 837291 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 838838,
+    "name": "HyperCluster",
+    "url": "https://rpc.hypercluster.org",
+    "status": "alive",
+    "reason": "chainId 838838 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 882026,
+    "name": "Warga Network L1",
+    "url": "https://umkmrumahan.com/rpc",
+    "status": "alive",
+    "reason": "chainId 882026 ok, balance 0x5543df729c000",
+    "retried": false
+  },
+  {
+    "chain_id": 963369,
+    "name": "AVI Coin",
+    "url": "https://rpc.avicoin.org",
+    "status": "alive",
+    "reason": "chainId 963369 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 970803,
+    "name": "Primox Chain",
+    "url": "https://rpc.primox.online",
+    "status": "alive",
+    "reason": "chainId 970803 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1000001,
+    "name": "WebChain ETK",
+    "url": "https://rpc.webchain.e-talk.xyz",
+    "status": "alive",
+    "reason": "chainId 1000001 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 1658000,
+    "name": "Bana Mainnet",
+    "url": "https://rpc.banascan.com",
+    "status": "alive",
+    "reason": "chainId 1658000 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2121217,
+    "name": "GGCHAIN Mainnet",
+    "url": "https://rpc.gghyper.net",
+    "status": "alive",
+    "reason": "chainId 2121217 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 2222222,
+    "name": "Coinweb BNB shard",
+    "url": "https://api-cloud.coinweb.io/eth-rpc-service/bnb",
+    "status": "alive",
+    "reason": "chainId 2222222 ok, balance 0x0000000000000000000000000000000000000000000000000000000000000000",
+    "retried": false
+  },
+  {
+    "chain_id": 3690369,
+    "name": "Pagachain",
+    "url": "https://pagachain.com",
+    "status": "alive",
+    "reason": "chainId 3690369 ok, balance 0x0",
+    "retried": true
+  },
+  {
+    "chain_id": 4278608,
+    "name": "Arcadia Mainnet",
+    "url": "https://arcadia.khalani.network",
+    "status": "alive",
+    "reason": "chainId 4278608 ok, balance 0x44b2ac8a65f7223",
+    "retried": false
+  },
+  {
+    "chain_id": 5261646,
+    "name": "Pinch",
+    "url": "https://pinch.network/rpc",
+    "status": "alive",
+    "reason": "chainId 5261646 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 5552020,
+    "name": "Windpay Mainnet",
+    "url": "https://rpc.windpay.org/rpc",
+    "status": "alive",
+    "reason": "chainId 5552020 ok, balance 0x24ade7597f6fc066da",
+    "retried": false
+  },
+  {
+    "chain_id": 5734951,
+    "name": "Jovay Mainnet",
+    "url": "https://rpc.jovay.io",
+    "status": "alive",
+    "reason": "chainId 5734951 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 6666665,
+    "name": "Safe(AnWang) Mainnet",
+    "url": "https://safe4.anwang.com/rpc",
+    "status": "alive",
+    "reason": "chainId 6666665 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 7000700,
+    "name": "JMDT Mainnet",
+    "url": "https://rpc.jmdt.io",
+    "status": "alive",
+    "reason": "chainId 7000700 ok, balance 0x36",
+    "retried": false
+  },
+  {
+    "chain_id": 12082025,
+    "name": "ONFA Chain Mainnet",
+    "url": "https://rpc.onfachain.net",
+    "status": "alive",
+    "reason": "chainId 12082025 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 12142816,
+    "name": "Winmar Chain",
+    "url": "https://rpc.winmarchain.io",
+    "status": "alive",
+    "reason": "chainId 12142816 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 13600000,
+    "name": "Humanity",
+    "url": "https://humanity-main.g.alchemy.com/public",
+    "status": "alive",
+    "reason": "chainId 13600000 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 13863860,
+    "name": "Symbiosis",
+    "url": "https://symbiosis.calderachain.xyz/http",
+    "status": "alive",
+    "reason": "chainId 13863860 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 15112026,
+    "name": "Bleno Network",
+    "url": "https://bleno.com.br/hub/rpc",
+    "status": "alive",
+    "reason": "chainId 15112026 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 18896214,
+    "name": "Crynux on Base",
+    "url": "https://json-rpc.base.crynux.io",
+    "status": "alive",
+    "reason": "chainId 18896214 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 18896215,
+    "name": "Crynux on RH",
+    "url": "https://json-rpc.rh.crynux.io",
+    "status": "alive",
+    "reason": "chainId 18896215 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 20250825,
+    "name": "Vcitychain Mainnet",
+    "url": "https://mainnet-rpc.vcity.app",
+    "status": "alive",
+    "reason": "chainId 20250825 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 20260131,
+    "name": "Meta Assets Chain",
+    "url": "https://rpc.ma-chain.xyz",
+    "status": "alive",
+    "reason": "chainId 20260131 ok, balance 0x1bc16d674ec80000",
+    "retried": false
+  },
+  {
+    "chain_id": 27272727,
+    "name": "Pecu Novus Mainnet",
+    "url": "https://mainnet.pecunovus.net",
+    "status": "alive",
+    "reason": "chainId 27272727 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 38391207,
+    "name": "GLOBALCHAIN",
+    "url": "https://rpc.brantley-global.com",
+    "status": "alive",
+    "reason": "chainId 38391207 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 42424242,
+    "name": "GenLayer Mainnet",
+    "url": "https://rpc.chain.genlayer.com",
+    "status": "alive",
+    "reason": "chainId 42424242 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 46630022,
+    "name": "SPCX Chain Mainnet",
+    "url": "https://rpc.spcxchain.network",
+    "status": "alive",
+    "reason": "chainId 46630022 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 47382916,
+    "name": "Unipoly Chain Mainnet",
+    "url": "https://rpc.unpchain.com",
+    "status": "alive",
+    "reason": "chainId 47382916 ok, balance 0x2845a8ce6ef395e0222001",
+    "retried": false
+  },
+  {
+    "chain_id": 55452773,
+    "name": "ElyonChain",
+    "url": "https://mainnet.elyon.network/rpc",
+    "status": "alive",
+    "reason": "chainId 55452773 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 65000000,
+    "name": "Autonity Mainnet",
+    "url": "https://autonity.rpc.web3cdn.network",
+    "status": "alive",
+    "reason": "chainId 65000000 ok, balance 0x1ddea93cad483c0000",
+    "retried": false
+  },
+  {
+    "chain_id": 65536001,
+    "name": "Sovra",
+    "url": "https://rpc.sovra.io",
+    "status": "alive",
+    "reason": "chainId 65536001 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 76857769,
+    "name": "Lumera",
+    "url": "https://evm-rpc.lumera.io",
+    "status": "alive",
+    "reason": "chainId 76857769 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 79479957,
+    "name": "SX Toronto Network",
+    "url": "https://rpc-rollup.toronto.sx.technology",
+    "status": "alive",
+    "reason": "chainId 79479957 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 84538453,
+    "name": "Base Vibenet",
+    "url": "https://rpc.vibes.base.org",
+    "status": "alive",
+    "reason": "chainId 84538453 ok, balance 0x717fa8c21d7d90f4",
+    "retried": false
+  },
+  {
+    "chain_id": 101001000,
+    "name": "Prismo Glassnet",
+    "url": "https://rpc.glassnet.prismo.network",
+    "status": "alive",
+    "reason": "chainId 101001000 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 420420418,
+    "name": "Kusama",
+    "url": "https://eth-rpc-kusama.polkadot.io",
+    "status": "alive",
+    "reason": "chainId 420420418 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 420420421,
+    "name": "Westend Asset Hub",
+    "url": "https://westend-asset-hub-eth-rpc.polkadot.io",
+    "status": "alive",
+    "reason": "chainId 420420421 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 973164827,
+    "name": "MobileNode Chain",
+    "url": "https://rpc.mobilenode.ru",
+    "status": "alive",
+    "reason": "chainId 973164827 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1213549903,
+    "name": "Mirasmanda",
+    "url": "https://rpc.evm.mirasmanda.uz",
+    "status": "alive",
+    "reason": "chainId 1213549903 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1215655279,
+    "name": "Mirasmanda UAT",
+    "url": "https://rpc-uat.evm.mirasmanda.uz",
+    "status": "alive",
+    "reason": "chainId 1215655279 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1313161567,
+    "name": "Turbo",
+    "url": "https://rpc-0x4e45415f.aurora-cloud.dev",
+    "status": "alive",
+    "reason": "chainId 1313161567 ok, balance 0x1b1ae4d6e2ef500000",
+    "retried": false
+  },
+  {
+    "chain_id": 1313161573,
+    "name": "Tuxappcoin",
+    "url": "https://rpc-0x4e454165.aurora-cloud.dev",
+    "status": "alive",
+    "reason": "chainId 1313161573 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1313161911,
+    "name": "Crynux on Near",
+    "url": "https://json-rpc.near.crynux.io",
+    "status": "alive",
+    "reason": "chainId 1313161911 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1313161916,
+    "name": "Omega Mainnet",
+    "url": "https://0x4e4542bc.rpc.aurora-cloud.dev",
+    "status": "alive",
+    "reason": "chainId 1313161916 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 1415006552,
+    "name": "TWIX Mainnet",
+    "url": "https://evm.twixchain.com",
+    "status": "alive",
+    "reason": "chainId 1415006552 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 2494104990,
+    "name": "Tron Shasta",
+    "url": "https://api.shasta.trongrid.io/jsonrpc",
+    "status": "alive",
+    "reason": "chainId 2494104990 ok, balance 0xbfb0454",
+    "retried": false
+  },
+  {
+    "chain_id": 3078101055,
+    "name": "GUT Network",
+    "url": "https://rpc.gut.network",
+    "status": "alive",
+    "reason": "chainId 3078101055 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 3448148188,
+    "name": "Tron Nile",
+    "url": "https://nile.trongrid.io/jsonrpc",
+    "status": "alive",
+    "reason": "chainId 3448148188 ok, balance 0x3a2c940",
+    "retried": false
+  },
+  {
+    "chain_id": 123354377739506,
+    "name": "Strato",
+    "url": "https://noderpc.strato.nexus/rpc",
+    "status": "alive",
+    "reason": "chainId 123354377739506 ok, balance 0x0",
+    "retried": false
+  },
+  {
+    "chain_id": 428962654539583,
+    "name": "Yominet",
+    "url": "https://jsonrpc-yominet-1.anvil.asia-southeast.initia.xyz",
+    "status": "alive",
+    "reason": "chainId 428962654539583 ok, balance 0xc915666e498000",
+    "retried": false
+  },
+  {
+    "chain_id": 2716446429837001,
+    "name": "DuckFourFourChain",
+    "url": "https://main-duckchain.zeninhost.xyz",
+    "status": "dead",
+    "reason": "eth_chainId transport: HTTP 530 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1033/\"; HTTP 530 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1033/\"",
+    "retried": true
+  }
+]

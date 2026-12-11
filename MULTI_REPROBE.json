@@ -1,0 +1,4417 @@
+[
+ {
+  "chain_id": 1,
+  "name": "Ethereum Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://xrpc.cl/eth",
+   "https://eth.backrun.io",
+   "https://one.valve.city/rpc/vk_demo/evm/1"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2,
+  "name": "Expanse Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://lb.routeme.sh/rpc/evm/2",
+   "https://node.eggs.cool"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 8,
+  "name": "c8ntinuum",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.c8ntinuum.com",
+   "https://rpc.c8ntinuum.io",
+   "https://rpc.c8ntinuum.link"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 9,
+  "name": "Quai Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.quai.network/cyprus1",
+   "https://9.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 10,
+  "name": "OP Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/op/public",
+   "https://xrpc.cl/optimism",
+   "https://mainnet.optimism.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 11,
+  "name": "Metadium Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://lb.routeme.sh/rpc/evm/11",
+   "https://api.metadium.com/prod"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 14,
+  "name": "Flare Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://flare-mainnet.gateway.tatum.io",
+   "https://flare.drpc.org",
+   "https://flare-api.flare.network/ext/C/rpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 17,
+  "name": "ThaiChain 2.0 ThaiFi",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.thaifi.com",
+   "https://17.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 19,
+  "name": "Songbird Canary-Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://lb.routeme.sh/rpc/evm/19",
+   "https://songbird-api.flare.network/ext/C/rpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 20,
+  "name": "Elastos Smart Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://api.elastos.io/esc",
+   "https://api2.elastos.io/esc"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/20",
+    "status": "untested_rate_limited",
+    "reason": "eth_chainId: HTTP 429 (refused 3 times by net.py's own retries)"
+   }
+  ]
+ },
+ {
+  "chain_id": 25,
+  "name": "Cronos Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public.1rpc.io/cro",
+   "https://evm.cronos.org",
+   "https://cronos-evm-rpc.publicnode.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 29,
+  "name": "Genesis L1",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.genesisl1.org",
+   "https://evm.gl1infra.online",
+   "https://api.lcserve.net"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 30,
+  "name": "Rootstock Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mycrypto.rsk.co",
+   "https://public-node.rsk.co",
+   "https://rootstock.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 37,
+  "name": "CONX Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://dimension-evm-rpc.xpla.dev",
+   "https://37.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 39,
+  "name": "U2U Solaris Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-mainnet.u2u.xyz",
+   "https://39.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 40,
+  "name": "Telos EVM Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public.1rpc.io/telos/evm",
+   "https://rpc.telos.net",
+   "https://telos.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 42,
+  "name": "LUKSO Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.mainnet.lukso.network",
+   "https://42.rpc.thirdweb.com",
+   "https://public-lukso.nownodes.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 46,
+  "name": "Darwinia Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.darwinia.network",
+   "https://46.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/46",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 50,
+  "name": "XDC Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc1.xinfin.network",
+   "https://erpc.xinfin.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 51,
+  "name": "XDC Apothem Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/xdc_testnet",
+   "https://erpc.apothem.network",
+   "https://apothem.xdcrpc.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 56,
+  "name": "BNB Smart Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/bnb/public",
+   "https://xrpc.cl/bsc",
+   "https://bsc.backrun.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 57,
+  "name": "Syscoin Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.syscoin.org",
+   "https://syscoin-evm.publicnode.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 58,
+  "name": "Ontology Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://dappnode1.ont.io:10339",
+   "https://dappnode2.ont.io:10339"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/58",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 60,
+  "name": "GoChain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.gochain.io"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/60",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 61,
+  "name": "Ethereum Classic",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://etc.etcdesktop.com",
+   "https://rpc.etcmc.xyz"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/61",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 66,
+  "name": "OKXChain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public.1rpc.io/oktc",
+   "https://exchainrpc.okex.org",
+   "https://oktc.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 74,
+  "name": "IDChain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://idchain.one/rpc",
+   "https://74.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 75,
+  "name": "Decimal Smart Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://node.decimalchain.com/web3",
+   "https://node1-mainnet.decimalchain.com/web3"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/75",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 81,
+  "name": "Japan Open Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-1.japanopenchain.org:8545",
+   "https://rpc-2.japanopenchain.org:8545"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/81",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 86,
+  "name": "GateChain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://evm.gatenode.cc",
+   "https://86.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 88,
+  "name": "Viction",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://viction.drpc.org",
+   "https://rpc.viction.xyz"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/88",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 95,
+  "name": "CamDL Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc1.camdl.gov.kh",
+   "https://95.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 96,
+  "name": "KUB Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.bitkubchain.io",
+   "https://96.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 100,
+  "name": "Gnosis",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.gnosischain.com",
+   "https://rpc.gnosis.gateway.fm"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 103,
+  "name": "WorldLand Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://seoul.worldland.foundation",
+   "https://103.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 106,
+  "name": "Velas EVM Mainnet",
+  "status": "unreachable",
+  "alive_endpoints": [],
+  "dead_endpoints": [
+   {
+    "url": "https://evmexplorer.velas.com/rpc",
+    "status": "dead",
+    "reason": "eth_chainId ok but eth_getBalance: TimeoutError: The read operation timed out; TimeoutError: The read operation timed out"
+   },
+   {
+    "url": "https://106.rpc.thirdweb.com",
+    "status": "dead",
+    "reason": "eth_chainId ok but eth_getBalance: rpc error: {\"code\": -32603, \"message\": \"We are not able to process your request at this time. Please contact thirdweb support bb6f990f-632d-48e2-a79d-d"
+   }
+  ]
+ },
+ {
+  "chain_id": 112,
+  "name": "Coinbit Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://coinbit-rpc-mainnet.chain.sbcrypto.app",
+   "https://112.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 117,
+  "name": "Uptick Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://json-rpc.uptick.network",
+   "https://117.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/117",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 122,
+  "name": "Fuse Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.fuse.io",
+   "https://fuse.liquify.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 130,
+  "name": "Unichain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/unichain/public",
+   "https://mainnet.unichain.org"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://unichain.api.onfinality.io/public",
+    "status": "untested_rate_limited",
+    "reason": "eth_chainId ok but eth_getBalance: HTTP 429 (refused 3 times by net.py's own retries)"
+   }
+  ]
+ },
+ {
+  "chain_id": 137,
+  "name": "Polygon Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/polygon/public",
+   "https://xrpc.cl/polygon",
+   "https://rpc-mainnet.matic.quiknode.pro"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 143,
+  "name": "Monad",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://monad-mainnet.api.onfinality.io/public",
+   "https://monad-mainnet.drpc.org",
+   "https://monad-mainnet-rpc.spidernode.net"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 146,
+  "name": "Sonic Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/sonic/public",
+   "https://rpc.soniclabs.com",
+   "https://sonic.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 151,
+  "name": "Redbelly Network Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/redbelly_mainnet",
+   "https://governors.mainnet.redbelly.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 160,
+  "name": "Armonia Eva Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://160.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://evascan.io/api/eth-rpc",
+    "status": "wrong_chain",
+    "reason": "serves chain 2248, registry says 160"
+   }
+  ]
+ },
+ {
+  "chain_id": 168,
+  "name": "AIOZ Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://eth-dataseed.aioz.network",
+   "https://168.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 169,
+  "name": "Manta Pacific Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public.1rpc.io/manta",
+   "https://pacific-rpc.manta.network/http",
+   "https://manta-pacific-gascap.calderachain.xyz/http"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 173,
+  "name": "ENI Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.eniac.network",
+   "https://rpc1.eniac.network",
+   "https://rpc2.eniac.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 177,
+  "name": "HSKChain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.hsk.xyz",
+   "https://hashkey.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 179,
+  "name": "Abey Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.abeychain.com",
+   "https://179.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 180,
+  "name": "AME Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://node1.amechain.io",
+   "https://180.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 181,
+  "name": "Waterfall Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.waterfall.network",
+   "https://181.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 196,
+  "name": "X Layer Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/xlayer/public",
+   "https://xlayerrpc.okx.com",
+   "https://rpc.xlayer.tech"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 199,
+  "name": "BitTorrent Chain Mainnet",
+  "status": "unreachable",
+  "alive_endpoints": [],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/199",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   },
+   {
+    "url": "https://bittorrent.drpc.org",
+    "status": "dead",
+    "reason": "eth_chainId ok but eth_getBalance: HTTP 400"
+   }
+  ]
+ },
+ {
+  "chain_id": 204,
+  "name": "opBNB Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://opbnb-mainnet-rpc.bnbchain.org",
+   "https://opbnb.drpc.org",
+   "https://opbnb-rpc.publicnode.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 210,
+  "name": "Bitnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.bitnetmoney.org",
+   "https://rpc.bitnetmoney.com",
+   "https://rpc.bitnet-community.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 213,
+  "name": "B2 Hub Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://hub-rpc.bsquared.network",
+   "https://213.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/213",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 215,
+  "name": "IDN Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://dataseed1.idn-rpc.com",
+   "https://dataseed2.idn-rpc.com",
+   "https://dataseed3.idn-rpc.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 222,
+  "name": "OPN Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.iopn.tech",
+   "https://mainnet-rpc2.iopn.tech",
+   "https://mainnet-rpc3.iopn.tech"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 223,
+  "name": "B2 Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.bsquared.network",
+   "https://b2-mainnet.alt.technology"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/223",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 232,
+  "name": "Lens",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.lens.xyz",
+   "https://lens.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 239,
+  "name": "TAC Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://tac.drpc.org",
+   "https://rpc.tac.build"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/239",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 246,
+  "name": "Energy Web Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.energyweb.org",
+   "https://246.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/246",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 248,
+  "name": "Oasys Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.mainnet.oasys.games",
+   "https://oasys.api.pocket.network"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/248",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 250,
+  "name": "Fantom Opera",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpcapi.fantom.network",
+   "https://rpc.fantom.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 252,
+  "name": "Fraxtal",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.frax.com",
+   "https://fraxtal.drpc.org",
+   "https://fraxtal.gateway.tenderly.co"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 254,
+  "name": "Swan Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.swanchain.org",
+   "https://mainnet-rpc-01.swanchain.org",
+   "https://mainnet-rpc-02.swanchain.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 274,
+  "name": "LaChain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc1.mainnet.lachain.network",
+   "https://rpc2.mainnet.lachain.network"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/274",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 288,
+  "name": "Boba Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.boba.network",
+   "https://boba-ethereum.gateway.tenderly.co",
+   "https://gateway.tenderly.co/public/boba-ethereum"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 291,
+  "name": "Orderly Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.orderly.network",
+   "https://291.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 295,
+  "name": "Hedera Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://hedera.linkpool.pro",
+   "https://295.rpc.thirdweb.com",
+   "https://mainnet.hashio.io/api"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 297,
+  "name": "Hedera Previewnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://previewnet.hashio.io/api",
+   "https://297.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 314,
+  "name": "Filecoin - Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/filecoin",
+   "https://api.node.glif.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 321,
+  "name": "KCC Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-mainnet.kcc.network",
+   "https://kcc-rpc.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 324,
+  "name": "zkSync Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.era.zksync.io",
+   "https://zksync.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 327,
+  "name": "Goliath",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.goliath.net",
+   "https://327.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 360,
+  "name": "Shape",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.shape.network",
+   "https://shape-mainnet.g.alchemy.com/public"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/360",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 361,
+  "name": "Theta Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://eth-rpc-api.thetatoken.org/rpc",
+   "https://361.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/361",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 369,
+  "name": "PulseChain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.pulsechain.com",
+   "https://pls-rpc369.xyz"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 388,
+  "name": "Cronos zkEVM Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.zkevm.cronos.org",
+   "https://cronos-zkevm.drpc.org"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/388",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 432,
+  "name": "NutriEmp Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nutriemp-chain.link",
+   "https://rpc.nutriemp.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 456,
+  "name": "ARZIO Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://chain-rpc.arzio.co",
+   "https://456.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 463,
+  "name": "Areum Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.areum.network",
+   "https://mainnet-rpc2.areum.network"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/463",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 466,
+  "name": "AppChain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.appchain.xyz/http",
+   "https://466.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 480,
+  "name": "World Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://worldchain-mainnet.g.alchemy.com/public",
+   "https://480.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 516,
+  "name": "Gear Zero Network Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://gzn.linksme.info",
+   "https://516.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 520,
+  "name": "XT Smart Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://datarpc1.xsc.pub",
+   "https://datarpc2.xsc.pub",
+   "https://datarpc3.xsc.pub"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 550,
+  "name": "River",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.rpc.river.build",
+   "https://towns-mainnet.calderachain.xyz/http"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 570,
+  "name": "Rollux Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.rollux.com",
+   "https://570.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/570",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 592,
+  "name": "Astar",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public.1rpc.io/astr",
+   "https://evm.astar.network",
+   "https://astar.api.onfinality.io/public"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 612,
+  "name": "EIOB Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.eiob.xyz",
+   "https://612.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 614,
+  "name": "Graphlinq Blockchain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://glq-dataseed.graphlinq.io",
+   "https://614.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 634,
+  "name": "Avocado",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.avocado.instadapp.io",
+   "https://634.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 648,
+  "name": "Endurance Smart Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-endurance.fusionist.io",
+   "https://648.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/648",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 686,
+  "name": "Karura Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://eth-rpc-karura.aca-api.network",
+   "https://686.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 698,
+  "name": "Matchain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/matchain_mainnet",
+   "https://rpc.matchain.io"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/698",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 747,
+  "name": "Flow EVM Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.evm.nodes.onflow.org",
+   "https://747.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 766,
+  "name": "QL1",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://evm-rpc-ql1.foxxone.one",
+   "https://evm-rpc-ql1.mschihuahua.org"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/766",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 787,
+  "name": "Acala Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://eth-rpc-acala.aca-api.network",
+   "https://787.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/787",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 824,
+  "name": "Daily Network Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.mainnet.dailycrypto.net",
+   "https://rpc-2.mainnet.dailycrypto.net",
+   "https://rpc-3.mainnet.dailycrypto.net"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 888,
+  "name": "Wanchain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://gwan-ssl.wandevs.org:56891",
+   "https://gwan2-ssl.wandevs.org",
+   "https://888.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 963,
+  "name": "BTC20 Smart Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.bitcoincode.technology",
+   "https://963.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 964,
+  "name": "Subtensor EVM",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.blockmachine.io",
+   "https://lite.chain.opentensor.ai"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/964",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 970,
+  "name": "Oort Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.oortech.com",
+   "https://970.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 985,
+  "name": "Memo Smart Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://chain.metamemo.one:8501",
+   "https://985.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 988,
+  "name": "Stable Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://stable-mainnet.rpc.sentio.xyz",
+   "https://stable.drpc.org",
+   "https://rpc.stable.xyz"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 999,
+  "name": "HyperEVM",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/hl/public",
+   "https://hyperevm.rpc.sentio.xyz",
+   "https://rpc.hyperliquid.xyz/evm"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1010,
+  "name": "Evrice Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://meta.evrice.com",
+   "https://1010.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1012,
+  "name": "Newton",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://global.rpc.mainnet.newtonproject.org",
+   "https://1012.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/1012",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 1019,
+  "name": "MAI Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-node-0.maichain.org",
+   "https://mainnet-node-1.maichain.org",
+   "https://mainnet-node-2.maichain.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1030,
+  "name": "Conflux eSpace",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://evm.confluxrpc.com",
+   "https://conflux-espace.blockpi.network/v1/rpc/public"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1088,
+  "name": "Metis Andromeda Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://andromeda.metis.io/?owner=1088",
+   "https://metis.api.onfinality.io/public",
+   "https://metis-public.nodies.app"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1089,
+  "name": "Humans.ai Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://humans-mainnet-evm.itrocket.net"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/1089",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 1100,
+  "name": "Dymension",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://jsonrpc.dymension.nodestake.org",
+   "https://rollapp.jrpc.cumulo.com.es"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/1100",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 1111,
+  "name": "WEMIX3.0 Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://api.wemix.com",
+   "https://wemix.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1116,
+  "name": "Core Blockchain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.coredao.org",
+   "https://core.drpc.org",
+   "https://api.zan.top/core-mainnet"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1155,
+  "name": "Intuition Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://intuition.calderachain.xyz/http",
+   "https://rpc.intuition.systems"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1213,
+  "name": "Popcateum Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://dataseed.popcateum.org",
+   "https://1213.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1284,
+  "name": "Moonbeam",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public.1rpc.io/glmr",
+   "https://moonbeam.api.onfinality.io/public",
+   "https://moonbeam.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1285,
+  "name": "Moonriver",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://moonriver.api.onfinality.io/public",
+   "https://moonriver.api.pocket.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1319,
+  "name": "AIA Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://aia-dataseed2.aiachain.org",
+   "https://aia-dataseed3.aiachain.org",
+   "https://aia-dataseed1.aiachain.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1329,
+  "name": "Sei Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://evm-rpc.sei-apis.com",
+   "https://sei.drpc.org",
+   "https://sei-evm-rpc.stakeme.pro"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1370,
+  "name": "Ramestta Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://blockchain.ramestta.com",
+   "https://blockchain2.ramestta.com",
+   "https://1370.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1514,
+  "name": "Data Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.datarpc.io",
+   "https://mainnet.storyrpc.io",
+   "https://evm-rpc.story.mainnet.dteam.tech"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1597,
+  "name": "Reactive Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.rnk.dev",
+   "https://1597.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1625,
+  "name": "Gravity Alpha Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://1625.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://rpc.gravity.xyz",
+    "status": "wrong_chain",
+    "reason": "serves chain 127001, registry says 1625"
+   }
+  ]
+ },
+ {
+  "chain_id": 1628,
+  "name": "T-Rex",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.trex.xyz",
+   "https://1628.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1643,
+  "name": "XGR Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.xgr.network",
+   "https://rpc2.xgr.network"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://rpc1.xgr.network",
+    "status": "dead",
+    "reason": "eth_chainId: URLError: timed out; URLError: timed out"
+   }
+  ]
+ },
+ {
+  "chain_id": 1672,
+  "name": "Pharos Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://infra.originstake.com/pharos/evm",
+   "https://pharos.drpc.org",
+   "https://rpc.pharos.xyz"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1718,
+  "name": "Palette Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://palette-rpc.com:22000",
+   "https://1718.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1729,
+  "name": "Reya Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.reya.network",
+   "https://1729.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1750,
+  "name": "Metal L2",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.metall2.com",
+   "https://metall2.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1776,
+  "name": "Injective",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://sentry.evm-rpc.injective.network",
+   "https://injectiveevm-rpc.polkachu.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1829,
+  "name": "PlayBlock",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.playblock.io",
+   "https://1829.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1848,
+  "name": "Swisstronik Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://json-rpc.mainnet.swisstronik.com/unencrypted",
+   "https://json-rpc.mainnet.swisstronik.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1868,
+  "name": "Soneium",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/soneium/public",
+   "https://rpc.soneium.org",
+   "https://soneium.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1875,
+  "name": "Whitechain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/whitechain",
+   "https://rpc.whitechain.io",
+   "https://1875.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1890,
+  "name": "Lightlink Phoenix Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://replicator.phoenix.lightlink.io/rpc/v1"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/1890",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 1907,
+  "name": "Bitcichain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.bitci.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/1907",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 1983,
+  "name": "Krown Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.krown.network",
+   "https://mainnet1.krown.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1990,
+  "name": "QIEMainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc1mainnet.qie.digital",
+   "https://rpc5mainnet.qie.digital"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2013,
+  "name": "Panarchy",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://polytopia.org:8545",
+   "https://2013.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2020,
+  "name": "Ronin",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://ronin.drpc.org",
+   "https://ronin-mainnet.gateway.tatum.io",
+   "https://api-ronin-mainnet.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2031,
+  "name": "Centrifuge",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://fullnode.centrifuge.io",
+   "https://centrifuge-parachain.api.onfinality.io/public"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/2031",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 2035,
+  "name": "Phala Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.phala.network",
+   "https://2035.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/2035",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 2043,
+  "name": "NeuroWeb",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://astrosat.origintrail.network",
+   "https://2043.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2222,
+  "name": "Kava",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://evm.kava.io",
+   "https://kava-evm-rpc.publicnode.com",
+   "https://kava-public.nodies.app"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2288,
+  "name": "Moca Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://moca.drpc.org",
+   "https://rpc.mocachain.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2306,
+  "name": "Ebro Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://greendinoswap.com",
+   "https://2306.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2310,
+  "name": "CratD2C",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://node1.cratd2csmartchain.io",
+   "https://node2.cratd2csmartchain.io",
+   "https://node3.cratd2csmartchain.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2330,
+  "name": "Altcoinchain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.wattxchange.app",
+   "https://alt-rpc.minethepla.net"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2345,
+  "name": "GOAT Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.goat.network",
+   "https://goat-mainnet-alpha.drpc.org"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/2345",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 2366,
+  "name": "KiteAI",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.gokite.ai",
+   "https://kite.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2440,
+  "name": "Atleta Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.atleta.mainnet.dteam.tech",
+   "https://rpc.mainnet.atleta.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2477,
+  "name": "6Degree of Outreach",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.6dochain.com",
+   "https://rpc2.6dochain.com",
+   "https://rpc3.6dochain.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2679,
+  "name": "Eoraptor",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.eoraptor.org",
+   "https://rpc2.eoraptor.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2741,
+  "name": "Abstract",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://api.mainnet.abs.xyz",
+   "https://abstract.drpc.org",
+   "https://abstract.api.onfinality.io/public"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2818,
+  "name": "Morph",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.morphl2.io",
+   "https://rpc-quicknode.morphl2.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2999,
+  "name": "BitYuan Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.bityuan.com/eth",
+   "https://node1.bityuan.com/eth",
+   "https://node2.bityuan.com/eth"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3011,
+  "name": "PLAYA3ULL GAMES",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://api.mainnet.playa3ull.games",
+   "https://3011.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3030,
+  "name": "BC Hyper Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://datahub-asia01.bchscan.io",
+   "https://datahub-asia02.bchscan.io",
+   "https://mainapi.bchscan.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3068,
+  "name": "Bifrost Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public-01.mainnet.bifrostnetwork.com/rpc",
+   "https://public-02.mainnet.bifrostnetwork.com/rpc",
+   "https://3068.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3269,
+  "name": "Dubxcoin network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpcmain.arabianchain.org",
+   "https://3269.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3282,
+  "name": "Irys Mainnet Beta",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-beta-rpc.irys.xyz/v1/execution-rpc",
+   "https://mainnet-beta-rpc-2.irys.xyz/v1/execution-rpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3301,
+  "name": "Realio",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://json-rpc.realio.network",
+   "https://realio.json-rpc.decentrio.ventures"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3338,
+  "name": "peaq",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://quicknode1.peaq.xyz",
+   "https://quicknode2.peaq.xyz",
+   "https://quicknode3.peaq.xyz"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3501,
+  "name": "JFIN Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.jfinchain.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/3501",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 3600,
+  "name": "AiFinance Smart Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.aifisc.io",
+   "https://rpc.ascscan.io",
+   "https://rpc.aifiv2.ai"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3601,
+  "name": "PandoProject Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://eth-rpc-api.pandoproject.org/rpc",
+   "https://3601.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3666,
+  "name": "Jouleverse",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.jnsdao.com",
+   "https://3666.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3864,
+  "name": "Haust Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://haust-network-rpc.eu-north-2.gateway.fm",
+   "https://3864.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 3999,
+  "name": "YuanChain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.yuan.org/eth",
+   "https://3999.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 4000,
+  "name": "Ozone Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://node1.ozonechain.io",
+   "https://4000.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 4048,
+  "name": "GANchain L1",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.gpu.net"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/4048",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 4200,
+  "name": "Merlin Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.merlinchain.io",
+   "https://merlin.drpc.org",
+   "https://4200.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 4207,
+  "name": "Layer Edge Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.layeredge.io",
+   "https://rpc.layeredge.foundation"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 4217,
+  "name": "Tempo Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://tempo-mainnet.drpc.org",
+   "https://rpc.mainnet.tempo.xyz"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 4326,
+  "name": "MegaETH",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-megaeth-mainnet.globalstake.io",
+   "https://megaeth.drpc.org",
+   "https://megaeth.rpc.sentio.xyz"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 4337,
+  "name": "Beam",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://subnets.avax.network/beam/mainnet/rpc",
+   "https://build.onbeam.com/rpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 4509,
+  "name": "Studio Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://studiochain-cf4a1621.calderachain.xyz",
+   "https://4509.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 4613,
+  "name": "VERY Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.verylabs.io",
+   "https://4613.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 4663,
+  "name": "Robinhood Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.mainnet.chain.robinhood.com",
+   "https://robinhood.rpc.blxrbdn.com",
+   "https://robinhood-rpc.publicnode.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 4689,
+  "name": "IoTeX Network Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://babel-api.mainnet.iotex.io",
+   "https://babel-api.mainnet.iotex.one",
+   "https://babel-api.fastblocks.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 5000,
+  "name": "Mantle",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.mantle.xyz",
+   "https://mantle-rpc.publicnode.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 5031,
+  "name": "Somnia Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/somnia_mainnet",
+   "https://somnia-rpc.publicnode.com",
+   "https://api.infra.mainnet.somnia.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 5042,
+  "name": "Arc",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://arc-rpc.publicnode.com",
+   "https://rpc.beamrpc.com",
+   "https://rpc-arc.blockmachine.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 5234,
+  "name": "Humanode Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://explorer-rpc-http.mainnet.stages.humanode.io",
+   "https://5234.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 5333,
+  "name": "Netsbo",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc1.netsbo.io",
+   "https://rpc2.netsbo.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 5424,
+  "name": "edeXa Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.edexa.network",
+   "https://rpc.edexa.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 5464,
+  "name": "SagaEVM",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://sagaevm.jsonrpc.sagarpc.io",
+   "https://5464.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 5550,
+  "name": "Orden Global",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://ordenglobal-rpc.com",
+   "https://rpc.ordenglobal-rpc.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 5566,
+  "name": "TAAQO Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.taaqo.com",
+   "https://5566.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 5800,
+  "name": "TBURN Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.tburn.io",
+   "https://rpc2.tburn.io",
+   "https://rpc3.tburn.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 5869,
+  "name": "Wegochain Rubidium Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://proxy.wegochain.io",
+   "https://5869.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 6119,
+  "name": "UPTN",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://node-api.uptn.io/v1/ext/rpc",
+   "https://6119.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 6122,
+  "name": "Tea Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://tea.drpc.org",
+   "https://rpc.tea.xyz"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 6322,
+  "name": "Aura Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://jsonrpc.aura.network",
+   "https://6322.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 6736,
+  "name": "Vexanium Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://api.windcrypto.com/rpc",
+   "https://vexascan.com/rpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 6789,
+  "name": "Gold Smart Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-mainnet.goldsmartchain.com",
+   "https://6789.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 6999,
+  "name": "PolySmartChain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://seed0.polysmartchain.com",
+   "https://seed1.polysmartchain.com",
+   "https://seed2.polysmartchain.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 7000,
+  "name": "ZetaChain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://zetachain-evm.blockpi.network/v1/rpc/public"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/7000",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   },
+   {
+    "url": "https://zetachain-mainnet.g.allthatnode.com/archive/evm",
+    "status": "dead",
+    "reason": "eth_chainId: URLError: [Errno 8] nodename nor servname provided, or not known; [domain RESOLVES via dig: local resolver failed, not the endpoint]; URLError: [Errno 8] nodename nor servname provided, or not known; [domain RESOLVES via dig: local resolver failed, not the endpoint]"
+   }
+  ]
+ },
+ {
+  "chain_id": 7341,
+  "name": "Shyft Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.shyft.network",
+   "https://7341.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/7341",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 7518,
+  "name": "MEVerse Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.meversemainnet.io",
+   "https://7518.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 7560,
+  "name": "Cyber Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://cyber.alt.technology",
+   "https://rpc.cyber.co"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 7862,
+  "name": "MaalChain V2",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://node1-mainnet-new.maalscan.io",
+   "https://7862.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 7979,
+  "name": "DOS Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://main.doschain.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/7979",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 8217,
+  "name": "Kaia Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public-en.node.kaia.io",
+   "https://kaia.api.pocket.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 8453,
+  "name": "Base",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/base/public",
+   "https://mainnet.base.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 8668,
+  "name": "Hela Official Runtime Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.helachain.com",
+   "https://8668.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/8668",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 8726,
+  "name": "Storagechain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-validator.storagechain.io"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/8726",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 8732,
+  "name": "Bullions Smart Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.bullionsx.org"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/8732",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 8822,
+  "name": "IOTA EVM",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/iota_evm"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/8822",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 8825,
+  "name": "QVTX",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.qvtxaeon.io/_rpc/8825",
+   "https://rpc.quantvestrix.io/_rpc/8825"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 8846,
+  "name": "Garuda Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.garudachain.id",
+   "https://rpc2.garudachain.id"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 8880,
+  "name": "Unique",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.unique.network",
+   "https://eu-rpc.unique.network"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/8880",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 8889,
+  "name": "Vyvo Smart Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://vsc-dataseed.vyvo.org:8889",
+   "https://8889.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/8889",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 8899,
+  "name": "JIBCHAIN L1",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-l1.jibchain.net",
+   "https://rpc-l1.inan.in.th"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/8899",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 8911,
+  "name": "Algen",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.algen.network",
+   "https://8911.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/8911",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 8921,
+  "name": "Algen Layer2",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.alg2.algen.network",
+   "https://8921.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/8921",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 8989,
+  "name": "Giant Mammoth Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-asia.gmmtchain.io",
+   "https://8989.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/8989",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 8995,
+  "name": "bloxberg",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://core.bloxberg.org",
+   "https://8995.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 9008,
+  "name": "Shido Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://shido-mainnet-archive-lb-nw5es9.zeeve.net/USjg7xqUmCZ4wCsqEOOE/rpc",
+   "https://evm.shidoscan.net"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/9008",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 9745,
+  "name": "Plasma Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.swiftnodes.io/rpc/plasma"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://plasma.api.onfinality.io/public",
+    "status": "untested_rate_limited",
+    "reason": "eth_chainId ok but eth_getBalance: HTTP 429 (refused 3 times by net.py's own retries)"
+   }
+  ]
+ },
+ {
+  "chain_id": 9898,
+  "name": "Larissa Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.larissa.network"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/9898",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 9933,
+  "name": "ByteChain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.bexc.io",
+   "https://rpc2.bexc.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 9996,
+  "name": "Mind Smart Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-msc.mindchain.info",
+   "https://seednode.mindchain.info"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/9996",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 10000,
+  "name": "Smart Bitcoin Cash",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://smartbch.greyh.at",
+   "https://10000.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/10000",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 10121,
+  "name": "Ozone Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://chain.ozonescan.com",
+   "https://10121.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 10507,
+  "name": "Numbers Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnetrpc.num.network",
+   "https://10507.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/10507",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 11235,
+  "name": "Haqq Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.eth.haqq.network",
+   "https://haqq-evm.publicnode.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/11235",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 11501,
+  "name": "GEB Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-mainnet-1.geb.network",
+   "https://rpc-mainnet-2.geb.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 11891,
+  "name": "Polygon Supernet Arianee",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.polygonsupernet.public.arianee.net",
+   "https://11891.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 13371,
+  "name": "Immutable zkEVM",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.immutable.com",
+   "https://immutable-zkevm.drpc.org",
+   "https://immutable.gateway.tenderly.co"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 15259,
+  "name": "Poodl Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.poodl.org",
+   "https://15259.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 16661,
+  "name": "0G Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://evmrpc.0g.ai",
+   "https://16661.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 17217,
+  "name": "KONET Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://api.kon-wallet.com",
+   "https://17217.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/17217",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 19991,
+  "name": "Ultra EVM Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://evm.ultra.eosusa.io",
+   "https://19991.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 20232,
+  "name": "QVTX Aeon",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.qvtxaeon.io/_rpc/20232",
+   "https://rpc.quantvestrix.io/_rpc/20232"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 21210,
+  "name": "1Money Network Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.mainnet.1money.network",
+   "https://rpc1.mainnet.1money.network",
+   "https://rpc2.mainnet.1money.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 21211,
+  "name": "1Money Sidechain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.sidechain.mainnet.1money.network",
+   "https://rpc1.sidechain.mainnet.1money.network",
+   "https://rpc2.sidechain.mainnet.1money.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 21223,
+  "name": "DCpay Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.dcpay.io",
+   "https://21223.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 21912,
+  "name": "BSL Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "http://rpc-mainnet.nftruth.io:8545",
+   "https://21912.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 22776,
+  "name": "MAP Protocol",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.maplabs.io",
+   "https://22776.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 22888,
+  "name": "Access Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://accesschain.org/rpc",
+   "https://accesschainapp.site/rpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 23294,
+  "name": "Oasis Sapphire",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public.1rpc.io/oasis/sapphire",
+   "https://sapphire.oasis.io"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/23294",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 24101,
+  "name": "Incentiv",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.incentiv.io",
+   "https://rpc-archive.incentiv.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 24734,
+  "name": "MintMe.com Coin",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://node1.mintme.com",
+   "https://node.1000x.ch",
+   "https://24734.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 25363,
+  "name": "Fluent",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.fluent.xyz",
+   "https://25363.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 25888,
+  "name": "Hammer Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://www.hammerchain.io/rpc",
+   "https://25888.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 26483,
+  "name": "DucatusX",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://ducx-mainnet-node1.rocknblock.io",
+   "https://ducx-mainnet-node2.rocknblock.io",
+   "https://ducx-mainnet-node3.rocknblock.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 31612,
+  "name": "Mezo",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mezo.drpc.org",
+   "https://mezo-mainnet.boar.network",
+   "https://mainnet.mezo.public.validationcloud.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 32769,
+  "name": "Zilliqa 2",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://api.zilliqa.com",
+   "https://32769.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/32769",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 33111,
+  "name": "Curtis",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.curtis.apechain.com",
+   "https://curtis.rpc.caldera.xyz/http",
+   "https://apechain-curtis.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 33139,
+  "name": "ApeChain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.apechain.com",
+   "https://apechain.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 33979,
+  "name": "Funki",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-mainnet.funkichain.com",
+   "https://33979.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 34443,
+  "name": "Mode",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/mode/public",
+   "https://public.1rpc.io/mode",
+   "https://mainnet.mode.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 34504,
+  "name": "ZEUS Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.zeuschainscan.io",
+   "https://34504.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 35441,
+  "name": "Q Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.q.org"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/35441",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 36888,
+  "name": "AB Core Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.core.ab.org",
+   "https://rpc1.core.ab.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 36900,
+  "name": "ADI Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://adi.drpc.org",
+   "https://rpc.adifoundation.ai"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 39797,
+  "name": "Energi Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://nodeapi.energi.network",
+   "https://explorer.energi.network/api/eth-rpc"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/39797",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 39815,
+  "name": "OHO Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.oho.ai",
+   "https://mainnet-rpc.ohoscan.com",
+   "https://mainnet-rpc2.ohoscan.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 42161,
+  "name": "Arbitrum One",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/arb/public",
+   "https://xrpc.cl/arbitrum",
+   "https://arb1.arbitrum.io/rpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 42170,
+  "name": "Arbitrum Nova",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://nova.arbitrum.io/rpc",
+   "https://arbitrum-nova-rpc.publicnode.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/42170",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 42220,
+  "name": "Celo Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/celo",
+   "https://forno.celo.org",
+   "https://celo-mainnet.gateway.tatum.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 42262,
+  "name": "Oasis Emerald",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public.1rpc.io/oasis/emerald",
+   "https://emerald.oasis.io"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/42262",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 42420,
+  "name": "Asset Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.assetchain.org",
+   "https://42420.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 42766,
+  "name": "ZKFair Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.zkfair.io",
+   "https://42766.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/42766",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 42793,
+  "name": "Etherlink Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/etherlink_mainnet",
+   "https://node.mainnet.etherlink.com",
+   "https://42793.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 43111,
+  "name": "Hemi",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.hemi.network/rpc",
+   "https://hemi.drpc.org",
+   "https://43111.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 43114,
+  "name": "Avalanche C-Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/avax/public",
+   "https://xrpc.cl/avalanche",
+   "https://api.avax.network/ext/bc/C/rpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 47763,
+  "name": "Neo X Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-1.rpc.banelabs.org",
+   "https://mainnet-2.rpc.banelabs.org"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/47763",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 47805,
+  "name": "REI Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.rei.network",
+   "https://47805.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 48900,
+  "name": "Zircuit Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/zircuit/public",
+   "https://mainnet.zircuit.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 52014,
+  "name": "Electroneum Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/electroneum",
+   "https://rpc.electroneum.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/52014",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 56789,
+  "name": "VELO Labs Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://nova.velo.org",
+   "https://56789.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 57073,
+  "name": "Ink",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/ink/public",
+   "https://rpc-gel.inkonchain.com",
+   "https://rpc-qnd.inkonchain.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 59144,
+  "name": "Linea",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public.1rpc.io/linea",
+   "https://rpc.linea.build",
+   "https://linea.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 60808,
+  "name": "BOB",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.nodeflare.app/bob/public",
+   "https://rpc.gobob.xyz",
+   "https://bob.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 61803,
+  "name": "Etica Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://eticamainnet.eticascan.org",
+   "https://eticamainnet.eticaprotocol.org"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/61803",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 62621,
+  "name": "MultiVAC Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.mtv.ac",
+   "https://rpc-eu.mtv.ac",
+   "https://62621.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 63000,
+  "name": "eSync Network Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ecredits.com",
+   "https://rpc.esync.network",
+   "https://63000.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 65450,
+  "name": "Scolcoin Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.scolcoin.com",
+   "https://65450.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 69420,
+  "name": "CHEESE Blockchain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://cheesescan.com/rpc",
+   "https://rpc1.cheesescan.com",
+   "https://rpc2.cheesescan.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 70001,
+  "name": "Thinkium Mainnet Chain 1",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://proxy1.thinkiumrpc.net",
+   "https://70001.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 70002,
+  "name": "Thinkium Mainnet Chain 2",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://proxy2.thinkiumrpc.net",
+   "https://70002.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 70103,
+  "name": "Thinkium Mainnet Chain 103",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://proxy103.thinkiumrpc.net",
+   "https://70103.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 71111,
+  "name": "GuapcoinX",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-mainnet.guapcoinx.com",
+   "https://rpc-mainnet-1.guapcoinx.com",
+   "https://rpc-mainnet-2.guapcoinx.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 73115,
+  "name": "ICB Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc1-mainnet.icbnetwork.info",
+   "https://rpc2-mainnet.icbnetwork.info",
+   "https://main1.rpc-icb-network.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 73790,
+  "name": "NV-CHAIN",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.neurovatic.ai/rpc",
+   "https://rpc-eu.neurovatic.ai/rpc",
+   "https://rpc-apac.neurovatic.ai/rpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 75512,
+  "name": "GEEK Verse Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.geekout-pte.com",
+   "https://75512.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/75512",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 77001,
+  "name": "BORAchain mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public-node.api.boraportal.com/bora/mainnet",
+   "https://public-node.api.boraportal.io/bora/mainnet",
+   "https://77001.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 77778,
+  "name": "StreetDog Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.chain.streetdog.me",
+   "https://77778.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 78281,
+  "name": "Dragonfly Mainnet (Hexapod)",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://dragonfly-rpc.phoenix-systems.io",
+   "https://dragonfly-rpc.block-spirit.ch"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/78281",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 80069,
+  "name": "Berachain Bepolia",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://bepolia.rpc.berachain.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/80069",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 80094,
+  "name": "Berachain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.berachain.com",
+   "https://berachain-rpc.publicnode.com",
+   "https://berachain.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 80096,
+  "name": "Hizoco mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://hizoco.net/rpc"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/80096",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 81224,
+  "name": "Codex Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.codex.xyz",
+   "https://81224.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 88088,
+  "name": "PLUS Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://plusmain.net/api/rpc",
+   "https://rpc.plusmain.net"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 88868,
+  "name": "QTSCHAIN Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-1.qts-chain.com",
+   "https://rpc-2.qts-chain.com",
+   "https://rpc-3.qts-chain.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 88888,
+  "name": "Chiliz Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/chiliz",
+   "https://rpc.swiftnodes.io/rpc/chiliz"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/88888",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 96370,
+  "name": "Lumoz Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.lumoz.org",
+   "https://rpc-hk.lumoz.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 97477,
+  "name": "Doma",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://doma.drpc.org",
+   "https://rpc.doma.xyz"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 97741,
+  "name": "PEPE Unchained",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-pepu-v2-mainnet-0.t.conduit.xyz",
+   "https://97741.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/97741",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 98866,
+  "name": "Plume Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://plume.drpc.org",
+   "https://plume-mainnet.gateway.tatum.io",
+   "https://rpc.plume.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 100001,
+  "name": "QuarkChain Mainnet Shard 0",
+  "status": "reachable",
+  "alive_endpoints": [
+   "http://eth-jrpc.mainnet.quarkchain.io:39000",
+   "https://mainnet-s0-ethapi.quarkchain.io",
+   "https://100001.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 100002,
+  "name": "QuarkChain Mainnet Shard 1",
+  "status": "reachable",
+  "alive_endpoints": [
+   "http://eth-jrpc.mainnet.quarkchain.io:39001",
+   "https://mainnet-s1-ethapi.quarkchain.io"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/100002",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 100003,
+  "name": "QuarkChain Mainnet Shard 2",
+  "status": "reachable",
+  "alive_endpoints": [
+   "http://eth-jrpc.mainnet.quarkchain.io:39002",
+   "https://mainnet-s2-ethapi.quarkchain.io"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/100003",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 100004,
+  "name": "QuarkChain Mainnet Shard 3",
+  "status": "reachable",
+  "alive_endpoints": [
+   "http://eth-jrpc.mainnet.quarkchain.io:39003",
+   "https://mainnet-s3-ethapi.quarkchain.io",
+   "https://100004.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 100005,
+  "name": "QuarkChain Mainnet Shard 4",
+  "status": "reachable",
+  "alive_endpoints": [
+   "http://eth-jrpc.mainnet.quarkchain.io:39004",
+   "https://mainnet-s4-ethapi.quarkchain.io",
+   "https://100005.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 100006,
+  "name": "QuarkChain Mainnet Shard 5",
+  "status": "reachable",
+  "alive_endpoints": [
+   "http://eth-jrpc.mainnet.quarkchain.io:39005",
+   "https://mainnet-s5-ethapi.quarkchain.io",
+   "https://100006.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 100007,
+  "name": "QuarkChain Mainnet Shard 6",
+  "status": "reachable",
+  "alive_endpoints": [
+   "http://eth-jrpc.mainnet.quarkchain.io:39006",
+   "https://mainnet-s6-ethapi.quarkchain.io",
+   "https://100007.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 100008,
+  "name": "QuarkChain Mainnet Shard 7",
+  "status": "reachable",
+  "alive_endpoints": [
+   "http://eth-jrpc.mainnet.quarkchain.io:39007",
+   "https://mainnet-s7-ethapi.quarkchain.io",
+   "https://100008.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 101010,
+  "name": "Global Trust Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://gtn.stabilityprotocol.com",
+   "https://101010.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 102030,
+  "name": "Creditcoin",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://creditcoin.drpc.org",
+   "https://mainnet3.creditcoin.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 105105,
+  "name": "Xertra Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.xertra.com",
+   "https://105105.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 110110,
+  "name": "Mars Credit",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.marscredit.xyz",
+   "https://rpc.marscredit.xyz:443",
+   "https://110110.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 167000,
+  "name": "Taiko",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/taiko",
+   "https://rpc.taiko.xyz"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/167000",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 190415,
+  "name": "HPP Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.hpp.io",
+   "https://190415.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 200901,
+  "name": "Bitlayer Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.bitlayer.org"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/200901",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 201022,
+  "name": "FONChain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://fsc-dataseed1.fonscan.io",
+   "https://fsc-dataseed2.fonscan.io",
+   "https://fsc-dataseed3.fonscan.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 210425,
+  "name": "PlatON Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://openapi2.platon.network/rpc",
+   "https://210425.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 222222,
+  "name": "Hydration",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://hydration-rpc.n.dwellir.com",
+   "https://rpc.sin.hydration.cloud",
+   "https://rpc.coke.hydration.cloud"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 224433,
+  "name": "CONET Cancun",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://224433.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://rpc.conet.network",
+    "status": "wrong_chain",
+    "reason": "serves chain 224422, registry says 224433"
+   }
+  ]
+ },
+ {
+  "chain_id": 240241,
+  "name": "Studio Blockchain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.studio-blockchain.com",
+   "https://mainnet.studio-scan.com",
+   "https://mainnet2.studio-scan.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 271828,
+  "name": "Datachain Rope",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://erpc.datachain.network",
+   "https://ws.datachain.network",
+   "https://erpc.rope.network"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 290290,
+  "name": "PMT Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://node1.pmtchain.com",
+   "https://node2.pmtchain.com",
+   "https://node3.pmtchain.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 309075,
+  "name": "One World Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.oneworldchain.org",
+   "https://309075.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 330844,
+  "name": "TTcoin Smart Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.tscscan.com",
+   "https://330844.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 355110,
+  "name": "Bitfinity Network Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.bitfinity.network",
+   "https://355110.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 360890,
+  "name": "LAVITA Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://tsub360890-eth-rpc.thetatoken.org/rpc",
+   "https://360890.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 369369,
+  "name": "Denergy Network",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.d.energy",
+   "https://369369.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 381931,
+  "name": "Metal C-Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://api.metalblockchain.org/ext/bc/C/rpc",
+   "https://381931.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 381932,
+  "name": "Metal Tahoe C-Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://tahoe.metalblockchain.org/ext/bc/C/rpc",
+   "https://381932.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 421018,
+  "name": "Infinite Drive",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://evm-rpc-infinite.mschihuahua.org",
+   "https://evm.infinitedrive.xyz"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 432204,
+  "name": "Dexalot Subnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://subnets.avax.network/dexalot/mainnet/rpc",
+   "https://432204.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 534352,
+  "name": "Scroll",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public.1rpc.io/scroll",
+   "https://rpc.scroll.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 641230,
+  "name": "Bear Network Chain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://brnkc-mainnet.bearnetwork.net",
+   "https://641230.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 660279,
+  "name": "Xai Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://xai-chain.net/rpc",
+   "https://660279.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 698369,
+  "name": "Primea Network Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "http://rpc.primeanetwork.com/rpc-http",
+   "https://rpc.primeanetwork.com/rpc-https"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 747474,
+  "name": "katana",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.swiftnodes.io/rpc/katana",
+   "https://katana.drpc.org",
+   "https://katana.rpc.sentio.xyz"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 761412,
+  "name": "Miexs Smartchain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.miexs.com",
+   "https://761412.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 810180,
+  "name": "zkLink Nova Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.zklink.io",
+   "https://810180.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 955305,
+  "name": "Eluvio Content Fabric",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://host-76-74-28-232.contentfabric.io/eth",
+   "https://host-76-74-29-2.contentfabric.io/eth"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/955305",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 999999,
+  "name": "AmChain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://node1.amchain.net",
+   "https://999999.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/999999",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 1313114,
+  "name": "Etho Protocol",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ethoprotocol.com",
+   "https://1313114.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1440000,
+  "name": "XRPL EVM",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://xrpl.drpc.org",
+   "https://rpc.xrplevm.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2611555,
+  "name": "DPU Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://sc-rpc.dpu.ac.th",
+   "https://2611555.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2632500,
+  "name": "COTI",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://tokyo.fullnode.mainnet.coti.io/rpc"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/2632500",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 7771777,
+  "name": "VALYGO Smartchain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-gw-1.vyoscan.com/ext/bc/2t51dXsuxUvd9teY9TKEJmgxmxMk3CRF88UYTA4HQgjeYZqzSX/rpc",
+   "https://rpc-gw-2.vyoscan.com/ext/bc/2t51dXsuxUvd9teY9TKEJmgxmxMk3CRF88UYTA4HQgjeYZqzSX/rpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 7773777,
+  "name": "VALYGO NFT",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc-gw-1.vyoscan.com/ext/bc/2RyzsmGypNQZPby1miwMMV8spTvhgd9qd2peNRzU1mErUQqSSw/rpc",
+   "https://rpc-gw-2.vyoscan.com/ext/bc/2RyzsmGypNQZPby1miwMMV8spTvhgd9qd2peNRzU1mErUQqSSw/rpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 7777777,
+  "name": "Zora",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.zora.energy",
+   "https://zora.drpc.org"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/7777777",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 9322252,
+  "name": "XCAP",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://xcap-mainnet.relay.xcap.network/znzvh2ueyvm2yts5fv5gnul395jbkfb2/rpc1",
+   "https://9322252.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 10241024,
+  "name": "AlienX Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.alienxchain.io/http",
+   "https://10241024.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 19880818,
+  "name": "DeepBrainChain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.dbcwallet.io",
+   "https://19880818.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 20181205,
+  "name": "quarkblockchain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://hz.rpc.qkiscan.cn",
+   "https://rpc2.qkiscan.cn"
+  ],
+  "dead_endpoints": [
+   {
+    "url": "https://lb.routeme.sh/rpc/evm/20181205",
+    "status": "untested_rate_limited",
+    "reason": "not contacted: host lb.routeme.sh was blocked after 3 refusals"
+   }
+  ]
+ },
+ {
+  "chain_id": 20240603,
+  "name": "DBK Chain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.mainnet.dbkchain.io",
+   "https://20240603.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 20250217,
+  "name": "Xphere Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ankr.com/xphere_mainnet",
+   "https://en-bkk.x-phere.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 20261001,
+  "name": "Cookchain Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.cookscan.net/evm",
+   "https://rpc.cookdex.net",
+   "https://rpc.ldbl.net"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 21072026,
+  "name": "Zagros Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.zagros.network",
+   "https://rpc.zagrosnetwork.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 22052002,
+  "name": "Excelon Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://edgewallet1.xlon.org",
+   "https://22052002.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 61717561,
+  "name": "Aquachain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://c.onical.org",
+   "https://61717561.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 288022981,
+  "name": "SLCChain Mainnet",
+  "status": "unreachable",
+  "alive_endpoints": [],
+  "dead_endpoints": [
+   {
+    "url": "https://rpc3.sl.cool",
+    "status": "wrong_chain",
+    "reason": "serves chain 9999, registry says 288022981"
+   },
+   {
+    "url": "https://rpc4.sl.cool",
+    "status": "wrong_chain",
+    "reason": "serves chain 9999, registry says 288022981"
+   },
+   {
+    "url": "https://rpc5.sl.cool",
+    "status": "wrong_chain",
+    "reason": "serves chain 9999, registry says 288022981"
+   }
+  ]
+ },
+ {
+  "chain_id": 311752642,
+  "name": "OneLedger Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.oneledger.network",
+   "https://311752642.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 420420419,
+  "name": "Polkadot",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://eth-rpc.polkadot.io",
+   "https://doteth.saxemberg.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 728126428,
+  "name": "Tron Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://tron.api.pocket.network",
+   "https://tron.rpc.sentio.xyz",
+   "https://api.trongrid.io/jsonrpc"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 994873017,
+  "name": "Lumia Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet-rpc.lumia.org",
+   "https://994873017.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1187947933,
+  "name": "SKALE Base",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://skale-base.skalenodes.com/v1/base",
+   "https://1187947933.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1313161554,
+  "name": "Aurora Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://public.1rpc.io/aurora",
+   "https://mainnet.aurora.dev",
+   "https://aurora.drpc.org"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1350216234,
+  "name": "SKALE Titan Hub",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.skalenodes.com/v1/parallel-stormy-spica",
+   "https://1350216234.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1380996178,
+  "name": "RaptorChain",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.raptorchain.io/web3",
+   "https://1380996178.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1482601649,
+  "name": "SKALE Nebula Hub",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.skalenodes.com/v1/green-giddy-denebola",
+   "https://1482601649.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1564830818,
+  "name": "SKALE Calypso Hub",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.skalenodes.com/v1/honorable-steel-rasalhague",
+   "https://1564830818.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1666600000,
+  "name": "Harmony Mainnet Shard 0",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://api.harmony.one",
+   "https://a.api.s0.t.hmny.io",
+   "https://api.s0.t.hmny.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 1666600001,
+  "name": "Harmony Mainnet Shard 1",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://s1.api.harmony.one",
+   "https://harmony-1.drpc.org",
+   "https://api.s1.t.hmny.io"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 2046399126,
+  "name": "SKALE Europa Hub",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://mainnet.skalenodes.com/v1/elated-tan-skat",
+   "https://2046399126.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 197710212030,
+  "name": "Ntity Mainnet",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://rpc.ntity.io",
+   "https://197710212030.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ },
+ {
+  "chain_id": 383414847825,
+  "name": "Zeniq",
+  "status": "reachable",
+  "alive_endpoints": [
+   "https://api.zeniq.network",
+   "https://383414847825.rpc.thirdweb.com"
+  ],
+  "dead_endpoints": []
+ }
+]

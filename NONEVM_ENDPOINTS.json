@@ -1,0 +1,184 @@
+[
+ {
+  "family": "aptos",
+  "address_tested": "0xd503b95164384a5ebbccbb5c4bdc8b4a5893d9651e9953abda8e1c22fcc1181d",
+  "url": "https://fullnode.mainnet.aptoslabs.com/v1/accounts/0xd503b95164384a5ebbccbb5c4bdc8b4a5893d9651e9953abda8e1c22fcc1181d",
+  "http": "200",
+  "sample_fields": {
+   "sequence_number": "31216",
+   "authentication_key": "0xd503b95164384a5e...",
+   "balance_octas": "1373974797180",
+   "balance_http": "200",
+   "address_source": "sender of one of the latest ledger transactions"
+  },
+  "works": true,
+  "blocker": null
+ },
+ {
+  "family": "sui",
+  "address_tested": "0x58bfd1c4d396a2fcbc3c3cfb948cfe0d3d28580f0f63fab3c877551468ce8b65",
+  "url": "https://graphql.mainnet.sui.io/graphql",
+  "http": "200",
+  "sample_fields": {
+   "address": "0x58bfd1c4d396a2fcbc3c3cfb948cfe0d3d28580f0f63fab3c877551468ce8b65",
+   "balance_mist": "9775210174",
+   "tx_digest": "2DCD1LosSCwQdEGQ2pQfw9ADBL9AtHpzg84S3NtSNzDu",
+   "jsonrpc_probe": "Method not found. JSON-RPC on public fullnodes has been deprecated. Please migrate to gRPC",
+   "address_source": "sender of a latest GraphQL transaction"
+  },
+  "works": true,
+  "blocker": null
+ },
+ {
+  "family": "near",
+  "address_tested": "near",
+  "url": "https://rpc.mainnet.near.org",
+  "http": "200",
+  "sample_fields": {
+   "amount_yocto": "69275433150523329944268221650",
+   "block_height": 228405414,
+   "storage_usage": 2244596,
+   "code_hash": "Hkw81aBejadjY5VZ...",
+   "address_source": "well-known NEAR foundation account 'near'"
+  },
+  "works": true,
+  "blocker": null
+ },
+ {
+  "family": "tron",
+  "address_tested": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+  "url": "https://api.trongrid.io/v1/accounts/TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+  "http": "200",
+  "sample_fields": {
+   "balance_sun": 1100013416228,
+   "trc20_entries": 519,
+   "wallet_getaccount_balance": 1100013416228,
+   "wallet_getaccount_http": "200",
+   "address_source": "well-known contract: Tether TRC-20 TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t"
+  },
+  "works": true,
+  "blocker": null
+ },
+ {
+  "family": "cosmos",
+  "address_tested": "cosmos1q4hjnwuat6zuxuplew5rvvw6yw3a4kwrm3e5ds",
+  "url": "https://cosmos-rest.publicnode.com/cosmos/auth/v1beta1/accounts/cosmos1q4hjnwuat6zuxuplew5rvvw6yw3a4kwrm3e5ds",
+  "http": "200",
+  "sample_fields": {
+   "account_number": "3753099",
+   "sequence": "38",
+   "balances": [
+    "20644uatom"
+   ],
+   "address_source": "delegator of bonded validator cosmosvaloper1qe2s0gguw2khnpfteqy8mhsh5qtmmujfa6fas9"
+  },
+  "works": true,
+  "blocker": null
+ },
+ {
+  "family": "polkadot",
+  "address_tested": "11uMPbeaEDJhUxzU4ZfWW9VQEsryP9XqFcNRfPdYda6aFWJ",
+  "url": "https://rpc.polkadot.io",
+  "http": "200",
+  "sample_fields": {
+   "account_info_nonce": 1,
+   "free_plancks": 25963622796,
+   "free_DOT": 2.5964,
+   "account_next_index": 1,
+   "validator_set_size": 320,
+   "chain_head": 34247191,
+   "address_source": "validator #2 of the on-chain Session::Validators set"
+  },
+  "works": true,
+  "blocker": null
+ },
+ {
+  "family": "xrpl",
+  "address_tested": "rHb9CJAWyB4rj91VRWn96DkukG4bwdtyTh",
+  "url": "https://xrplcluster.com",
+  "http": "200",
+  "sample_fields": {
+   "Balance_drops": "56787456713",
+   "Sequence": 44196,
+   "OwnerCount": 1,
+   "LedgerEntryType": "AccountRoot",
+   "address_source": "XRPL genesis account (well known)"
+  },
+  "works": true,
+  "blocker": null
+ },
+ {
+  "family": "litecoin",
+  "address_tested": "LfdYLbP9F9CpmCX6atZnHZb8KkS8T6x4DK",
+  "url": "https://litecoinspace.org/api/address/LfdYLbP9F9CpmCX6atZnHZb8KkS8T6x4DK",
+  "http": "200",
+  "sample_fields": {
+   "balance_sat": 2943700963536,
+   "tx_count": 112320,
+   "funded_txo_sum": 73481959312767,
+   "address_source": "coinbase output of block 21a69e63d935da99..."
+  },
+  "works": true,
+  "blocker": null
+ },
+ {
+  "family": "dogecoin",
+  "address_tested": "DRbnqatkVDr8zzZmbNuBamjKGMz821bRCQ",
+  "url": "https://api.blockcypher.com/v1/doge/main/addrs/DRbnqatkVDr8zzZmbNuBamjKGMz821bRCQ/balance",
+  "http": "200",
+  "sample_fields": {
+   "balance_koinu": 1000151800000,
+   "n_tx": 1,
+   "total_received_koinu": 1000151800000,
+   "address_source": "first output of the first tx in block 6492665",
+   "blockchair_note": "Blockchair dashboards answer HTTP 430 without a key (observed this session)"
+  },
+  "works": true,
+  "blocker": null
+ },
+ {
+  "family": "cardano",
+  "address_tested": "stake1uy89kzrdlpaz5rzu8x95r4qnlpqhd3f8mf09edjp73vcs3qhktrtm",
+  "url": "https://api.koios.rest/api/v1/account_info",
+  "http": "200",
+  "sample_fields": {
+   "stake_address": "stake1uy89kzrdlpaz5rzu8x95r4qnlpqhd3f8mf09edjp73vcs3qhktrtm",
+   "total_balance_lovelace": "340518510283",
+   "rewards_available": "11236939671",
+   "delegated_pool": "pool1z5uqdk7dzdxaae5633fqfcu2eqzy3a3rgtuvy087fdld7yws0xt",
+   "address_source": "reward account of the first registered pool",
+   "blockfrost_http_without_key": "403"
+  },
+  "works": true,
+  "blocker": null
+ },
+ {
+  "family": "algorand",
+  "address_tested": "WTMOIUST5AXWMXLMT5452LEVRSLRB23ZOJ3ROBQA2KDZW33RU4UWRYJGTI",
+  "url": "https://mainnet-api.algonode.cloud/v2/accounts/WTMOIUST5AXWMXLMT5452LEVRSLRB23ZOJ3ROBQA2KDZW33RU4UWRYJGTI",
+  "http": "200",
+  "sample_fields": {
+   "amount_microalgos": 574362978,
+   "status": "Offline",
+   "round": 67751447,
+   "address_source": "sender in block 67751446"
+  },
+  "works": true,
+  "blocker": null
+ },
+ {
+  "family": "tezos",
+  "address_tested": "tz1eYTpvvwmLjNp9Def1XaXwD6mFFs9qbuqP",
+  "url": "https://api.tzkt.io/v1/accounts/tz1eYTpvvwmLjNp9Def1XaXwD6mFFs9qbuqP",
+  "http": "200",
+  "sample_fields": {
+   "balance_mutez": 583805904890,
+   "type": "delegate",
+   "num_transactions": 3,
+   "last_activity": 16179764,
+   "address_source": "most recently active account from tzkt"
+  },
+  "works": true,
+  "blocker": null
+ }
+]

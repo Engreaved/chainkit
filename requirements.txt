@@ -1,0 +1,3 @@
+# No third-party dependencies. This toolset is Python 3.10+ standard library only.
+# Verified by AST scan of every .py file: no imports outside the standard library.
+# This is deliberate - it is why the toolset runs anywhere Python does, with no install step.

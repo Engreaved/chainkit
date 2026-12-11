@@ -1,0 +1,1451 @@
+[
+ {
+  "chain_id": 1,
+  "name": "Ethereum",
+  "testnet": false,
+  "layer": 1,
+  "native": "ETH",
+  "url": "https://eth.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 10,
+  "name": "OP Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.optimism.io",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 14,
+  "name": "Flare Networks",
+  "testnet": false,
+  "layer": 1,
+  "native": "FLR",
+  "url": "https://flare-explorer.flare.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 19,
+  "name": "Flare Network Songbird Canary",
+  "testnet": false,
+  "layer": 1,
+  "native": "SGB",
+  "url": "https://songbird-explorer.flare.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 25,
+  "name": "Cronos",
+  "testnet": false,
+  "layer": 1,
+  "native": null,
+  "url": "https://blockscout.cronos.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 27,
+  "name": "CaoTianChain",
+  "testnet": false,
+  "layer": 1,
+  "native": "\u8349\u7530\u5206",
+  "url": "https://browser.ctblock.cn",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 30,
+  "name": "Rootstock",
+  "testnet": false,
+  "layer": 1,
+  "native": "RBTC",
+  "url": "https://rootstock.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 42,
+  "name": "LUKSO",
+  "testnet": false,
+  "layer": 1,
+  "native": "LYX",
+  "url": "https://explorer.execution.mainnet.lukso.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 46,
+  "name": "Darwinia",
+  "testnet": false,
+  "layer": 1,
+  "native": "RING",
+  "url": "https://explorer.darwinia.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 57,
+  "name": "Syscoin",
+  "testnet": false,
+  "layer": 1,
+  "native": "SYS",
+  "url": "https://explorer.syscoin.org",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 61,
+  "name": "Ethereum Classic",
+  "testnet": false,
+  "layer": 1,
+  "native": "ETC",
+  "url": "https://etc.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 96,
+  "name": "Bitkub",
+  "testnet": false,
+  "layer": 1,
+  "native": "KUB",
+  "url": "https://www.kubscan.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 105,
+  "name": "Stratis",
+  "testnet": false,
+  "layer": 1,
+  "native": "STRAX",
+  "url": "https://explorer.stratisevm.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 109,
+  "name": "Shibarium",
+  "testnet": false,
+  "layer": 2,
+  "native": "BONE",
+  "url": "https://shibariumscan.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 122,
+  "name": "Fuse",
+  "testnet": false,
+  "layer": 1,
+  "native": "FUSE",
+  "url": "https://explorer.fuse.io",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 130,
+  "name": "Unichain",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://unichain.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 138,
+  "name": "DeFi Oracle Meta Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "ETH",
+  "url": "https://blockscout.defi-oracle.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 165,
+  "name": "Farm Chain",
+  "testnet": false,
+  "layer": 1,
+  "native": "FMC",
+  "url": "https://fmcscan.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 169,
+  "name": "Manta Pacific",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://pacific-explorer.manta.network",
+  "hostedBy": "caldera"
+ },
+ {
+  "chain_id": 177,
+  "name": "HashKey",
+  "testnet": false,
+  "layer": 2,
+  "native": "HSK",
+  "url": "https://hsk.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 213,
+  "name": "Energy Web",
+  "testnet": false,
+  "layer": 1,
+  "native": null,
+  "url": "https://explorer.energyweb.org",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 225,
+  "name": "Swan Chain",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://mainnet-explorer.swanchain.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 227,
+  "name": "Prom Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "PROM",
+  "url": "https://promscan.io",
+  "hostedBy": "gateway"
+ },
+ {
+  "chain_id": 229,
+  "name": "Paxeer Network",
+  "testnet": false,
+  "layer": 1,
+  "native": "PAX",
+  "url": "https://paxscan.paxeer.app",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 239,
+  "name": "TAC Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "TAC",
+  "url": "https://explorer.tac.build",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 248,
+  "name": "Oasys",
+  "testnet": false,
+  "layer": 1,
+  "native": "OAS",
+  "url": "https://explorer.oasys.games",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 291,
+  "name": "Orderly",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.orderly.network",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 311,
+  "name": "OMAX",
+  "testnet": false,
+  "layer": 1,
+  "native": "OMAX",
+  "url": "https://omaxscan.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 314,
+  "name": "Filecoin Virtual Machine",
+  "testnet": false,
+  "layer": 1,
+  "native": "FIL",
+  "url": "https://filecoin.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 324,
+  "name": "ZKsync Era",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://zksync.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 332,
+  "name": "OMAX",
+  "testnet": false,
+  "layer": 1,
+  "native": "OMAX",
+  "url": "https://omaxscan.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 356,
+  "name": "Acala",
+  "testnet": false,
+  "layer": 2,
+  "native": null,
+  "url": "https://blockscout.acala.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 360,
+  "name": "Shape",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://shapescan.xyz",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 454,
+  "name": "TSX Bastion",
+  "testnet": false,
+  "layer": 1,
+  "native": "TSX",
+  "url": "https://scan.tsx.network/bastion",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 455,
+  "name": "TSX Horizon",
+  "testnet": false,
+  "layer": 1,
+  "native": "TSX",
+  "url": "https://scan.tsx.network/horizon",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 466,
+  "name": "AppChain Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.appchain.xyz",
+  "hostedBy": "caldera"
+ },
+ {
+  "chain_id": 480,
+  "name": "World Chain",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://worldchain-mainnet.explorer.alchemy.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 484,
+  "name": "Camp Network",
+  "testnet": false,
+  "layer": 1,
+  "native": "ETH",
+  "url": "https://camp.cloud.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 488,
+  "name": "BXN",
+  "testnet": false,
+  "layer": 1,
+  "native": "BXN",
+  "url": "https://blackfortscan.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 546,
+  "name": "Doric",
+  "testnet": false,
+  "layer": 1,
+  "native": "DRC",
+  "url": "https://explorer.doric.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 550,
+  "name": "Towns Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.towns.com",
+  "hostedBy": "caldera"
+ },
+ {
+  "chain_id": 570,
+  "name": "Rollux",
+  "testnet": false,
+  "layer": 2,
+  "native": "SYS",
+  "url": "https://explorer.rollux.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 592,
+  "name": "Astar",
+  "testnet": false,
+  "layer": 2,
+  "native": "ASTR",
+  "url": "https://astar.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 648,
+  "name": "Endurance",
+  "testnet": false,
+  "layer": 1,
+  "native": "ACE",
+  "url": "https://explorer-endurance.fusionist.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 677,
+  "name": "BOT Chain Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "BOT",
+  "url": "https://scan.botchain.ai",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 714,
+  "name": "Eden",
+  "testnet": false,
+  "layer": 1,
+  "native": "TIA",
+  "url": "https://eden.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 747,
+  "name": "Flow Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "FLOW",
+  "url": "https://evm.flow.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 766,
+  "name": "QOM ONE",
+  "testnet": false,
+  "layer": 1,
+  "native": "QOM",
+  "url": "https://scan.qom.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 813,
+  "name": "Qitmeer",
+  "testnet": false,
+  "layer": 1,
+  "native": null,
+  "url": "https://qng.qitmeer.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 869,
+  "name": "World Mobile",
+  "testnet": false,
+  "layer": 1,
+  "native": "WMTX",
+  "url": "https://explorer.worldmobile.io",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 870,
+  "name": "Autonomys EVM",
+  "testnet": false,
+  "layer": 1,
+  "native": "AI3",
+  "url": "https://explorer.auto-evm.mainnet.autonomys.xyz",
+  "hostedBy": "protofire"
+ },
+ {
+  "chain_id": 957,
+  "name": "Derive Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.derive.xyz",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 1006,
+  "name": "Lemon Chain",
+  "testnet": false,
+  "layer": 1,
+  "native": "LEMX",
+  "url": "https://explorer.lemonchain.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1071,
+  "name": "OpenGPU Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "OGPU",
+  "url": "https://mbs.ogpuscan.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1081,
+  "name": "Loop",
+  "testnet": false,
+  "layer": 1,
+  "native": "LOOP",
+  "url": "https://explorer.mainnetloop.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1088,
+  "name": "Metis",
+  "testnet": false,
+  "layer": 2,
+  "native": "METIS",
+  "url": "https://andromeda-explorer.metis.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1135,
+  "name": "Lisk ",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://blockscout.lisk.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 1319,
+  "name": "AIA Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "AIA",
+  "url": "https://aiascan.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1330,
+  "name": "ONN Chain",
+  "testnet": false,
+  "layer": 1,
+  "native": "ONN",
+  "url": "https://onnscan.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1359,
+  "name": "ISPAY",
+  "testnet": false,
+  "layer": 1,
+  "native": "ISPAY",
+  "url": "https://scan.ispay.vip",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1390,
+  "name": "Stratis",
+  "testnet": false,
+  "layer": 1,
+  "native": "STRAX",
+  "url": "https://explorer.stratisevm.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1480,
+  "name": "Vana",
+  "testnet": false,
+  "layer": 1,
+  "native": "VANA",
+  "url": "https://vanascan.io",
+  "hostedBy": "protofire"
+ },
+ {
+  "chain_id": 1514,
+  "name": "DATA Network",
+  "testnet": false,
+  "layer": 1,
+  "native": "DATA",
+  "url": "https://www.datanetscan.io",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 1532,
+  "name": "Xai",
+  "testnet": false,
+  "layer": 2,
+  "native": null,
+  "url": "https://explorer.xai-chain.net",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1577,
+  "name": "Etho",
+  "testnet": false,
+  "layer": 1,
+  "native": null,
+  "url": "https://explorer.ethoprotocol.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1611,
+  "name": "NVNM Chain Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "MANTRAUSD",
+  "url": "https://evm.explorer.nvnmchain.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1612,
+  "name": "OpenLedger Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "OPEN",
+  "url": "https://scan.openledger.xyz",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1717,
+  "name": "Doric",
+  "testnet": false,
+  "layer": 1,
+  "native": "DRC",
+  "url": "https://explorer.doric.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1729,
+  "name": "Reya",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.reya.network",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 1738,
+  "name": "Xai Testnet",
+  "testnet": false,
+  "layer": 2,
+  "native": null,
+  "url": "https://testnet-explorer-v2.xai-chain.net",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1750,
+  "name": "Metal L2",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.metall2.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1829,
+  "name": "Playnance Playblock",
+  "testnet": false,
+  "layer": 3,
+  "native": "PBG",
+  "url": "https://explorer.playblock.io",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 1868,
+  "name": "Soneium",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://soneium.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 1875,
+  "name": "Whitechain",
+  "testnet": false,
+  "layer": 2,
+  "native": "WBT",
+  "url": "https://explorer.whitechain.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1890,
+  "name": "LightLink Phoenix Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://phoenix.lightlink.io",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 1919,
+  "name": "TurkChain",
+  "testnet": false,
+  "layer": 1,
+  "native": "TURK",
+  "url": "https://turkscan.com",
+  "hostedBy": "self-hosted"
+ },
+ {
+  "chain_id": 2020,
+  "name": "Ronin Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "RON",
+  "url": "https://explorer.roninchain.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 2288,
+  "name": "Moca Chain",
+  "testnet": false,
+  "layer": 1,
+  "native": "MOCA",
+  "url": "https://scan.mocachain.org",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 2366,
+  "name": "KiteAI Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "KITE",
+  "url": "https://kitescan.ai",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 2679,
+  "name": "Eoraptor",
+  "testnet": false,
+  "layer": 1,
+  "native": "EPR",
+  "url": "https://scan.eoraptor.org",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 2786,
+  "name": "Apertum",
+  "testnet": false,
+  "layer": 1,
+  "native": "APTM",
+  "url": "https://explorer.apertum.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 3018,
+  "name": "AICChain Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "AIC",
+  "url": "https://scan.aicchain.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 3502,
+  "name": "JFIN POS",
+  "testnet": false,
+  "layer": 1,
+  "native": "JFIN",
+  "url": "https://exp.jfinpos.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 3888,
+  "name": "Kalycoin",
+  "testnet": false,
+  "layer": 1,
+  "native": "KLC",
+  "url": "https://kalyscan.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 4326,
+  "name": "MegaETH",
+  "testnet": false,
+  "layer": 1,
+  "native": "ETH",
+  "url": "https://megaeth.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 4399,
+  "name": "Cysic Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "CYS",
+  "url": "https://explorer-evm.cysic.xyz",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 4613,
+  "name": "Very Network",
+  "testnet": false,
+  "layer": 1,
+  "native": "VERY",
+  "url": "https://veryscan.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 4646,
+  "name": "MST Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "MSTC",
+  "url": "https://mstscan.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 4848,
+  "name": "BlockSurety",
+  "testnet": false,
+  "layer": 1,
+  "native": "BSURE",
+  "url": "https://blocksurety.net",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 5031,
+  "name": "Somnia",
+  "testnet": false,
+  "layer": 1,
+  "native": "SOMI",
+  "url": "https://explorer.somnia.network",
+  "hostedBy": "protofire"
+ },
+ {
+  "chain_id": 5371,
+  "name": "Settlus Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://mainnet.settlus.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 5888,
+  "name": "MANTRA",
+  "testnet": false,
+  "layer": 1,
+  "native": "MANTRA",
+  "url": "https://blockscout.mantrascan.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 6278,
+  "name": "Rails Network",
+  "testnet": false,
+  "layer": 1,
+  "native": "STEAMX",
+  "url": "https://explore.steamexchange.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 6292,
+  "name": "MAYA CHAIN",
+  "testnet": false,
+  "layer": 2,
+  "native": "M3G",
+  "url": "https://scan.mayachain.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 6396,
+  "name": "NEX Chain",
+  "testnet": false,
+  "layer": 1,
+  "native": "NEXC",
+  "url": "https://explorer.getnexwallet.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 6497,
+  "name": "Awaji",
+  "testnet": false,
+  "layer": 1,
+  "native": "MIZU",
+  "url": "https://awaji.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 6498,
+  "name": "Mizuhiki",
+  "testnet": false,
+  "layer": 1,
+  "native": "MIZU",
+  "url": "https://mizuhiki.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 7000,
+  "name": "ZetaChain",
+  "testnet": false,
+  "layer": 1,
+  "native": "ZETA",
+  "url": "https://zetascan.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 7282,
+  "name": "Salvorias Chain",
+  "testnet": false,
+  "layer": 1,
+  "native": "SAVDR",
+  "url": "https://savscanner.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 7979,
+  "name": "DOS",
+  "testnet": false,
+  "layer": 1,
+  "native": "DOS",
+  "url": "https://doscan.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 8021,
+  "name": "Numine",
+  "testnet": false,
+  "layer": 1,
+  "native": "NUMINE",
+  "url": "https://numine.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 8818,
+  "name": "C Link Chain",
+  "testnet": false,
+  "layer": 1,
+  "native": "CBIT",
+  "url": "https://explorer.clinkchain.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 8822,
+  "name": "IOTA EVM",
+  "testnet": false,
+  "layer": 2,
+  "native": "IOTA",
+  "url": "https://explorer.evm.iota.org",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 8911,
+  "name": "Algen",
+  "testnet": false,
+  "layer": 1,
+  "native": "ALG",
+  "url": "https://scan.algen.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 8921,
+  "name": "Algen Layer2",
+  "testnet": false,
+  "layer": 2,
+  "native": "ALG",
+  "url": "https://scan.alg2.algen.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 8995,
+  "name": "Bloxberg",
+  "testnet": false,
+  "layer": 1,
+  "native": null,
+  "url": "https://blockexplorer.bloxberg.org",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 9008,
+  "name": "Shido Network",
+  "testnet": false,
+  "layer": 1,
+  "native": "SHIDO",
+  "url": "https://shidoscan.net",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 9369,
+  "name": "Z Chain",
+  "testnet": false,
+  "layer": 1,
+  "native": "Z",
+  "url": "https://zscan.live",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 9898,
+  "name": "Larissa Chain",
+  "testnet": false,
+  "layer": 1,
+  "native": "LRS",
+  "url": "https://scan.larissa.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 10000,
+  "name": "BenSwap",
+  "testnet": false,
+  "layer": 1,
+  "native": "SBCH",
+  "url": "https://smartscout.cash",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 10088,
+  "name": "Gate Layer Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "GT",
+  "url": "https://www.gatescan.org/gatelayer",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 11235,
+  "name": "HAQQ",
+  "testnet": false,
+  "layer": 1,
+  "native": "ISLM",
+  "url": "https://explorer.haqq.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 15551,
+  "name": "Loop",
+  "testnet": false,
+  "layer": 1,
+  "native": "LOOP",
+  "url": "https://explorer.mainnetloop.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 19011,
+  "name": "Oasys HOME Verse Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "OAS",
+  "url": "https://explorer.oasys.homeverse.games",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 21133,
+  "name": "All About Healthy",
+  "testnet": false,
+  "layer": 1,
+  "native": null,
+  "url": "https://exp.c4ex.net",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 21892,
+  "name": "DAC Interstellar Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "DACC",
+  "url": "https://dacscan.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 32769,
+  "name": "Zilliqa 2 Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "ZIL",
+  "url": "https://zilliqa.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 33139,
+  "name": "ApeChain",
+  "testnet": false,
+  "layer": 1,
+  "native": "APE",
+  "url": "https://apechain.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 35441,
+  "name": "Q",
+  "testnet": false,
+  "layer": 1,
+  "native": "QGOV",
+  "url": "https://explorer.q.org",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 38833,
+  "name": "Igra Network",
+  "testnet": false,
+  "layer": 2,
+  "native": "iKAS",
+  "url": "https://explorer.igralabs.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 42170,
+  "name": "Arbitrum Nova",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://arbitrum-nova.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 42220,
+  "name": "Celo",
+  "testnet": false,
+  "layer": 2,
+  "native": "CELO",
+  "url": "https://celo.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 42793,
+  "name": "Etherlink",
+  "testnet": false,
+  "layer": 2,
+  "native": "XTZ",
+  "url": "https://explorer.etherlink.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 43419,
+  "name": "GUNZ Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "GUN",
+  "url": "https://testnet.gunzscan.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 47763,
+  "name": "Neo Smart Economy",
+  "testnet": false,
+  "layer": 1,
+  "native": "GAS",
+  "url": "https://xexplorer.neo.org",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 52014,
+  "name": "Electroneum",
+  "testnet": false,
+  "layer": 1,
+  "native": "ETN",
+  "url": "https://electroneum.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 53339,
+  "name": "KeeeX",
+  "testnet": false,
+  "layer": 1,
+  "native": "KXETH",
+  "url": "https://blk.keeex.me",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 57073,
+  "name": "Ink",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.inkonchain.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 65535,
+  "name": "CyberChain Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "XCC",
+  "url": "https://scan.cyberchain.xyz",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 80888,
+  "name": "Onyx",
+  "testnet": false,
+  "layer": 3,
+  "native": "XCN",
+  "url": "https://explorer.onyx.org",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 83333,
+  "name": "OGORI",
+  "testnet": false,
+  "layer": 1,
+  "native": "ORI",
+  "url": "https://explorer.ogori.one",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 88788,
+  "name": "PropTech Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "PTEK",
+  "url": "https://explorer.ptekcoin.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 88881,
+  "name": "KuSpin Chain",
+  "testnet": false,
+  "layer": 1,
+  "native": "KSP",
+  "url": "https://explorer.kuspin.app",
+  "hostedBy": "self-hosted"
+ },
+ {
+  "chain_id": 97477,
+  "name": "Doma Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.doma.xyz",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 97741,
+  "name": "Pepe Unchained",
+  "testnet": false,
+  "layer": 2,
+  "native": "PEPU",
+  "url": "https://pepuscan.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 98866,
+  "name": "Plume Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "PLUME",
+  "url": "https://explorer.plume.org",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 101010,
+  "name": "Stability Global Trust Network",
+  "testnet": false,
+  "layer": 1,
+  "native": "FREE",
+  "url": "https://explorer.stabilityprotocol.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 102030,
+  "name": "Creditcoin",
+  "testnet": false,
+  "layer": 1,
+  "native": "CTC",
+  "url": "https://creditcoin.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 190415,
+  "name": "HPP Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.hpp.io",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 210425,
+  "name": "PlatON network",
+  "testnet": false,
+  "layer": 1,
+  "native": "LAT",
+  "url": "https://blockscout.platon.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 261131,
+  "name": "Zama Gateway Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.mainnet.zama.org",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 381931,
+  "name": "Metal Blockchain",
+  "testnet": false,
+  "layer": 0,
+  "native": "METAL",
+  "url": "https://metalscan.io",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 482120,
+  "name": "Bitcoin Swap",
+  "testnet": false,
+  "layer": 1,
+  "native": "BTCw",
+  "url": "https://explorer.btcw.tech",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 529375,
+  "name": "LayerK",
+  "testnet": false,
+  "layer": 2,
+  "native": "LYK",
+  "url": "https://explorer.layerk.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 534352,
+  "name": "Scroll",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://scrollscan.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 612055,
+  "name": "Cross Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "CROSS",
+  "url": "https://www.crossscan.io",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 800001,
+  "name": "OctaSpace",
+  "testnet": false,
+  "layer": 1,
+  "native": "OCTA",
+  "url": "https://scan.octa.space",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 984122,
+  "name": "Forma",
+  "testnet": false,
+  "layer": 1,
+  "native": "TIA",
+  "url": "https://explorer.forma.art",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1027303,
+  "name": "Facet Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "FCT",
+  "url": "https://explorer.facet.org",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1440000,
+  "name": "XRPL EVM Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "XRP",
+  "url": "https://explorer.xrplevm.org",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 7777001,
+  "name": "SAIHCHAIN GENESIS",
+  "testnet": false,
+  "layer": 1,
+  "native": "SAIH",
+  "url": "https://explorer.saihchain.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 9322252,
+  "name": "XCAP",
+  "testnet": false,
+  "layer": 1,
+  "native": "GAS",
+  "url": "https://xcap-mainnet.explorer.xcap.network",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 10241024,
+  "name": "AlienX",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.alienxchain.io",
+  "hostedBy": "caldera"
+ },
+ {
+  "chain_id": 13863860,
+  "name": "Symbiosis",
+  "testnet": false,
+  "layer": 2,
+  "native": "SIS",
+  "url": "https://symbiosis.calderaexplorer.xyz",
+  "hostedBy": "caldera"
+ },
+ {
+  "chain_id": 20261001,
+  "name": "Cookchain Mainnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "COOK",
+  "url": "https://blockscout.cookscan.net",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 245022934,
+  "name": "Neon",
+  "testnet": false,
+  "layer": 1,
+  "native": "NEON",
+  "url": "https://neon.blockscout.com",
+  "hostedBy": "blockscout"
+ },
+ {
+  "chain_id": 994873017,
+  "name": "Lumia Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "LUMIA",
+  "url": "https://explorer.lumia.org",
+  "hostedBy": "gateway"
+ },
+ {
+  "chain_id": 1313161554,
+  "name": "Aurora Mainnet",
+  "testnet": false,
+  "layer": 2,
+  "native": "ETH",
+  "url": "https://explorer.mainnet.aurora.dev",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 1350216234,
+  "name": "Titan AI Hub Testnet",
+  "testnet": false,
+  "layer": 1,
+  "native": "sFUEL",
+  "url": "https://parallel-stormy-spica.explorer.mainnet.skalenodes.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 2046399126,
+  "name": "Skale",
+  "testnet": false,
+  "layer": 1,
+  "native": "sFUEL",
+  "url": "https://elated-tan-skat.explorer.mainnet.skalenodes.com",
+  "hostedBy": "self"
+ },
+ {
+  "chain_id": 383414847825,
+  "name": "Zeniq Smartchain",
+  "testnet": false,
+  "layer": 1,
+  "native": "ZENIQ",
+  "url": "https://zeniqscan.com",
+  "hostedBy": "self"
+ }
+]
