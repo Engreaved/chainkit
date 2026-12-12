@@ -368,7 +368,20 @@ def v_batch(a):
         _need_evm_addr(ad)
     if a.token:
         _need_evm_addr(a.token)
+    # Send each distinct address once, then expand back to the input order. A 10,607-row
+    # file holding 1,148 wallets cost 22 requests instead of 3 for identical output.
+    uniq, seen = [], set()
+    for ad in eth_addrs:
+        k = ad.lower()
+        if k not in seen:
+            seen.add(k); uniq.append(ad)
+    orig_eth = eth_addrs
+    eth_addrs = uniq
     tag = hex(a.block) if a.block else "latest"
+    # Count what the network actually does. Estimating from the chunk size is wrong the
+    # moment the adaptive halving fires, and one endpoint needed 19 requests for work
+    # another did in 3.
+    req_before = net.STATS["requests"]
     results, used, used_mc, failures = [], None, False, []
     want = len(eth_addrs) + len(tok_addrs)
     for url, can_multicall in candidates:
@@ -382,12 +395,20 @@ def v_batch(a):
     if used is None:
         detail = "; ".join(f"{u[:38]}: {e}" for u, e in failures)
         sys.exit(f"FAIL: all {len(candidates)} endpoint(s) for chain {a.chain} failed -> {detail}")
+    if len(orig_eth) != len(eth_addrs):
+        by_key = {ad.lower(): (k, ad, v) for k, ad, v in results if k == "eth"}
+        expanded = []
+        for ad in orig_eth:
+            hit = by_key.get(ad.lower())
+            expanded.append(hit if hit else ("eth", ad, None))
+        extra = [r for r in results if r[0] != "eth"]
+        results = expanded + extra
     n = len(results)
     if used_mc:
-        # multicall chunks at 500 calls per aggregate3, so >500 addresses is >1 request.
-        # Reporting a flat "1 request" over 2000 addresses is simply false.
-        nreq = -(-n // 500)
-        print(f"chain={a.chain}  {nreq} request(s) via Multicall3 ({n} reads)")
+        nreq = net.STATS["requests"] - req_before
+        note = f" ({len(orig_eth)} in, {len(eth_addrs)} unique)" if len(orig_eth) != len(eth_addrs) else ""
+        print(f"chain={a.chain}  {nreq} request(s) via Multicall3 "
+              f"({n} results{note}) on {used.split('/')[2]}")
     else:
         print(f"chain={a.chain}  {n} request(s), no Multicall3")
     for kind, ad, val in results:
