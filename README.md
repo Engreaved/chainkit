@@ -4,8 +4,12 @@ One tool, no API keys, no node, no local chain copy. Reads **763 EVM chains** an
 families**, and can **prove** a balance rather than trust the provider.
 
 ```
-python3 chainkit.py <verb> [flags]        # 13 verbs, 34/34 offline selftest
+python3 chainkit.py <verb> [flags]        # 13 verbs, 35/35 offline selftest
 ```
+
+Measured **2026-12-11** by live probe; endpoints rot, so re-run `extend_failover.py` and
+`reprobe_singles.py` before relying on these counts a month later. `chainkit` warns on stderr
+when a registry file is older than 30 days.
 
 | coverage | count |
 |---|---:|
